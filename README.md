@@ -8,8 +8,8 @@ A cheerful, no-sign-up directory of **pet boardings, daycares, vets and dog shel
 - One-tap **Call**, **WhatsApp** and **Google Maps directions**
 - A brand-styled map (MapLibre + OpenFreeMap) with clustered pins
 - An emergency sheet of 24×7 vets, nearest first
-- **Morning & Night modes**: switches automatically by the visitor's local clock (morning 6am–7pm), or pick one with the toggle in the menu (Auto → Morning → Night, remembered on the device). The map recolours too
-- Illustrations made in Canva; a doggy cursor with paw-print trails; motion throughout (all disabled for people who prefer reduced motion)
+- **Morning & Night modes**: switches automatically by the visitor's local clock (Morning 7am–6pm, Night otherwise), or pick one with the toggle in the menu (Auto → Morning → Night, remembered on the device). The map recolours too
+- Illustrations made in Canva; a paw cursor drawn natively by the browser (so it moves as fast as a normal pointer) that turns lime over anything clickable, plus a paw print where you click; motion throughout (disabled for people who prefer reduced motion)
 - **Bhai Ka Kavach** (`insure.html`): every dog insurance plan sold in India, decoded. Describe your dog in plain English or Hinglish ("6 saal ka indie, surgery cover under 3000") and get ranked picks with reasons, eligibility checks and a side-by-side comparison. Plan data lives in `data/insurance.js`, with sources and "double-check" notes per plan
 - Pure static site plus one tiny serverless function (`api/photo.js`), so there's no build step
 

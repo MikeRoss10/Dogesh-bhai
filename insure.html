@@ -7,7 +7,7 @@
   <meta name="description" content="Every dog insurance plan in India, compared in plain words: HDFC ERGO, Bajaj, Generali Central, ICICI Lombard, Digit, Universal Sompo, New India and more. Tell us about your dog and get the plans that fit.">
   <meta name="theme-color" content="#0A0910">
   <meta name="color-scheme" content="light dark">
-  <script>/* pick morning/night before first paint to avoid a flash */(function(){var m;try{m=localStorage.getItem("db-theme")}catch(e){}var h=new Date().getHours();var t=m==="light"||m==="dark"?m:(h>=6&&h<19?"light":"dark");document.documentElement.dataset.theme=t;document.documentElement.dataset.themeMode=m||"auto"})()</script>
+  <script>/* pick morning/night before first paint to avoid a flash */(function(){var m;try{m=localStorage.getItem("db-theme")}catch(e){}var h=new Date().getHours();var t=m==="light"||m==="dark"?m:(h>=7&&h<18?"light":"dark");document.documentElement.dataset.theme=t;document.documentElement.dataset.themeMode=m||"auto"})()</script>
   <meta property="og:title" content="Bhai Ka Kavach: dog insurance, decoded">
   <meta property="og:description" content="Every dog insurance plan in India, compared in plain words. Tell Bhai about your dog, get the plans that fit.">
   <meta property="og:image" content="assets/img/kavach.webp">
@@ -20,7 +20,6 @@
 </head>
 <body class="kavach">
   <a class="skip" href="#plans">Skip to plans</a>
-  <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
   <div class="scroll-progress" aria-hidden="true"><span class="bar"></span></div>
 
   <header class="nav" id="nav">
@@ -41,6 +40,7 @@
   <main>
     <!-- ============ HERO + ASK BHAI ============ -->
     <section class="k-hero">
+      <div class="hero-glow" aria-hidden="true"><span></span><span></span><span></span></div>
       <div class="k-copy">
         <p class="kicker reveal"><span class="live"></span>Bhai Ka Kavach · dog insurance, decoded</p>
         <h1 class="words" aria-label="Vet bills shouldn't decide how much you love them.">Vet bills shouldn't decide <em>how much you love them.</em></h1>
@@ -71,8 +71,8 @@
     <!-- ============ WHAT BHAI UNDERSTOOD ============ -->
     <section class="dog-form reveal" id="dogForm" aria-label="Your dog">
       <div class="df-head">
-        <h2><i data-icon="paw"></i>What Bhai understood <small id="dfHint">Change anything below</small></h2>
-        <button class="chip chip-reset" id="dfReset" type="button" hidden><i data-icon="x"></i>Start over</button>
+        <h2>🐾 What Bhai understood <small id="dfHint">Change anything below</small></h2>
+        <button class="chip chip-reset" id="dfReset" type="button" hidden>✕ Start over</button>
       </div>
       <div class="df-grid">
         <label class="df-field"><span>Age</span>
@@ -113,7 +113,6 @@
     <!-- ============ RESULTS ============ -->
     <section class="k-results" id="plans">
       <div class="picks-head">
-        <p class="eyebrow">The plans</p>
         <h2 class="h2" id="picksTitle">Every dog insurance plan in India, <em>side by side.</em></h2>
         <p id="picksSub">Tell Bhai about your dog above to get personal picks. Tap “Compare” on up to 3 plans.</p>
       </div>
@@ -124,23 +123,21 @@
 
     <!-- ============ JARGON ============ -->
     <section class="jargon">
-      <p class="eyebrow reveal">Plain words</p>
       <h2 class="h2 reveal">Insurance jargon, <em>in dog years.</em></h2>
       <div class="jargon-grid">
-        <details class="spot reveal"><summary>Sum insured</summary><p>The most the insurer will pay in a policy year. Pick one that would cover a big surgery near you, often ₹50,000+ in Delhi and Gurugram.</p></details>
-        <details class="spot reveal" style="--d:.05s"><summary>Co-pay</summary><p>The share of every bill you pay yourself. A 20% co-pay on a ₹30,000 bill means you pay ₹6,000 and the insurer pays ₹24,000. Higher co-pay = cheaper premium.</p></details>
-        <details class="spot reveal" style="--d:.1s"><summary>Waiting period</summary><p>Days after buying before you can claim, usually 30 for illness. Some plans cover accidents from day one.</p></details>
-        <details class="spot reveal" style="--d:.15s"><summary>Pre-existing condition</summary><p>Anything your dog already had before the policy began. Almost every plan excludes it; Generali Central covers it after 12 months.</p></details>
-        <details class="spot reveal" style="--d:.2s"><summary>Reimbursement</summary><p>You pay the vet first, then send bills and reports to get the money back. Keep every prescription and invoice.</p></details>
-        <details class="spot reveal" style="--d:.25s"><summary>Third-party liability</summary><p>Pays if your dog bites someone or damages property and you're held responsible. Cheap, and worth it for big or excitable dogs.</p></details>
-        <details class="spot reveal" style="--d:.3s"><summary>Restoration</summary><p>If you use up your sum insured, some plans top it back up once a year for a new claim.</p></details>
-        <details class="spot reveal" style="--d:.35s"><summary>Vaccination</summary><p>Not covered by any plan, but most require your dog to be up to date on vaccines for claims to be paid.</p></details>
+        <details class="reveal"><summary>💰 Sum insured</summary><p>The most the insurer will pay in a policy year. Pick one that would cover a big surgery near you, often ₹50,000+ in Delhi and Gurugram.</p></details>
+        <details class="reveal" style="--d:.05s"><summary>🤝 Co-pay</summary><p>The share of every bill you pay yourself. A 20% co-pay on a ₹30,000 bill means you pay ₹6,000 and the insurer pays ₹24,000. Higher co-pay = cheaper premium.</p></details>
+        <details class="reveal" style="--d:.1s"><summary>⏳ Waiting period</summary><p>Days after buying before you can claim, usually 30 for illness. Some plans cover accidents from day one.</p></details>
+        <details class="reveal" style="--d:.15s"><summary>📋 Pre-existing condition</summary><p>Anything your dog already had before the policy began. Almost every plan excludes it; Generali Central covers it after 12 months.</p></details>
+        <details class="reveal" style="--d:.2s"><summary>🧾 Reimbursement</summary><p>You pay the vet first, then send bills and reports to get the money back. Keep every prescription and invoice.</p></details>
+        <details class="reveal" style="--d:.25s"><summary>⚖️ Third-party liability</summary><p>Pays if your dog bites someone or damages property and you're held responsible. Cheap, and worth it for big or excitable dogs.</p></details>
+        <details class="reveal" style="--d:.3s"><summary>🔄 Restoration</summary><p>If you use up your sum insured, some plans top it back up once a year for a new claim.</p></details>
+        <details class="reveal" style="--d:.35s"><summary>💉 Vaccination</summary><p>Not covered by any plan, but most require your dog to be up to date on vaccines for claims to be paid.</p></details>
       </div>
     </section>
 
     <!-- ============ BEFORE YOU BUY ============ -->
     <section class="before reveal">
-      <p class="eyebrow">Checklist</p>
       <h2 class="h2">Ask these <em>before you pay.</em></h2>
       <ol>
         <li>Is my dog's age and breed eligible, and until what age can I renew?</li>
@@ -154,12 +151,12 @@
 
     <!-- ============ ALSO ============ -->
     <section class="also reveal">
-      <div class="spot">
-        <h3><i data-icon="search"></i>Couldn't confirm</h3>
+      <div>
+        <h3>🔍 Couldn't confirm</h3>
         <ul id="unconfirmed"></ul>
       </div>
-      <div class="spot">
-        <h3><i data-icon="out"></i>Compare quotes elsewhere</h3>
+      <div>
+        <h3>🛒 Compare quotes elsewhere</h3>
         <ul id="markets"></ul>
       </div>
     </section>
@@ -168,22 +165,19 @@
   </main>
 
   <footer class="footer">
-    <div class="foot-word" aria-hidden="true">dogesh<b>bhai</b></div>
-    <div class="foot-row">
-      <p>Made with love for the good boys and girls of Delhi &amp; Gurugram.</p>
-      <nav class="foot-links" aria-label="Footer"><a href="index.html?type=boarding#explore">Pawtels</a><a href="index.html?type=vet#explore">Vet Bhai</a><a href="index.html?type=shelter#explore">Adopt-a-Bhai</a><a href="insure.html">Kavach</a></nav>
-    </div>
+    <div class="foot-word">dogesh<b>bhai</b></div>
+    <p>Made with love for the good boys and girls of Delhi &amp; Gurugram.</p>
   </footer>
 
   <!-- compare tray + dialog -->
   <div class="compare-tray" id="tray" hidden>
     <span id="trayText"></span>
-    <button class="btn btn-primary" id="trayGo" type="button">Compare <i data-icon="right"></i></button>
+    <button class="btn btn-lime" id="trayGo" type="button">Compare →</button>
     <button class="link-btn" id="trayClear" type="button">Clear</button>
   </div>
   <dialog class="compare-dlg" id="cmp" aria-labelledby="cmpTitle">
     <div class="cmp-inner">
-      <button class="close" id="cmpClose" aria-label="Close"><i data-icon="x"></i></button>
+      <button class="close" id="cmpClose" aria-label="Close">✕</button>
       <h3 id="cmpTitle">Side by side</h3>
       <div class="cmp-scroll"><table class="cmp-table" id="cmpTable"></table></div>
     </div>

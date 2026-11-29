@@ -1,7 +1,7 @@
-// Shared effects for every Dogesh Bhai page: line icons, the paw cursor,
-// word-by-word headlines, reveal on scroll, the scroll progress bar, a
-// spotlight that follows the mouse across cards, and magnetic buttons.
-// Mouse-only flourishes switch off for touch screens and reduced motion.
+// Shared effects for every Dogesh Bhai page: line icons, morning/night
+// theme, word-by-word headlines, reveal on scroll, the scroll progress bar,
+// paw prints on click and magnetic hero buttons. Mouse-only flourishes
+// switch off for touch screens and reduced motion.
 window.DB_FX = (() => {
   "use strict";
   const $ = (s) => document.querySelector(s);
@@ -82,68 +82,21 @@ window.DB_FX = (() => {
     requestAnimationFrame(step);
   }
 
-  // ---------- the paw cursor ----------
-  const CLICKABLE = 'a, button, [role="button"], label, select, summary, .qchip, .chip, [data-hot="1"]';
-  const TEXTY = 'input:not([type="checkbox"]):not([type="radio"]), textarea, [contenteditable="true"]';
-  function pawCursor() {
-    if (!fine) return;
-    document.documentElement.classList.add("has-paw");
-    const c = document.createElement("div");
-    c.className = "paw-cursor";
-    c.innerHTML = `<span class="pc-glow"></span>${icon("paw", "pc-paw")}`;
-    document.body.append(c);
-    let tx = -100, ty = -100, x = tx, y = ty, rot = 0, lastX = tx, shown = false, raf = 0, down = false;
-    const ease = calm ? 1 : 0.32;
-    const tick = () => {
-      x += (tx - x) * ease;
-      y += (ty - y) * ease;
-      const vx = tx - lastX; lastX = tx;
-      rot += ((calm ? 0 : Math.max(-28, Math.min(28, vx * 1.6))) - rot) * 0.18;
-      c.style.transform = `translate3d(${x}px, ${y}px, 0) rotate(${rot}deg)`;
-      raf = Math.abs(tx - x) + Math.abs(ty - y) + Math.abs(rot) > 0.2 ? requestAnimationFrame(tick) : 0;
-    };
-    const kick = () => { if (!raf) raf = requestAnimationFrame(tick); };
-    addEventListener("pointermove", (e) => {
-      if (e.pointerType !== "mouse") return;
-      tx = e.clientX; ty = e.clientY;
-      if (!shown) { x = tx; y = ty; shown = true; c.classList.add("on"); }
-      const t = e.target;
-      c.classList.toggle("is-text", !!(t.closest && t.closest(TEXTY)));
-      c.classList.toggle("is-link", !!(t.closest && t.closest(CLICKABLE)));
-      kick();
-    }, { passive: true });
-    document.addEventListener("pointerleave", () => { c.classList.remove("on"); shown = false; });
-    addEventListener("blur", () => { c.classList.remove("on"); shown = false; });
-    addEventListener("pointerdown", (e) => {
-      if (e.pointerType !== "mouse") return;
-      down = true;
-      c.classList.add("is-down");
-      if (!calm) stamp(e.clientX, e.clientY, rot);
-    });
-    addEventListener("pointerup", () => { if (down) { down = false; c.classList.remove("is-down"); } });
-  }
-  // a fading paw print where you click
-  function stamp(x, y, rot) {
+  // ---------- paw cursor ----------
+  // The paw itself is a native CSS cursor (styles.css), drawn by the system so
+  // it moves exactly like a normal pointer. Here we only drop a fading paw
+  // print where you click.
+  function stamp(x, y) {
     const s = document.createElement("span");
     s.className = "paw-stamp";
     s.innerHTML = icon("paw");
     s.style.left = `${x}px`;
     s.style.top = `${y}px`;
-    s.style.setProperty("--r", `${rot}deg`);
     document.body.append(s);
     s.addEventListener("animationend", () => s.remove());
   }
 
-  // ---------- spotlight on cards + magnetic buttons ----------
-  function spotlight() {
-    document.addEventListener("pointermove", (e) => {
-      const el = e.target.closest && e.target.closest(".spot");
-      if (!el) return;
-      const r = el.getBoundingClientRect();
-      el.style.setProperty("--sx", `${e.clientX - r.left}px`);
-      el.style.setProperty("--sy", `${e.clientY - r.top}px`);
-    }, { passive: true });
-  }
+  // ---------- magnetic hero buttons ----------
   function magnetic(root = document) {
     root.querySelectorAll(".magnetic").forEach((b) => {
       if (b.dataset.mag) return;
@@ -157,11 +110,11 @@ window.DB_FX = (() => {
   }
 
   // ---------- morning / night theme ----------
-  // "auto" follows the visitor's local clock (morning 6am–7pm); the toggle
+  // "auto" follows the visitor's local clock (morning 7am–6pm); the toggle
   // cycles auto → morning → night and remembers the choice on this device.
   const MODES = ["auto", "light", "dark"];
   const LABELS = { auto: "Auto: follows your clock", light: "Morning mode", dark: "Night mode" };
-  const byClock = () => { const h = new Date().getHours(); return h >= 6 && h < 19 ? "light" : "dark"; };
+  const byClock = () => { const h = new Date().getHours(); return h >= 7 && h < 18 ? "light" : "dark"; };
   function getMode() { try { const m = localStorage.getItem("db-theme"); return MODES.includes(m) ? m : "auto"; } catch { return "auto"; } }
   function applyTheme(mode = getMode()) {
     const theme = mode === "auto" ? byClock() : mode;
@@ -215,8 +168,10 @@ window.DB_FX = (() => {
     };
     addEventListener("scroll", onScroll, { passive: true });
     onScroll();
-    pawCursor();
-    if (fancy) { spotlight(); magnetic(); }
+    if (fancy) {
+      magnetic();
+      addEventListener("pointerdown", (e) => { if (e.pointerType === "mouse") stamp(e.clientX, e.clientY); }, { passive: true });
+    }
   }
 
   init();
