@@ -9,15 +9,16 @@
   const rupee = (n) => "₹" + Number(n).toLocaleString("en-IN");
 
   // What a pet parent can ask for, mapped onto the plans' cover keys
+  const IC = window.DB_FX.icon;
   const NEEDS = [
-    { key: "surgery", label: "🏥 Surgery & hospital", covers: ["surgery"] },
-    { key: "illness", label: "🤒 Illness", covers: ["illness"] },
-    { key: "opd", label: "🩺 Vet visits (OPD)", covers: ["opd"] },
-    { key: "critical", label: "🎗️ Cancer / serious illness", covers: ["critical"] },
-    { key: "liability", label: "⚖️ Bites & liability", covers: ["liability"] },
-    { key: "theft", label: "🔎 Lost or stolen", covers: ["theft"] },
-    { key: "death", label: "🕊️ Death cover", covers: ["death"] },
-    { key: "preexisting", label: "📋 Existing condition", covers: ["preexisting"] },
+    { key: "surgery", label: "Surgery & hospital", icon: "vet" },
+    { key: "illness", label: "Illness", icon: "heart" },
+    { key: "opd", label: "Vet visits (OPD)", icon: "calendar" },
+    { key: "critical", label: "Cancer / serious illness", icon: "sparkle" },
+    { key: "liability", label: "Bites & liability", icon: "shield" },
+    { key: "theft", label: "Lost or stolen", icon: "search" },
+    { key: "death", label: "Death cover", icon: "moon" },
+    { key: "preexisting", label: "Existing condition", icon: "clock" },
   ];
 
   const dog = { age: null, size: "", breed: "", budget: null, needs: new Set(), cheapest: false, text: "" };
@@ -143,8 +144,8 @@
     const { p, el } = a;
     const showWhy = isPick ? a.why.slice(0, 4) : p.highlights.slice(0, 2);
     const showWatch = isPick ? a.watch.slice(0, 3) : (el.ok ? [] : [el.why]);
-    return `<article class="plan${isPick ? " pick" : ""}${el.ok ? "" : " dim"}" style="animation-delay:${i * 60}ms">
-      ${isPick ? `<span class="p-rank">${i === 0 ? "🏆 Bhai's top pick" : `#${i + 1} pick`}</span>` : ""}
+    return `<article class="plan spot${isPick ? " pick" : ""}${el.ok ? "" : " dim"}" style="animation-delay:${i * 60}ms">
+      ${isPick ? `<span class="p-rank">${i === 0 ? `${IC("star")}Bhai's top pick` : `#${i + 1} pick`}</span>` : ""}
       <div class="p-head">
         <span class="p-logo" style="--c:${p.color}">${esc(initials(p.insurer))}</span>
         <div><h3>${esc(p.insurer)}</h3><small>${esc(p.plan)}${p.formerly ? ` · formerly ${esc(p.formerly)}` : ""}</small></div>
@@ -208,7 +209,7 @@
 
   // ---------- dog form ----------
   function renderNeeds() {
-    $("#needChips").innerHTML = NEEDS.map((n) => `<button type="button" class="chip${dog.needs.has(n.key) ? " on" : ""}" data-need="${n.key}" aria-pressed="${dog.needs.has(n.key)}">${n.label}</button>`).join("");
+    $("#needChips").innerHTML = NEEDS.map((n) => `<button type="button" class="chip${dog.needs.has(n.key) ? " on" : ""}" data-need="${n.key}" aria-pressed="${dog.needs.has(n.key)}">${IC(n.icon)}${n.label}</button>`).join("");
   }
   function syncForm(flash) {
     const set = (id, v) => {

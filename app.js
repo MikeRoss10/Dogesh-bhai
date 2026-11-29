@@ -13,7 +13,8 @@
   const DAYCARE = /daycare|day care|creche|crèche|day out|play/i;
   const state = { ...DEFAULTS, shown: PAGE, me: null };
   const LABEL = { vet: "Vet", boarding: "Boarding", shelter: "Shelter" };
-  const ICON = { vet: "🩺", boarding: "🏡", shelter: "🐾" };
+  const IC = window.DB_FX.icon;
+  const ICON = { vet: "vet", boarding: "home", shelter: "heart" };
 
   // ---------- Google Maps links (no API key needed) ----------
   const placeQuery = (p) => `${p.name}, ${p.address}`;
@@ -56,7 +57,8 @@
   };
 
   // avatar: initials on a colour picked from the id
-  const COLORS = ["#FFE1D1", "#EDE6FF", "#EEFBD3", "#DDF3FF", "#FFE3F0", "#FFF3C4"];
+  const COLORS = ["linear-gradient(135deg,#FFD3A1,#FF9466)", "linear-gradient(135deg,#DCD2FF,#A78BFA)", "linear-gradient(135deg,#B8F7EA,#5EEAD4)",
+    "linear-gradient(135deg,#FFC2D4,#FF5C8A)", "linear-gradient(135deg,#FFEBB5,#FFD27A)", "linear-gradient(135deg,#C7E9FF,#7DD3FC)"];
   const SKIP = new Set(["the", "dr", "dr.", "pet", "pets", "and", "&", "-", "a"]);
   function initials(name) {
     const w = name.replace(/[^\p{L}\p{N}\s]/gu, " ").split(/\s+/).filter((x) => x && !SKIP.has(x.toLowerCase()));
@@ -68,15 +70,15 @@
     return `<div class="av${big ? " big" : ""}" style="--c:${COLORS[hash(p.id) % COLORS.length]}">
       ${esc(initials(p.name))}
       ${ph ? `<img src="${photoUrl(ph, 200)}" alt="" loading="lazy" onerror="this.remove()">` : ""}
-      <span class="av-ico" aria-hidden="true">${ICON[p.type]}</span></div>`;
+      <span class="av-ico" aria-hidden="true">${IC(ICON[p.type])}</span></div>`;
   }
   function rateHtml(p) {
     if (p.rating == null) return `<span class="new">New listing</span>`;
-    return `<span class="rate"><span class="star" aria-hidden="true">★</span>${p.rating.toFixed(1)}
+    return `<span class="rate">${IC("star")}${p.rating.toFixed(1)}
       ${p.reviews ? `<small>(${fmt(p.reviews)})</small>` : ""}</span>
       ${p.ratingSource && p.ratingSource !== "Google" ? `<span class="src">${esc(p.ratingSource)}</span>` : ""}`;
   }
-  const kindHtml = (p) => `<span class="kind ${p.type}">${LABEL[p.type]}</span>${p.open24 ? `<span class="kind h24">24×7</span>` : ""}<span class="kind city">${esc(p.city || "Gurugram")}</span>`;
+  const kindHtml = (p) => `<span class="kind ${p.type}">${LABEL[p.type]}</span>${p.open24 ? `<span class="kind h24">${IC("clock")}24×7</span>` : ""}<span class="kind city">${esc(p.city || "Gurugram")}</span>`;
 
   // search index
   DATA.forEach((p) => {
@@ -141,10 +143,10 @@
   // ---------- cards ----------
   function card(p, i) {
     const call = p.phone
-      ? `<a class="btn btn-call" href="${telHref(p.phone)}">📞 Call</a>`
-      : `<a class="btn btn-line" href="${gOpen(p)}" target="_blank" rel="noopener" title="Phone number is on the Google Maps listing">📞 Get number</a>`;
+      ? `<a class="btn btn-call" href="${telHref(p.phone)}">${IC("phone")}Call</a>`
+      : `<a class="btn btn-glass" href="${gOpen(p)}" target="_blank" rel="noopener" title="Phone number is on the Google Maps listing">${IC("phone")}Get number</a>`;
     const dist = pc && !pc.unknown ? `${fmtKm(p._pd)} from ${pc.pin}` : p._d != null && state.me ? `${fmtKm(p._d)} away` : "";
-    return `<article class="card" data-id="${p.id}" style="animation-delay:${Math.min(i % PAGE, 10) * 35}ms">
+    return `<article class="card spot" data-id="${p.id}" style="animation-delay:${Math.min(i % PAGE, 10) * 35}ms">
       ${avatar(p)}
       <div class="c-main">
         <div class="c-top">${kindHtml(p)}${dist ? `<span class="dist">${dist}</span>` : ""}</div>
@@ -155,9 +157,9 @@
         ${p.price ? `<div class="price">${esc(p.price)}</div>` : ""}
         <div class="c-actions">
           ${call}
-          <a class="btn btn-ink" href="${gDir(p)}" target="_blank" rel="noopener">🧭 Directions</a>
+          <a class="btn btn-primary" href="${gDir(p)}" target="_blank" rel="noopener">${IC("nav")}Directions</a>
           <button class="btn ghost" data-open="${p.id}">Details</button>
-          <button class="btn ghost icon" data-share="${p.id}" aria-label="Share ${esc(p.name)}">↗</button>
+          <button class="btn ghost icon" data-share="${p.id}" aria-label="Share ${esc(p.name)}">${IC("share")}</button>
         </div>
       </div>
     </article>`;
@@ -171,7 +173,7 @@
     const note = $("#pinNote");
     if (pc && !pc.unknown) {
       const inPin = current.filter((p) => p.pincode === pc.pin).length;
-      note.innerHTML = `<span class="pn-ico">📮</span><div><b>${pc.pin}</b> · ${esc(pc.label)}<br><span>${inPin ? `${inPin} in this pincode, plus the nearest around it.` : "Nothing listed in this exact pincode yet, so here are the nearest places."}</span></div>`;
+      note.innerHTML = `<span class="pn-ico">${IC("pin")}</span><div><b>${pc.pin}</b> · ${esc(pc.label)}<br><span>${inPin ? `${inPin} in this pincode, plus the nearest around it.` : "Nothing listed in this exact pincode yet, so here are the nearest places."}</span></div>`;
       note.hidden = false;
     } else note.hidden = true;
 
@@ -216,44 +218,44 @@
   function brandStyle(style) {
     for (const l of style.layers) {
       const id = l.id, p = (l.paint = l.paint || {});
-      if (id === "background") p["background-color"] = "#FFF3E2";
-      else if (l.type === "fill" && /water/.test(id)) p["fill-color"] = "#D9CCFF";
-      else if (l.type === "line" && /waterway/.test(id)) p["line-color"] = "#C4B2FF";
-      else if (l.type === "fill" && /park|wood|grass/.test(id)) p["fill-color"] = "#E2F3C6";
-      else if (l.type === "fill" && /residential/.test(id)) p["fill-color"] = "#FCEBD4";
-      else if (id === "building") { p["fill-color"] = "#F6E1C6"; p["fill-outline-color"] = "#EBD2B0"; }
-      else if (l.type === "line" && /casing/.test(id)) p["line-color"] = "#EBD3B4";
-      else if (l.type === "line" && /highway|road|aeroway/.test(id)) p["line-color"] = "#FFFFFF";
-      else if (l.type === "line" && /rail/.test(id)) p["line-color"] = "#E8D6C0";
-      else if (l.type === "line" && /boundary/.test(id)) p["line-color"] = "#B69CFF";
-      else if (l.type === "raster") p["raster-opacity"] = 0.2;
+      if (id === "background") p["background-color"] = "#121019";
+      else if (l.type === "fill" && /water/.test(id)) p["fill-color"] = "#1D1934";
+      else if (l.type === "line" && /waterway/.test(id)) p["line-color"] = "#2A2350";
+      else if (l.type === "fill" && /park|wood|grass/.test(id)) p["fill-color"] = "#14201D";
+      else if (l.type === "fill" && /residential/.test(id)) p["fill-color"] = "#16131F";
+      else if (id === "building") { p["fill-color"] = "#1C1828"; p["fill-outline-color"] = "#241F33"; }
+      else if (l.type === "line" && /casing/.test(id)) p["line-color"] = "#1A1726";
+      else if (l.type === "line" && /motorway/.test(id)) p["line-color"] = "#4A3F66";
+      else if (l.type === "line" && /highway|road|aeroway/.test(id)) p["line-color"] = "#2C2640";
+      else if (l.type === "line" && /rail/.test(id)) p["line-color"] = "#262134";
+      else if (l.type === "line" && /boundary/.test(id)) p["line-color"] = "#5B4B8A";
+      else if (l.type === "fill") p["fill-color"] = "#15121E";
+      else if (l.type === "raster") p["raster-opacity"] = 0.08;
       else if (l.type === "symbol" && l.layout && l.layout["text-field"]) {
-        p["text-color"] = /city|town|village/.test(id) ? "#1B1B1F" : "#6B6475";
-        p["text-halo-color"] = "#FFF6E9";
-        p["text-halo-width"] = 1.6;
+        p["text-color"] = /city|town|village/.test(id) ? "#E9E3F2" : "#8F87A3";
+        p["text-halo-color"] = "#121019";
+        p["text-halo-width"] = 1.4;
       }
     }
     return style;
   }
-  // teardrop pin with a hard shadow and an emoji, drawn once per type
-  function pinImage(fill, emoji, big) {
-    const s = big ? 1.3 : 1, dpr = 2, w = 40 * s, h = 52 * s;
+  // glowing teardrop pin, drawn once per type
+  function pinImage(fill, big) {
+    const k = big ? 1.35 : 1, dpr = 2, w = 48 * k, h = 58 * k;
     const c = document.createElement("canvas");
     c.width = w * dpr; c.height = h * dpr;
     const x = c.getContext("2d");
     x.scale(dpr, dpr);
-    const drop = (ox, oy) => {
-      x.beginPath();
-      x.arc(w / 2 + ox, 18 * s + oy, 15 * s, Math.PI * 0.8, Math.PI * 0.2);
-      x.lineTo(w / 2 + ox, 46 * s + oy);
-      x.closePath();
-    };
-    x.fillStyle = "#1B1B1F"; drop(2.5, 2.5); x.fill();
-    x.fillStyle = fill; drop(0, 0); x.fill();
-    x.lineWidth = 2.5; x.strokeStyle = "#1B1B1F"; x.stroke();
-    x.font = `${15 * s}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`;
-    x.textAlign = "center"; x.textBaseline = "middle";
-    x.fillText(emoji, w / 2, 18.5 * s);
+    const cx = w / 2, cy = 21 * k, r = 13 * k;
+    x.beginPath();
+    x.arc(cx, cy, r, Math.PI * 0.8, Math.PI * 0.2);
+    x.lineTo(cx, 47 * k);
+    x.closePath();
+    x.shadowColor = fill; x.shadowBlur = big ? 22 : 12;
+    x.fillStyle = fill; x.fill();
+    x.shadowBlur = 0;
+    x.lineWidth = big ? 2.5 : 1.5; x.strokeStyle = "rgba(255,255,255,.85)"; x.stroke();
+    x.beginPath(); x.arc(cx, cy, 5 * k, 0, Math.PI * 2); x.fillStyle = "#0A0910"; x.fill();
     return { width: c.width, height: c.height, data: x.getImageData(0, 0, c.width, c.height).data };
   }
   async function initMap() {
@@ -267,21 +269,21 @@
       });
       map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
       map.on("load", () => {
-        const fills = { boarding: "#FF7A3D", vet: "#B69CFF", shelter: "#FF9EC7" };
+        const fills = { boarding: "#FF9466", vet: "#A78BFA", shelter: "#FF5C8A" };
         for (const t of Object.keys(fills)) {
-          map.addImage(`pin-${t}`, pinImage(fills[t], ICON[t]), { pixelRatio: 2 });
-          map.addImage(`pin-${t}-hl`, pinImage("#C6F36B", ICON[t], true), { pixelRatio: 2 });
+          map.addImage(`pin-${t}`, pinImage(fills[t]), { pixelRatio: 2 });
+          map.addImage(`pin-${t}-hl`, pinImage(fills[t], true), { pixelRatio: 2 });
         }
         map.addSource("places", { type: "geojson", data: { type: "FeatureCollection", features: [] }, cluster: true, clusterRadius: 46, clusterMaxZoom: 13 });
         const isCluster = ["has", "point_count"];
         map.addLayer({ id: "cluster-shadow", type: "circle", source: "places", filter: isCluster,
-          paint: { "circle-color": "#1B1B1F", "circle-radius": ["step", ["get", "point_count"], 17, 10, 21, 40, 26], "circle-translate": [3, 3] } });
+          paint: { "circle-color": ["step", ["get", "point_count"], "#A78BFA", 10, "#FF9466", 40, "#FF5C8A"], "circle-radius": ["step", ["get", "point_count"], 28, 10, 34, 40, 42], "circle-blur": 1, "circle-opacity": 0.55 } });
         map.addLayer({ id: "clusters", type: "circle", source: "places", filter: isCluster,
-          paint: { "circle-color": ["step", ["get", "point_count"], "#C6F36B", 10, "#FFE066", 40, "#FF7A3D"],
-            "circle-radius": ["step", ["get", "point_count"], 17, 10, 21, 40, 26], "circle-stroke-width": 2.5, "circle-stroke-color": "#1B1B1F" } });
+          paint: { "circle-color": ["step", ["get", "point_count"], "#A78BFA", 10, "#FF9466", 40, "#FF5C8A"],
+            "circle-radius": ["step", ["get", "point_count"], 16, 10, 20, 40, 25], "circle-stroke-width": 1.5, "circle-stroke-color": "rgba(255,255,255,.75)" } });
         map.addLayer({ id: "cluster-count", type: "symbol", source: "places", filter: isCluster,
           layout: { "text-field": ["get", "point_count_abbreviated"], "text-font": ["Noto Sans Bold"], "text-size": 13, "text-allow-overlap": true },
-          paint: { "text-color": "#1B1B1F" } });
+          paint: { "text-color": "#0A0910" } });
         map.addLayer({ id: "pins", type: "symbol", source: "places", filter: ["!", isCluster],
           layout: { "icon-image": ["concat", "pin-", ["get", "type"]], "icon-anchor": "bottom", "icon-allow-overlap": true } });
 
@@ -298,10 +300,10 @@
             <div class="row">${p.phone ? `<a class="call" href="${telHref(p.phone)}">Call</a>` : ""}<a class="go" href="${gDir(p)}" target="_blank" rel="noopener">Directions</a><a href="#" data-open="${p.id}">Details</a></div></div>`).addTo(map);
           highlightCard(p.id);
         });
-        const paw = "url(assets/cursor/paw.svg) 15 5, pointer";
+        // tell the paw cursor when it's over something clickable
         for (const l of ["clusters", "pins"]) {
-          map.on("mouseenter", l, () => { map.getCanvas().style.cursor = paw; });
-          map.on("mouseleave", l, () => { map.getCanvas().style.cursor = ""; });
+          map.on("mouseenter", l, () => { map.getCanvasContainer().dataset.hot = "1"; });
+          map.on("mouseleave", l, () => { delete map.getCanvasContainer().dataset.hot; });
         }
         mapState = "ready";
         fitKey = "";
@@ -325,7 +327,7 @@
     if (state.me) {
       if (!meMarker) {
         const el = Object.assign(document.createElement("div"), { title: "You" });
-        el.style.cssText = "width:18px;height:18px;border-radius:50%;background:#C6F36B;border:3px solid #1B1B1F;box-shadow:0 0 0 6px rgba(198,243,107,.45)";
+        el.style.cssText = "width:16px;height:16px;border-radius:50%;background:#5EEAD4;border:3px solid #0A0910;box-shadow:0 0 0 6px rgba(94,234,212,.3),0 0 22px #5EEAD4";
         meMarker = new maplibregl.Marker({ element: el });
       }
       meMarker.setLngLat([state.me.lng, state.me.lat]).addTo(map);
@@ -365,10 +367,10 @@
     const call = $("#dCall");
     if (p.phone) {
       $("#dPhone").innerHTML = `<a href="${telHref(p.phone)}">${esc(p.phone)}</a>`;
-      call.href = telHref(p.phone); call.textContent = "📞 Call"; call.removeAttribute("target");
+      call.href = telHref(p.phone); call.innerHTML = IC("phone") + "Call"; call.removeAttribute("target");
     } else {
       $("#dPhone").textContent = "Not listed yet. Check the Google Maps listing.";
-      call.href = gOpen(p); call.textContent = "📞 Get number"; call.target = "_blank";
+      call.href = gOpen(p); call.innerHTML = IC("phone") + "Get number"; call.target = "_blank";
     }
     const wa = waHref(p);
     $("#dWa").hidden = !wa; if (wa) $("#dWa").href = wa;
@@ -411,7 +413,7 @@
     $("#sosList").innerHTML = vets.slice(0, 15).map((p, i) => `<li style="animation-delay:${i * 40}ms">
       <b>${esc(p.name)}</b>
       <small>${state.me ? `${fmtKm(p._d)} · ` : ""}${p.rating != null ? `★ ${p.rating.toFixed(1)} · ` : ""}${esc(p.area)}, ${esc(p.city)}</small>
-      ${p.phone ? `<a class="btn btn-call" href="${telHref(p.phone)}">📞 Call</a>` : `<a class="btn btn-ink" href="${gDir(p)}" target="_blank" rel="noopener">🧭 Go</a>`}
+      ${p.phone ? `<a class="btn btn-call" href="${telHref(p.phone)}">${IC("phone")}Call</a>` : `<a class="btn btn-primary" href="${gDir(p)}" target="_blank" rel="noopener">${IC("nav")}Go</a>`}
     </li>`).join("");
   }
   $("#sosClose").addEventListener("click", () => closeDialog(sos));
@@ -511,14 +513,14 @@
     if (/^\d+$/.test(t)) {
       const count = (pin) => DATA.filter((p) => p.pincode === pin).length;
       Object.keys(PINS).filter((p) => p.startsWith(t)).slice(0, 8).forEach((pin) =>
-        out.push({ kind: "pin", value: pin, main: `${pin} · ${PINS[pin][2]}`, side: count(pin) ? `${count(pin)} here` : "nearest", ico: "📮" }));
+        out.push({ kind: "pin", value: pin, main: `${pin} · ${PINS[pin][2]}`, side: count(pin) ? `${count(pin)} here` : "nearest", ico: IC("pin") }));
       return out;
     }
     const areas = AREAS.filter((a) => norm(a.name).includes(t))
       .sort((a, b) => norm(b.name).startsWith(t) - norm(a.name).startsWith(t) || b.n - a.n).slice(0, 4);
-    if (areas.length) out.push({ head: "Areas" }, ...areas.map((a) => ({ kind: "area", value: a.name, main: a.name, side: `${a.city} · ${a.n}`, ico: "📍" })));
+    if (areas.length) out.push({ head: "Areas" }, ...areas.map((a) => ({ kind: "area", value: a.name, main: a.name, side: `${a.city} · ${a.n}`, ico: IC("map") })));
     const places = DATA.filter((p) => norm(p.name).includes(t)).sort((a, b) => score(b) - score(a)).slice(0, 5);
-    if (places.length) out.push({ head: "Places" }, ...places.map((p) => ({ kind: "place", value: p.id, main: p.name, side: `${p.area}`, ico: ICON[p.type] })));
+    if (places.length) out.push({ head: "Places" }, ...places.map((p) => ({ kind: "place", value: p.id, main: p.name, side: `${p.area}`, ico: IC(ICON[p.type]) })));
     return out;
   }
   function showSuggestions() {
@@ -651,7 +653,7 @@
     // map toggle (tablet/mobile)
     $("#mapFab").addEventListener("click", () => {
       const on = document.body.classList.toggle("show-map");
-      $("#mapFab span").textContent = on ? "📋 List" : "🗺️ Map";
+      $("#mapFab span").textContent = on ? "List" : "Map";
       if (on) { fitKey = ""; updateMap(); }
     });
     let wasDesktop = desktop();
