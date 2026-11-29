@@ -6,7 +6,8 @@
   <title>Bhai Ka Kavach: Dog Insurance in India, Decoded</title>
   <meta name="description" content="Every dog insurance plan in India, compared in plain words: HDFC ERGO, Bajaj, Generali Central, ICICI Lombard, Digit, Universal Sompo, New India and more. Tell us about your dog and get the plans that fit.">
   <meta name="theme-color" content="#0A0910">
-  <meta name="color-scheme" content="dark">
+  <meta name="color-scheme" content="light dark">
+  <script>/* pick morning/night before first paint to avoid a flash */(function(){var m;try{m=localStorage.getItem("db-theme")}catch(e){}var h=new Date().getHours();var t=m==="light"||m==="dark"?m:(h>=6&&h<19?"light":"dark");document.documentElement.dataset.theme=t;document.documentElement.dataset.themeMode=m||"auto"})()</script>
   <meta property="og:title" content="Bhai Ka Kavach: dog insurance, decoded">
   <meta property="og:description" content="Every dog insurance plan in India, compared in plain words. Tell Bhai about your dog, get the plans that fit.">
   <meta property="og:image" content="assets/img/kavach.webp">
@@ -33,6 +34,7 @@
       <a href="index.html?type=shelter#explore">Adopt-a-Bhai</a>
       <a href="insure.html" aria-current="page"><i data-icon="shield"></i>Kavach</a>
     </nav>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch colours"></button>
     <a class="btn btn-sos" href="index.html#explore"><span class="pulse" aria-hidden="true"></span>Find a vet</a>
   </header>
 

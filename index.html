@@ -6,7 +6,8 @@
   <title>Dogesh Bhai: Pet Boardings, Vets & Shelters in Delhi and Gurugram</title>
   <meta name="description" content="You'd never leave them with just anyone. Find trusted pet boardings, daycares, vets and dog shelters across Delhi and Gurugram. Search any pincode, call in one tap, no sign-up.">
   <meta name="theme-color" content="#0A0910">
-  <meta name="color-scheme" content="dark">
+  <meta name="color-scheme" content="light dark">
+  <script>/* pick morning/night before first paint to avoid a flash */(function(){var m;try{m=localStorage.getItem("db-theme")}catch(e){}var h=new Date().getHours();var t=m==="light"||m==="dark"?m:(h>=6&&h<19?"light":"dark");document.documentElement.dataset.theme=t;document.documentElement.dataset.themeMode=m||"auto"})()</script>
   <meta property="og:title" content="Dogesh Bhai: You'd never leave them with just anyone.">
   <meta property="og:description" content="Boardings, vets and dog shelters across Delhi and Gurugram. Search any pincode. Call in one tap. No sign-up.">
   <meta property="og:image" content="assets/img/hero.webp">
@@ -35,6 +36,7 @@
       <a href="#explore" data-jump="shelter" title="Shelters &amp; rescues">Adopt-a-Bhai</a>
       <a href="insure.html" class="nav-new" title="Dog insurance, decoded"><i data-icon="shield"></i>Kavach</a>
     </nav>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch colours"></button>
     <button class="btn btn-sos" data-sos type="button"><span class="pulse" aria-hidden="true"></span>Emergency</button>
   </header>
 

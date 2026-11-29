@@ -215,30 +215,54 @@
     m.textContent = "The map couldn't load right now. The list still works, and every place has Google Maps directions.";
     m.hidden = false;
   }
+  // Map colours for each theme, applied to the OpenFreeMap base layers
+  const MAP_COLORS = {
+    dark: { bg: "#121019", water: "#1D1934", waterway: "#2A2350", park: "#14201D", res: "#16131F", bld: "#1C1828", bldLine: "#241F33",
+      casing: "#1A1726", motorway: "#4A3F66", road: "#2C2640", rail: "#262134", boundary: "#5B4B8A", fill: "#15121E", raster: 0.08,
+      city: "#E9E3F2", label: "#8F87A3", halo: "#121019" },
+    light: { bg: "#FFF3E2", water: "#D9CCFF", waterway: "#C4B2FF", park: "#E2F3C6", res: "#FCEBD4", bld: "#F6E1C6", bldLine: "#EBD2B0",
+      casing: "#EBD3B4", motorway: "#FFFFFF", road: "#FFFFFF", rail: "#E8D6C0", boundary: "#B69CFF", fill: "#F7EEDF", raster: 0.2,
+      city: "#1B1B1F", label: "#6B6475", halo: "#FFF6E9" },
+  };
+  function paintFor(l, theme) {
+    const c = MAP_COLORS[theme] || MAP_COLORS.dark, id = l.id;
+    if (id === "background") return { "background-color": c.bg };
+    if (l.type === "fill" && /water/.test(id)) return { "fill-color": c.water };
+    if (l.type === "line" && /waterway/.test(id)) return { "line-color": c.waterway };
+    if (l.type === "fill" && /park|wood|grass/.test(id)) return { "fill-color": c.park };
+    if (l.type === "fill" && /residential/.test(id)) return { "fill-color": c.res };
+    if (id === "building") return { "fill-color": c.bld, "fill-outline-color": c.bldLine };
+    if (l.type === "line" && /casing/.test(id)) return { "line-color": c.casing };
+    if (l.type === "line" && /motorway/.test(id)) return { "line-color": c.motorway };
+    if (l.type === "line" && /highway|road|aeroway/.test(id)) return { "line-color": c.road };
+    if (l.type === "line" && /rail/.test(id)) return { "line-color": c.rail };
+    if (l.type === "line" && /boundary/.test(id)) return { "line-color": c.boundary };
+    if (l.type === "fill") return { "fill-color": c.fill };
+    if (l.type === "raster") return { "raster-opacity": c.raster };
+    if (l.type === "symbol" && l.layout && l.layout["text-field"]) {
+      return { "text-color": /city|town|village/.test(id) ? c.city : c.label, "text-halo-color": c.halo, "text-halo-width": 1.4 };
+    }
+    return {};
+  }
+  const BASE_LAYERS = new Set();
   function brandStyle(style) {
+    const theme = window.DB_FX.theme();
     for (const l of style.layers) {
-      const id = l.id, p = (l.paint = l.paint || {});
-      if (id === "background") p["background-color"] = "#121019";
-      else if (l.type === "fill" && /water/.test(id)) p["fill-color"] = "#1D1934";
-      else if (l.type === "line" && /waterway/.test(id)) p["line-color"] = "#2A2350";
-      else if (l.type === "fill" && /park|wood|grass/.test(id)) p["fill-color"] = "#14201D";
-      else if (l.type === "fill" && /residential/.test(id)) p["fill-color"] = "#16131F";
-      else if (id === "building") { p["fill-color"] = "#1C1828"; p["fill-outline-color"] = "#241F33"; }
-      else if (l.type === "line" && /casing/.test(id)) p["line-color"] = "#1A1726";
-      else if (l.type === "line" && /motorway/.test(id)) p["line-color"] = "#4A3F66";
-      else if (l.type === "line" && /highway|road|aeroway/.test(id)) p["line-color"] = "#2C2640";
-      else if (l.type === "line" && /rail/.test(id)) p["line-color"] = "#262134";
-      else if (l.type === "line" && /boundary/.test(id)) p["line-color"] = "#5B4B8A";
-      else if (l.type === "fill") p["fill-color"] = "#15121E";
-      else if (l.type === "raster") p["raster-opacity"] = 0.08;
-      else if (l.type === "symbol" && l.layout && l.layout["text-field"]) {
-        p["text-color"] = /city|town|village/.test(id) ? "#E9E3F2" : "#8F87A3";
-        p["text-halo-color"] = "#121019";
-        p["text-halo-width"] = 1.4;
-      }
+      BASE_LAYERS.add(l.id);
+      l.paint = Object.assign(l.paint || {}, paintFor(l, theme));
     }
     return style;
   }
+  // recolour the live map when morning/night switches
+  addEventListener("db-theme", (e) => {
+    if (mapState !== "ready") return;
+    for (const l of map.getStyle().layers) {
+      if (!BASE_LAYERS.has(l.id)) continue;
+      for (const [k, v] of Object.entries(paintFor(l, e.detail.theme))) {
+        try { map.setPaintProperty(l.id, k, v); } catch { /* property not valid for this layer */ }
+      }
+    }
+  });
   // glowing teardrop pin, drawn once per type
   function pinImage(fill, big) {
     const k = big ? 1.35 : 1, dpr = 2, w = 48 * k, h = 58 * k;

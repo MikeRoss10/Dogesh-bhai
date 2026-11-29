@@ -169,3 +169,38 @@
   .df-head small { display: block; width: 100%; }
   .compare-tray { width: calc(100% - 24px); justify-content: space-between; padding-left: 16px; }
 }
+
+/* ============================================================
+   Morning mode for Kavach
+   ============================================================ */
+[data-theme="light"] .ask { background: rgba(255, 255, 255, .7); }
+[data-theme="light"] .ask textarea, [data-theme="light"] .df-field select, [data-theme="light"] .df-age { background: #FFFFFF; }
+[data-theme="light"] .df-field option { background: #fff; color: #1B1B1F; }
+[data-theme="light"] .dog-form { background: radial-gradient(120% 160% at 100% 0%, rgba(182, 156, 255, .35), transparent 55%), rgba(255, 255, 255, .6); }
+@keyframes flashLight { 0%, 100% { background: #fff; } 25% { background: #C6F36B; } }
+[data-theme="light"] .df-field.flash select, [data-theme="light"] .df-field.flash .df-age { animation-name: flashLight; }
+[data-theme="light"] .plan.pick { background: radial-gradient(120% 90% at 0% 0%, rgba(255, 122, 61, .14), transparent 60%), rgba(255, 255, 255, .7); }
+[data-theme="light"] .plan.pick:first-child { background: linear-gradient(180deg, #FFF8E0, rgba(255, 255, 255, .85) 45%); box-shadow: 0 0 0 1px rgba(255, 122, 61, .35), 0 30px 70px -30px rgba(255, 122, 61, .5), var(--hi); }
+[data-theme="light"] .p-facts div { background: rgba(255, 246, 233, .8); }
+[data-theme="light"] .p-tag { background: #FFF3C4; color: #7A5600; border-color: rgba(122, 86, 0, .2); }
+[data-theme="light"] .p-tag.gov { background: #EDE6FF; color: #4B2FB0; border-color: rgba(75, 47, 176, .2); }
+[data-theme="light"] .p-tag.no { background: #FFE0E0; color: #A3243A; border-color: rgba(163, 36, 58, .2); }
+[data-theme="light"] .cv.yes { background: #EEFBD3; border-color: #9ED04A; color: #3D6B00; }
+[data-theme="light"] .cv.opt { background: #FFF6D6; border-color: #EBCB5A; color: #7A5600; }
+[data-theme="light"] .cv.no { border-color: rgba(27, 27, 31, .12); }
+[data-theme="light"] .p-why li::before { box-shadow: none; }
+[data-theme="light"] .p-watch li::before { box-shadow: none; }
+[data-theme="light"] .cmp-check:has(input:checked) { background: #C6F36B; border-color: rgba(27, 27, 31, .3); }
+[data-theme="light"] .jargon details[open] { background: #FFE066; border-color: rgba(27, 27, 31, .15); }
+[data-theme="light"] .before { background: #1B1B1F; color: #fff; border-color: #1B1B1F; }
+[data-theme="light"] .before .eyebrow { color: rgba(255, 255, 255, .55); }
+[data-theme="light"] .before .h2 em { background: linear-gradient(120deg, #C6F36B, #FFE066); -webkit-background-clip: text; background-clip: text; }
+[data-theme="light"] .before ol { color: #E6E2EC; }
+[data-theme="light"] .compare-tray { background: rgba(255, 255, 255, .95); }
+[data-theme="light"] .compare-dlg { background: rgba(255, 250, 243, .98); }
+[data-theme="light"] .compare-dlg::backdrop { background: rgba(27, 27, 31, .35); }
+[data-theme="light"] .cmp-table thead th { background: #FFE066; }
+[data-theme="light"] .cmp-table .yes { color: #2C7A00; }
+[data-theme="light"] .cmp-table .opt { color: #9A6B00; }
+[data-theme="light"] .cmp-table .no { color: #B42318; }
+[data-theme="light"] .cmp-table tr.sec th { background: #EDE6FF; color: #4B2FB0; }

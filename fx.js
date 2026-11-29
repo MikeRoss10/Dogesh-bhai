@@ -156,7 +156,54 @@ window.DB_FX = (() => {
     });
   }
 
+  // ---------- morning / night theme ----------
+  // "auto" follows the visitor's local clock (morning 6am–7pm); the toggle
+  // cycles auto → morning → night and remembers the choice on this device.
+  const MODES = ["auto", "light", "dark"];
+  const LABELS = { auto: "Auto: follows your clock", light: "Morning mode", dark: "Night mode" };
+  const byClock = () => { const h = new Date().getHours(); return h >= 6 && h < 19 ? "light" : "dark"; };
+  function getMode() { try { const m = localStorage.getItem("db-theme"); return MODES.includes(m) ? m : "auto"; } catch { return "auto"; } }
+  function applyTheme(mode = getMode()) {
+    const theme = mode === "auto" ? byClock() : mode;
+    const root = document.documentElement;
+    const changed = root.dataset.theme !== theme;
+    root.dataset.theme = theme;
+    root.dataset.themeMode = mode;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.content = theme === "light" ? "#FFF6E9" : "#0A0910";
+    const btn = document.getElementById("themeBtn");
+    if (btn) {
+      btn.innerHTML = icon(mode === "auto" ? "clock" : theme === "light" ? "sun" : "moon") + `<span>${mode === "auto" ? "Auto" : theme === "light" ? "Morning" : "Night"}</span>`;
+      btn.title = `${LABELS[mode]}. Click to switch.`;
+      btn.setAttribute("aria-label", `${LABELS[mode]}. Click to switch.`);
+    }
+    if (changed) dispatchEvent(new CustomEvent("db-theme", { detail: { theme } }));
+    return theme;
+  }
+  function themeToggle() {
+    const btn = document.getElementById("themeBtn");
+    if (!btn) return;
+    btn.addEventListener("click", () => {
+      const next = MODES[(MODES.indexOf(getMode()) + 1) % MODES.length];
+      try { localStorage.setItem("db-theme", next); } catch { /* storage unavailable */ }
+      document.documentElement.classList.add("theme-anim");
+      applyTheme(next);
+      setTimeout(() => document.documentElement.classList.remove("theme-anim"), 700);
+      const t = document.getElementById("toast");
+      if (t) {
+        t.textContent = next === "auto" ? `Auto mode: ${byClock() === "light" ? "morning" : "night"} colours for your time of day` : next === "light" ? "Morning mode ☀️" : "Night mode 🌙";
+        t.classList.add("show");
+        clearTimeout(t._h);
+        t._h = setTimeout(() => t.classList.remove("show"), 2400);
+      }
+    });
+    // keep auto mode in step with the clock while the page stays open
+    setInterval(() => { if (getMode() === "auto") applyTheme("auto"); }, 5 * 60 * 1000);
+  }
+
   function init() {
+    applyTheme();
+    themeToggle();
     hydrateIcons();
     $$(".words").forEach(splitWords);
     reveal();
@@ -173,5 +220,5 @@ window.DB_FX = (() => {
   }
 
   init();
-  return { fancy, reveal, countUp, icon, hydrateIcons };
+  return { fancy, reveal, countUp, icon, hydrateIcons, theme: () => document.documentElement.dataset.theme };
 })();
