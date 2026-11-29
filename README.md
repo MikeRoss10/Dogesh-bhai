@@ -1,13 +1,15 @@
 # 🐾 Dogesh Bhai
 
-A cheerful, no-sign-up directory of **pet boardings, daycares and vets in Gurgaon**.
+A cheerful, no-sign-up directory of **pet boardings, daycares, vets and dog shelters across Delhi and Gurugram**.
 
-- 100+ listings: boardings, daycares, clinics and 24×7 pet hospitals
-- Search by **name, area or pincode**
-- Filter by **rating**, area, pincode and **open 24×7**; sort by best match, rating, reviews or **nearest to me**
-- **Google Maps integration**: one-tap directions, an embedded map on every listing, and a map view of all places
-- Shareable links (filters and the open listing are kept in the URL)
-- Pure static site (HTML/CSS/JS) with no build step, so it deploys anywhere (Vercel, Netlify, GitHub Pages)
+- Boardings, daycares, clinics, 24×7 pet hospitals, and dog shelters and rescues
+- Search by **pincode, area or name**, with suggestions as you type. Every Delhi and Gurugram pincode works: you get the places in that pincode, then the nearest ones around it
+- Filter by type, city, **rating**, open 24×7, "can call" and daycare; sort by most loved, rating, reviews or **nearest to me**
+- One-tap **Call**, **WhatsApp** and **Google Maps directions**
+- A brand-styled map (MapLibre + OpenFreeMap) with clustered pins
+- An emergency sheet of 24×7 vets, nearest first
+- Illustrations made in Canva; a doggy cursor with paw-print trails; motion throughout (all disabled for people who prefer reduced motion)
+- Pure static site plus one tiny serverless function (`api/photo.js`), so there's no build step
 
 ## Run locally
 
@@ -17,16 +19,24 @@ npx serve .        # or: python3 -m http.server
 
 ## Data
 
-Listings live in `data/listings.js`. They were collected from public sources (Google Maps, Justdial, Practo, PetBacker and business websites), and each rating shows its source.
+- `data/listings.js`: every place. Most come from Google Maps (exact pin, phone, rating, reviews). `ratingSource`/`phoneSource` say where each figure came from.
+- `data/pincodes.js`: every Delhi and Gurugram pincode with its centre (India Post directory, with bad coordinates corrected from Google).
 
-To refresh everything from **Google Maps** (exact pins, live Google ratings and review counts, place IDs, and discovery of new places):
+### Adding more places
 
 ```bash
+# discover vets, boardings and dog shelters across Delhi and Gurugram
+GOOGLE_MAPS_API_KEY=your_key node scripts/collect-ncr.mjs            # everything
+GOOGLE_MAPS_API_KEY=your_key node scripts/collect-ncr.mjs --delhi    # or one part: --delhi, --gurugram, --shelters
+
+# refresh places not yet linked to Google (or all of them with --force)
 GOOGLE_MAPS_API_KEY=your_key node scripts/fetch-google-places.mjs
 ```
 
-The key needs **Places API (New)** enabled.
+The collector saves after every request and records finished map areas in `data/collect-state.json`, so if Google's daily quota runs out, running it again the next day continues where it stopped. The key needs **Places API (New)**; without a billing account Google allows only about 150 searches a day.
+
+Photos are shown automatically once Google returns them. They're served through `/api/photo`, which reads `GOOGLE_MAPS_API_KEY` from the Vercel project's environment.
 
 ## Deploy
 
-The repo is connected to Vercel. Every push to the production branch deploys automatically. No build settings are needed.
+The repo is connected to Vercel, so every push to the production branch deploys automatically.

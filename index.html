@@ -3,20 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Dogesh Bhai: Trusted Pet Boarding & Vets in Gurgaon</title>
-  <meta name="description" content="You'd never leave them with just anyone. Find Gurgaon's most-loved pet boardings, daycares and vets, with real Google ratings, one-tap calls and directions. No sign-up.">
+  <title>Dogesh Bhai: Pet Boardings, Vets & Shelters in Delhi and Gurugram</title>
+  <meta name="description" content="You'd never leave them with just anyone. Find trusted pet boardings, daycares, vets and dog shelters across Delhi and Gurugram. Search any pincode, call in one tap, no sign-up.">
   <meta name="theme-color" content="#FFF6E9">
   <meta property="og:title" content="Dogesh Bhai: You'd never leave them with just anyone.">
-  <meta property="og:description" content="Gurgaon's pet boardings and vets, rated by fellow pet parents. Call in one tap. No sign-up.">
+  <meta property="og:description" content="Boardings, vets and dog shelters across Delhi and Gurugram. Search any pincode. Call in one tap. No sign-up.">
+  <meta property="og:image" content="assets/img/hero.webp">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="preload" as="image" href="assets/img/hero.webp">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#explore">Skip to listings</a>
+  <div class="scroll-progress" aria-hidden="true"><span class="bar"></span><span class="runner">🐕</span></div>
 
   <!-- ============ NAV ============ -->
   <header class="nav" id="nav">
@@ -27,7 +30,8 @@
     <nav class="nav-links" aria-label="Main">
       <a href="#explore" data-jump="boarding">Boardings</a>
       <a href="#explore" data-jump="vet">Vets</a>
-      <a href="#checklist">Pre-trip checklist</a>
+      <a href="#explore" data-jump="shelter">Shelters</a>
+      <a href="#checklist">Checklist</a>
     </nav>
     <button class="btn btn-sos" data-sos type="button"><span class="pulse" aria-hidden="true"></span>Emergency</button>
   </header>
@@ -36,75 +40,74 @@
     <!-- ============ HERO ============ -->
     <section class="hero">
       <div class="hero-copy">
-        <p class="kicker"><span class="dot"></span> For Gurgaon's pet parents</p>
-        <h1>You'd never leave them with <em>just anyone.</em></h1>
-        <p class="lead">Find boardings and vets other pet parents swear by. Real Google ratings, one-tap calls, directions in a second. No sign-up, no spam.</p>
+        <p class="kicker reveal"><span class="dot"></span> For pet parents in Delhi &amp; Gurugram</p>
+        <h1 class="words" aria-label="You'd never leave them with just anyone.">You'd never leave them with <em>just anyone.</em></h1>
+        <p class="lead reveal" style="--d:.5s">Boardings, vets and dog shelters other pet parents swear by. Search any pincode, call in one tap. No sign-up, no spam.</p>
 
-        <form class="searchbar" id="searchForm" role="search" onsubmit="return false">
-          <span class="sb-ico" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="22" height="22"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
-          </span>
-          <input id="q" type="search" autocomplete="off" placeholder="Name, sector or pincode, e.g. 122018" aria-label="Search by name, sector or pincode">
-          <button class="btn btn-ink" id="goBtn" type="button">Search</button>
-        </form>
+        <div class="search-wrap reveal" style="--d:.65s">
+          <form class="searchbar" id="searchForm" role="search" onsubmit="return false">
+            <span class="sb-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+            </span>
+            <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Pincode, area or name, e.g. 110017"
+              aria-label="Search by pincode, area or name" role="combobox" aria-expanded="false" aria-controls="suggest" aria-autocomplete="list">
+            <button class="btn btn-ink" id="goBtn" type="button">Search</button>
+          </form>
+          <ul class="suggest" id="suggest" role="listbox" hidden></ul>
+        </div>
 
-        <div class="hero-meta">
-          <span><b id="mTotal">325</b> places</span>
-          <span><b id="mCall">240</b> one-tap calls</span>
-          <span><b id="m24">50</b> vets open 24×7</span>
+        <div class="quick reveal" style="--d:.8s" id="quick">
+          <button class="qchip qchip-near" data-chip="near" type="button">📍 Near me</button>
+          <button class="qchip" data-q="110017" type="button">Saket 110017</button>
+          <button class="qchip" data-q="Lajpat Nagar" type="button">Lajpat Nagar</button>
+          <button class="qchip" data-q="Dwarka" type="button">Dwarka</button>
+          <button class="qchip" data-q="Rohini" type="button">Rohini</button>
+          <button class="qchip" data-q="122002" type="button">DLF 122002</button>
+          <button class="qchip" data-q="Sohna" type="button">Sohna Road</button>
         </div>
       </div>
 
-      <div class="hero-art" aria-hidden="true">
-        <div class="blob"></div>
-        <img class="sticker-dog" src="assets/dog-sticker.svg" alt="" width="300" height="300">
-        <div class="tag-sticker t1">📞 call in <i>one tap</i></div>
-        <div class="tag-sticker t2">📍 Sector 56</div>
-        <div class="tag-sticker t3">🦴 cage-free</div>
-
-        <div class="chat">
-          <div class="chat-head">
-            <span class="chat-av">🐶</span>
-            <div><b>Bruno's staycation</b><small>online</small></div>
-          </div>
-          <div class="chat-body">
-            <p class="msg in m1">Bruno's all settled in 🏡</p>
-            <p class="msg in m2 vid"><span>▶</span> zoomies on the lawn</p>
-            <p class="msg out m3">Did he eat?? 🥺</p>
-            <p class="msg in m4">Cleaned the bowl. Asked for seconds 😄</p>
-            <p class="msg typing m5"><i></i><i></i><i></i></p>
-          </div>
-        </div>
+      <div class="hero-art" id="heroArt" aria-hidden="true">
+        <div class="hero-frame"><img src="assets/img/hero.webp" alt="" width="1400" height="788"></div>
+        <div class="float-card fc1"><b id="mTotal">550</b><span>trusted places</span></div>
+        <div class="float-card fc2"><b id="mShelter">45</b><span>dog shelters</span></div>
+        <div class="bubble b-in">Bruno ate his whole bowl 😄</div>
+        <div class="bubble b-out">You're the best 🥺</div>
+        <span class="spark s1">✦</span><span class="spark s2">✦</span><span class="spark s3">🐾</span>
       </div>
     </section>
 
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
     <!-- ============ INTENTS ============ -->
     <section class="intents" aria-labelledby="intentTitle">
-      <h2 id="intentTitle" class="h2">What does your furball need <em>today?</em></h2>
+      <h2 id="intentTitle" class="h2 reveal">What does your furball need <em>today?</em></h2>
       <div class="intent-grid">
-        <button class="intent i-travel" data-intent="travel">
-          <span class="i-emoji">🧳</span>
-          <b>I'm travelling</b>
-          <span>Boardings &amp; pet resorts for a happy staycation</span>
-          <span class="i-go">→</span>
+        <button class="intent reveal" style="--d:.05s" data-intent="travel">
+          <span class="i-img"><img src="assets/img/boarding.webp" alt="" loading="lazy" width="720" height="720"></span>
+          <span class="i-txt"><b>I'm travelling</b><span>Boardings &amp; pet resorts for a happy staycation</span></span>
+          <span class="i-go" aria-hidden="true">→</span>
         </button>
-        <button class="intent i-day" data-intent="daycare">
-          <span class="i-emoji">☀️</span>
-          <b>Daycare while I work</b>
-          <span>Play, naps and new friends till you're back</span>
-          <span class="i-go">→</span>
+        <button class="intent reveal" style="--d:.12s" data-intent="daycare">
+          <span class="i-img"><img src="assets/img/daycare.webp" alt="" loading="lazy" width="720" height="900"></span>
+          <span class="i-txt"><b>Daycare while I work</b><span>Play, naps and new friends till you're back</span></span>
+          <span class="i-go" aria-hidden="true">→</span>
         </button>
-        <button class="intent i-vet" data-intent="vet">
-          <span class="i-emoji">🩺</span>
-          <b>Check-up or shots</b>
-          <span>Clinics &amp; hospitals with the best reviews</span>
-          <span class="i-go">→</span>
+        <button class="intent reveal" style="--d:.19s" data-intent="vet">
+          <span class="i-img"><img src="assets/img/vet.webp" alt="" loading="lazy" width="720" height="720"></span>
+          <span class="i-txt"><b>Check-up or shots</b><span>Clinics &amp; hospitals with the best reviews</span></span>
+          <span class="i-go" aria-hidden="true">→</span>
         </button>
-        <button class="intent i-sos" data-sos>
-          <span class="i-emoji">🚨</span>
-          <b>It's an emergency</b>
-          <span>Nearest vets open right now, call in one tap</span>
-          <span class="i-go">→</span>
+        <button class="intent reveal" style="--d:.26s" data-intent="shelter">
+          <span class="i-img"><img src="assets/img/shelter.webp" alt="" loading="lazy" width="720" height="720"></span>
+          <span class="i-txt"><b>Adopt or help a stray</b><span>Shelters &amp; rescues doing the good work</span></span>
+          <span class="i-go" aria-hidden="true">→</span>
+        </button>
+        <button class="intent intent-sos reveal" style="--d:.33s" data-sos>
+          <span class="siren" aria-hidden="true">🚨</span>
+          <span class="i-txt"><b>It's an emergency</b><span>Vets open 24×7, nearest first. Call in one tap.</span></span>
+          <span class="i-go" aria-hidden="true">→</span>
         </button>
       </div>
     </section>
@@ -117,6 +120,12 @@
             <button class="tab active" data-type="all" role="tab" aria-selected="true">All</button>
             <button class="tab" data-type="boarding" role="tab" aria-selected="false">🏡 Boardings</button>
             <button class="tab" data-type="vet" role="tab" aria-selected="false">🩺 Vets</button>
+            <button class="tab" data-type="shelter" role="tab" aria-selected="false">🐾 Shelters</button>
+          </div>
+          <div class="seg" role="group" aria-label="City">
+            <button class="seg-btn active" data-city="all">Both</button>
+            <button class="seg-btn" data-city="Delhi">Delhi</button>
+            <button class="seg-btn" data-city="Gurugram">Gurugram</button>
           </div>
           <div class="results-count" id="resultsCount" aria-live="polite"></div>
         </div>
@@ -142,34 +151,48 @@
 
       <div class="split">
         <div class="list-col">
+          <div class="pin-note" id="pinNote" hidden></div>
           <div class="list" id="list"></div>
           <div class="empty" id="empty" hidden>
             <img src="assets/dog-sticker.svg" alt="" width="110" height="110">
-            <h3>Ruff, nothing here.</h3>
-            <p>Try a nearby sector or pincode, or loosen a filter.</p>
+            <h3 id="emptyTitle">Ruff, nothing here.</h3>
+            <p id="emptyText">Try a nearby pincode or area, or loosen a filter.</p>
             <button class="btn btn-ink" id="emptyReset">Clear filters</button>
           </div>
           <button class="btn btn-line more" id="moreBtn" hidden>Show more</button>
         </div>
         <div class="map-col" id="mapCol">
           <div id="map" aria-label="Map of listings"></div>
+          <div class="map-legend" aria-hidden="true"><span><i class="lg boarding"></i>Boarding</span><span><i class="lg vet"></i>Vet</span><span><i class="lg shelter"></i>Shelter</span></div>
+          <div class="map-msg" id="mapMsg" hidden></div>
         </div>
       </div>
       <button class="map-fab" id="mapFab" type="button"><span>🗺️ Map</span></button>
     </section>
 
     <!-- ============ SOS BAND ============ -->
-    <section class="band">
+    <section class="band reveal">
       <div>
         <h2 class="h2 light">For the 2am <em>"is this normal?"</em> moments.</h2>
-        <p>One tap shows the nearest vets marked open 24×7, with a Call button right there.</p>
+        <p>One tap shows vets open 24×7, nearest first, with a Call button right there.</p>
       </div>
       <button class="btn btn-lime" data-sos>🚨 Find a vet now</button>
     </section>
 
+    <!-- ============ ADOPT ============ -->
+    <section class="adopt reveal">
+      <img src="assets/img/shelter.webp" alt="Three rescued puppies under a heart sign" loading="lazy" width="720" height="720">
+      <div>
+        <p class="kicker"><span class="dot pink"></span> Adopt, don't shop</p>
+        <h2 class="h2">Thousands of indies are waiting for <em>their person.</em></h2>
+        <p>Delhi and Gurugram's shelters and rescues need adopters, fosters, volunteers and donations. Find one near you and give them a call.</p>
+        <button class="btn btn-ink" data-intent="shelter">🐾 See shelters near me</button>
+      </div>
+    </section>
+
     <!-- ============ CHECKLIST ============ -->
     <section class="checklist" id="checklist">
-      <div class="cl-card">
+      <div class="cl-card reveal">
         <div class="cl-head">
           <h2 class="h2">The pet parent's <em>pre-trip</em> checklist</h2>
           <div class="cl-progress"><div class="bar"><span id="clBar"></span></div><b id="clCount">0/6</b></div>
@@ -188,16 +211,16 @@
 
     <!-- ============ PROMISE ============ -->
     <section class="promise">
-      <article><span>⭐</span><h3>Ratings you can trust</h3><p>Real Google ratings with review counts, never paid placements.</p></article>
-      <article><span>📞</span><h3>Call, don't wait</h3><p>One tap to call or WhatsApp. No forms, no "we'll get back to you".</p></article>
-      <article><span>🙅</span><h3>No sign-up. Ever.</h3><p>Open the site, find your place, go. That's it.</p></article>
+      <article class="reveal"><span>⭐</span><h3>Ratings you can trust</h3><p>Real Google ratings with review counts, never paid placements.</p></article>
+      <article class="reveal" style="--d:.1s"><span>📞</span><h3>Call, don't wait</h3><p>One tap to call or WhatsApp. No forms, no "we'll get back to you".</p></article>
+      <article class="reveal" style="--d:.2s"><span>🙅</span><h3>No sign-up. Ever.</h3><p>Open the site, find your place, go. That's it.</p></article>
     </section>
   </main>
 
   <footer class="footer">
     <div class="foot-word">dogesh<b>bhai</b></div>
-    <p>Made with love for the good boys and girls of Gurgaon.</p>
-    <p class="fine">Listings, ratings and phone numbers come from Google Maps and other public sources and can change. Please call ahead to confirm timings and availability.</p>
+    <p>Made with love for the good boys and girls of Delhi &amp; Gurugram.</p>
+    <p class="fine">Listings, ratings and phone numbers come from Google Maps and other public sources and can change. Please call ahead to confirm timings and availability. Map data © OpenStreetMap contributors, OpenFreeMap.</p>
   </footer>
 
   <!-- ============ DETAIL DRAWER ============ -->
@@ -221,6 +244,7 @@
       <dl class="d-info">
         <div><dt>📍 Address</dt><dd id="dAddr"></dd></div>
         <div><dt>📞 Phone</dt><dd id="dPhone"></dd></div>
+        <div id="dWebRow"><dt>🌐 Website</dt><dd><a id="dWeb" target="_blank" rel="noopener"></a></dd></div>
         <div id="dPriceRow"><dt>💰 Price</dt><dd id="dPrice"></dd></div>
       </dl>
       <div class="tags" id="dTags"></div>
@@ -251,8 +275,8 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="vendor/leaflet/leaflet.js"></script>
   <script src="data/listings.js"></script>
+  <script src="data/pincodes.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

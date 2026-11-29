@@ -34,7 +34,8 @@ window.LISTINGS = [
     "placeId": "ChIJIesjWF2MeGcRZ0z35LIjvDI",
     "phone": "+91 6355 093 941",
     "phoneSource": "Google",
-    "website": "https://furrvy.com/"
+    "website": "https://furrvy.com/",
+    "city": "Gurugram"
   },
   {
     "id": "furrvy-58",
@@ -57,7 +58,8 @@ window.LISTINGS = [
     "placeId": "ChIJI0oF174hDTkR8-4JOsXPKTM",
     "phone": "+91 6355 093 941",
     "phoneSource": "Google",
-    "website": "https://furrvy.com/"
+    "website": "https://furrvy.com/",
+    "city": "Gurugram"
   },
   {
     "id": "happy-pettings",
@@ -80,7 +82,8 @@ window.LISTINGS = [
     "phoneSource": "Google",
     "open24": false,
     "placeId": "ChIJj_NHjvghDTkROPdrMXWUcHo",
-    "website": "https://www.happypettings.com/"
+    "website": "https://www.happypettings.com/",
+    "city": "Gurugram"
   },
   {
     "id": "pankaj-dog",
@@ -98,7 +101,8 @@ window.LISTINGS = [
       "Boarding",
       "Training"
     ],
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "pet-lovers-hut",
@@ -121,7 +125,8 @@ window.LISTINGS = [
     "placeId": "ChIJ1Q8CrYghDTkRByjznsC90Wg",
     "phone": "+91 97100 07381",
     "phoneSource": "Google",
-    "website": "https://dogboardinggurgaon.com/"
+    "website": "https://dogboardinggurgaon.com/",
+    "city": "Gurugram"
   },
   {
     "id": "snoop-dogs",
@@ -143,7 +148,8 @@ window.LISTINGS = [
     "placeId": "ChIJp83Vym8XDTkRyXaYq6wyn-A",
     "phone": "+91 87009 09296",
     "phoneSource": "Google",
-    "website": "https://snoopdogspetcare.com/"
+    "website": "https://snoopdogspetcare.com/",
+    "city": "Gurugram"
   },
   {
     "id": "buddy-pets",
@@ -165,7 +171,8 @@ window.LISTINGS = [
     "placeId": "ChIJ9eB7qk4ZDTkRmwDvOE_GLUQ",
     "phone": "+91 84484 89140",
     "phoneSource": "Google",
-    "website": "https://www.buddypets.co.in/"
+    "website": "https://www.buddypets.co.in/",
+    "city": "Gurugram"
   },
   {
     "id": "lucy-pet-home",
@@ -184,7 +191,8 @@ window.LISTINGS = [
       "Dogs & rabbits"
     ],
     "price": "From ₹850 / night",
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "tail-magic",
@@ -203,7 +211,8 @@ window.LISTINGS = [
     ],
     "phone": "+91 98180 48057",
     "phoneSource": "magicpin",
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "pawsome-paradise",
@@ -225,7 +234,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 88009 70401",
     "phoneSource": "Google",
-    "website": "https://youtube.com/@pawsomepetvlogs?si=n_LsH4XvKzk_JtA4"
+    "website": "https://youtube.com/@pawsomepetvlogs?si=n_LsH4XvKzk_JtA4",
+    "city": "Gurugram"
   },
   {
     "id": "pawing-guests",
@@ -245,7 +255,8 @@ window.LISTINGS = [
     "placeId": "ChIJ8VMU9pEjDTkRdLBeHf-yb7I",
     "ratingSource": "Google",
     "phone": "+91 79825 38789",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "pet-zone",
@@ -263,7 +274,8 @@ window.LISTINGS = [
       "Dog hostel",
       "Training"
     ],
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "golden-pet-farm",
@@ -280,7 +292,8 @@ window.LISTINGS = [
       "Farm boarding",
       "Open 24 hours"
     ],
-    "open24": true
+    "open24": true,
+    "city": "Gurugram"
   },
   {
     "id": "barks-meows",
@@ -302,7 +315,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 89293 47650",
     "phoneSource": "Google",
-    "website": "http://www.barksandmeows.in/"
+    "website": "http://www.barksandmeows.in/",
+    "city": "Gurugram"
   },
   {
     "id": "bark-spark",
@@ -325,7 +339,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 97161 09619",
     "phoneSource": "Google",
-    "website": "http://barkandspark.pet/"
+    "website": "http://barkandspark.pet/",
+    "city": "Gurugram"
   },
   {
     "id": "tails-coffee",
@@ -347,7 +362,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 92055 53533",
     "phoneSource": "Google",
-    "website": "https://tailsncoffee.com/"
+    "website": "https://tailsncoffee.com/",
+    "city": "Gurugram"
   },
   {
     "id": "oma-pet",
@@ -369,7 +385,8 @@ window.LISTINGS = [
     "placeId": "ChIJoZD90sgbDTkRg0X1d_CjAhc",
     "phone": "+91 99907 74979",
     "phoneSource": "Google",
-    "website": "https://www.omapetboarding.com/"
+    "website": "https://www.omapetboarding.com/",
+    "city": "Gurugram"
   },
   {
     "id": "dogs-inn",
@@ -391,7 +408,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 80768 99491",
     "phoneSource": "Google",
-    "website": "http://www.dogsinnn.in/"
+    "website": "http://www.dogsinnn.in/",
+    "city": "Gurugram"
   },
   {
     "id": "skrd",
@@ -415,7 +433,8 @@ window.LISTINGS = [
     "placeId": "ChIJY1_cV1kYDTkRBK2U_AEqzww",
     "phone": "+91 99111 16896",
     "phoneSource": "Google",
-    "website": "https://www.skrdvet.com/"
+    "website": "https://www.skrdvet.com/",
+    "city": "Gurugram"
   },
   {
     "id": "pet-chikitsa",
@@ -437,7 +456,8 @@ window.LISTINGS = [
     "placeId": "ChIJ7yV_BegYDTkR0bLNd1WAoEY",
     "phone": "+91 73030 22201",
     "phoneSource": "Google",
-    "website": "https://www.petchikitsa.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp"
+    "website": "https://www.petchikitsa.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+    "city": "Gurugram"
   },
   {
     "id": "elite-vets",
@@ -459,7 +479,8 @@ window.LISTINGS = [
     "placeId": "ChIJqwae9JwZDTkRWO6WXMl2Lxs",
     "phone": "+91 92663 95550",
     "phoneSource": "Google",
-    "website": "http://www.theelitevets.in/"
+    "website": "http://www.theelitevets.in/",
+    "city": "Gurugram"
   },
   {
     "id": "vetic-45",
@@ -482,7 +503,8 @@ window.LISTINGS = [
     "phoneSource": "Google",
     "open24": true,
     "placeId": "ChIJkaiaRDkZDTkRvuC4TOQgPOQ",
-    "website": "https://vetic.in/clinics/gurgaon/sector-45?utm_source=organic"
+    "website": "https://vetic.in/clinics/gurgaon/sector-45?utm_source=organic",
+    "city": "Gurugram"
   },
   {
     "id": "vetic-gcr",
@@ -505,7 +527,8 @@ window.LISTINGS = [
     "open24": false,
     "placeId": "ChIJ83EeFRsZDTkRj99epp0c0XU",
     "ratingSource": "Google",
-    "website": "https://vetic.in/clinics/gurgaon/golf-course-road?utm_source=organic"
+    "website": "https://vetic.in/clinics/gurgaon/golf-course-road?utm_source=organic",
+    "city": "Gurugram"
   },
   {
     "id": "vetic-galleria",
@@ -527,7 +550,8 @@ window.LISTINGS = [
     "open24": false,
     "placeId": "ChIJL63ufGIZDTkRoexsoEDcg9M",
     "ratingSource": "Google",
-    "website": "https://vetic.in/clinics/gurgaon/galleria-market?utm_source=organic"
+    "website": "https://vetic.in/clinics/gurgaon/galleria-market?utm_source=organic",
+    "city": "Gurugram"
   },
   {
     "id": "pet-care-surgery",
@@ -550,7 +574,8 @@ window.LISTINGS = [
     "placeId": "ChIJ4RLm59wYDTkRp21_Eo3Br_8",
     "phone": "+91 124 404 7047",
     "phoneSource": "Google",
-    "website": "https://www.getpetcare.in/"
+    "website": "https://www.getpetcare.in/",
+    "city": "Gurugram"
   },
   {
     "id": "dr-ruhil",
@@ -572,7 +597,8 @@ window.LISTINGS = [
     "open24": false,
     "placeId": "ChIJc9Qs2j8jDTkRE59bYhRk69Q",
     "phone": "+91 98919 14530",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "cgs",
@@ -594,7 +620,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 93110 14490",
     "phoneSource": "Google",
-    "website": "https://www.cgshospital.com/"
+    "website": "https://www.cgshospital.com/",
+    "city": "Gurugram"
   },
   {
     "id": "cp-vet",
@@ -616,7 +643,8 @@ window.LISTINGS = [
     "placeId": "ChIJWzQ5buEYDTkRR69t9W0DN_8",
     "phone": "+91 99582 20651",
     "phoneSource": "Google",
-    "website": "http://cpvet.in/"
+    "website": "http://cpvet.in/",
+    "city": "Gurugram"
   },
   {
     "id": "chhillar",
@@ -632,7 +660,8 @@ window.LISTINGS = [
     "tags": [
       "Clinic"
     ],
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "dlf-pet-clinic",
@@ -652,7 +681,8 @@ window.LISTINGS = [
     "placeId": "ChIJFSXU6NIYDTkRwcVPpY-Gv5o",
     "ratingSource": "Google",
     "phone": "+91 124 235 2009",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "pets-detective",
@@ -670,7 +700,8 @@ window.LISTINGS = [
       "Affordable"
     ],
     "price": "Consult ₹300",
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "canwad",
@@ -691,7 +722,8 @@ window.LISTINGS = [
     "placeId": "ChIJYZfkdawZDTkR1xem5qryVrw",
     "ratingSource": "Google",
     "phone": "+91 98102 25681",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "josan-23",
@@ -711,7 +743,8 @@ window.LISTINGS = [
     "placeId": "ChIJxTEBXikZDTkRN8tKzKIiRnY",
     "ratingSource": "Google",
     "phone": "+91 98102 91453",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "metro-pet",
@@ -732,7 +765,8 @@ window.LISTINGS = [
     "open24": false,
     "placeId": "ChIJg7hRi4YZDTkRUaTPqfDU_24",
     "phone": "+91 98102 91453",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "dcc",
@@ -755,7 +789,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 93115 60101",
     "phoneSource": "Google",
-    "website": "http://www.dccpets.in/"
+    "website": "http://www.dccpets.in/",
+    "city": "Gurugram"
   },
   {
     "id": "josan-care",
@@ -776,7 +811,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 124 427 2684",
     "phoneSource": "Google",
-    "website": "http://www.jpcvet.com/contact.html"
+    "website": "http://www.jpcvet.com/contact.html",
+    "city": "Gurugram"
   },
   {
     "id": "vet-planet",
@@ -797,7 +833,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 99116 09095",
     "phoneSource": "Google",
-    "website": "http://www.vet-planet.com/"
+    "website": "http://www.vet-planet.com/",
+    "city": "Gurugram"
   },
   {
     "id": "avc",
@@ -819,7 +856,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 99900 70026",
     "phoneSource": "Google",
-    "website": "https://avcpethospital.com/"
+    "website": "https://avcpethospital.com/",
+    "city": "Gurugram"
   },
   {
     "id": "cessna",
@@ -841,7 +879,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 76763 65365",
     "phoneSource": "Google",
-    "website": "https://www.cessnalifeline.com/"
+    "website": "https://www.cessnalifeline.com/",
+    "city": "Gurugram"
   },
   {
     "id": "vetlyf",
@@ -862,7 +901,8 @@ window.LISTINGS = [
     "open24": true,
     "placeId": "ChIJ97dkuTw9DTkRrHjVAUbyAFY",
     "ratingSource": "Google",
-    "website": "http://www.vetlyf.com/"
+    "website": "http://www.vetlyf.com/",
+    "city": "Gurugram"
   },
   {
     "id": "k9-paradise",
@@ -884,7 +924,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 98916 02676",
     "phoneSource": "Google",
-    "website": "http://www.thek9paradise.in/"
+    "website": "http://www.thek9paradise.in/",
+    "city": "Gurugram"
   },
   {
     "id": "aravali-kennel",
@@ -906,7 +947,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 98216 86029",
     "phoneSource": "Google",
-    "website": "http://aravalikennelzone.com/"
+    "website": "http://aravalikennelzone.com/",
+    "city": "Gurugram"
   },
   {
     "id": "kaahu",
@@ -926,7 +968,8 @@ window.LISTINGS = [
     "placeId": "ChIJLZiNABwjDTkRMubY4p4iaI8",
     "ratingSource": "Google",
     "phone": "+91 93113 83677",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "pooch-resort",
@@ -947,7 +990,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 70650 00256",
     "phoneSource": "Google",
-    "website": "https://poochpetresort.com/"
+    "website": "https://poochpetresort.com/",
+    "city": "Gurugram"
   },
   {
     "id": "chirps-whistle",
@@ -968,7 +1012,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 81782 57514",
     "phoneSource": "Google",
-    "website": "https://www.chirpsandwhistle.in/?utm_source=google&utm_medium=organic&utm_campaign=gbp_listing&utm_content=website_button"
+    "website": "https://www.chirpsandwhistle.in/?utm_source=google&utm_medium=organic&utm_campaign=gbp_listing&utm_content=website_button",
+    "city": "Gurugram"
   },
   {
     "id": "tutus-place",
@@ -984,7 +1029,8 @@ window.LISTINGS = [
     "tags": [
       "Home boarding"
     ],
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "bark-n-stay",
@@ -1007,7 +1053,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 78273 48886",
     "phoneSource": "Google",
-    "website": "https://barknstay.in/"
+    "website": "https://barknstay.in/",
+    "city": "Gurugram"
   },
   {
     "id": "orchid-petals",
@@ -1026,7 +1073,8 @@ window.LISTINGS = [
       "Training"
     ],
     "open24": false,
-    "placeId": "ChIJ992_uIQiDTkRlNM8tcKpgQs"
+    "placeId": "ChIJ992_uIQiDTkRlNM8tcKpgQs",
+    "city": "Gurugram"
   },
   {
     "id": "woofpack",
@@ -1042,7 +1090,8 @@ window.LISTINGS = [
     "tags": [
       "Home boarding"
     ],
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "pet-inn",
@@ -1060,7 +1109,8 @@ window.LISTINGS = [
       "Budget"
     ],
     "price": "From ₹300 / night",
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "doggos-heaven",
@@ -1082,7 +1132,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 84484 61071",
     "phoneSource": "Google",
-    "website": "http://www.doggosheaven.com/"
+    "website": "http://www.doggosheaven.com/",
+    "city": "Gurugram"
   },
   {
     "id": "explorer-pet",
@@ -1099,7 +1150,8 @@ window.LISTINGS = [
     "tags": [
       "Home boarding"
     ],
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "pets-at-home",
@@ -1119,7 +1171,8 @@ window.LISTINGS = [
     "placeId": "ChIJuxiXyHYZDTkRpzPnGYPCmMU",
     "ratingSource": "Google",
     "phone": "+91 87430 31053",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "petzovia",
@@ -1142,7 +1195,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 83686 11207",
     "phoneSource": "Google",
-    "website": "http://www.petzovia.in/"
+    "website": "http://www.petzovia.in/",
+    "city": "Gurugram"
   },
   {
     "id": "cherrys",
@@ -1161,7 +1215,8 @@ window.LISTINGS = [
       "Photo updates"
     ],
     "price": "From ₹700 / night",
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "colonels-farm",
@@ -1184,7 +1239,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 98739 19341",
     "phoneSource": "Google",
-    "website": "https://www.colonelsfarm.in/"
+    "website": "https://www.colonelsfarm.in/",
+    "city": "Gurugram"
   },
   {
     "id": "pet-grooming-studio",
@@ -1206,7 +1262,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 99992 28232",
     "phoneSource": "Google",
-    "website": "https://gurgaon.petgroomingstudio.in/book-now"
+    "website": "https://gurgaon.petgroomingstudio.in/book-now",
+    "city": "Gurugram"
   },
   {
     "id": "fur-ball-story",
@@ -1228,7 +1285,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 95601 06752",
     "phoneSource": "Google",
-    "website": "http://furballstory.com/"
+    "website": "http://furballstory.com/",
+    "city": "Gurugram"
   },
   {
     "id": "ms-happy-pet",
@@ -1251,7 +1309,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 98111 30059",
     "phoneSource": "Google",
-    "website": "https://mshappypet.in/"
+    "website": "https://mshappypet.in/",
+    "city": "Gurugram"
   },
   {
     "id": "happy-pet-resort",
@@ -1274,7 +1333,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 93110 19103",
     "phoneSource": "Google",
-    "website": "https://thehappypetresort.com/"
+    "website": "https://thehappypetresort.com/",
+    "city": "Gurugram"
   },
   {
     "id": "alfa-11",
@@ -1293,7 +1353,8 @@ window.LISTINGS = [
     ],
     "phone": "+91 98109 64472",
     "phoneSource": "magicpin",
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "vetic-57",
@@ -1315,7 +1376,8 @@ window.LISTINGS = [
     "open24": false,
     "placeId": "ChIJc95-xucjDTkR59sYvaF_Ix8",
     "ratingSource": "Google",
-    "website": "https://vetic.in/clinics/gurgaon/sector-57?utm_source=organic"
+    "website": "https://vetic.in/clinics/gurgaon/sector-57?utm_source=organic",
+    "city": "Gurugram"
   },
   {
     "id": "vetic-sohna",
@@ -1337,7 +1399,8 @@ window.LISTINGS = [
     "open24": true,
     "placeId": "ChIJB-yd_XcjDTkRTiOey_v7wxo",
     "ratingSource": "Google",
-    "website": "https://vetic.in/clinics/gurgaon/sohna-road?utm_source=organic"
+    "website": "https://vetic.in/clinics/gurgaon/sohna-road?utm_source=organic",
+    "city": "Gurugram"
   },
   {
     "id": "vetic-82a",
@@ -1356,7 +1419,8 @@ window.LISTINGS = [
     ],
     "phone": "+91 89290 43121",
     "phoneSource": "Vetic",
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "vetic-15",
@@ -1374,7 +1438,8 @@ window.LISTINGS = [
     ],
     "phone": "+91 89290 43121",
     "phoneSource": "Vetic",
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "asha-holistic",
@@ -1397,7 +1462,8 @@ window.LISTINGS = [
     "placeId": "ChIJ_5S7QeIjDTkRJlb7Da_0PUI",
     "phone": "+91 70700 97676",
     "phoneSource": "Google",
-    "website": "https://ashaholistic.life/?utm_source=google&utm_medium=business_profile&utm_campaign=main_link_to_website_localo"
+    "website": "https://ashaholistic.life/?utm_source=google&utm_medium=business_profile&utm_campaign=main_link_to_website_localo",
+    "city": "Gurugram"
   },
   {
     "id": "pet-well",
@@ -1420,7 +1486,8 @@ window.LISTINGS = [
     "placeId": "ChIJAUXEBYMiDTkRt9Wbg3ArRWE",
     "phone": "+91 97178 84108",
     "phoneSource": "Google",
-    "website": "https://drsristipetwellhospital.com/"
+    "website": "https://drsristipetwellhospital.com/",
+    "city": "Gurugram"
   },
   {
     "id": "happy-paws",
@@ -1443,7 +1510,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 99113 79399",
     "phoneSource": "Google",
-    "website": "https://www.facebook.com/dr.ketakitoley/"
+    "website": "https://www.facebook.com/dr.ketakitoley/",
+    "city": "Gurugram"
   },
   {
     "id": "vet-4-pet",
@@ -1461,7 +1529,8 @@ window.LISTINGS = [
       "Affordable"
     ],
     "price": "Consult ₹200",
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "star-pets",
@@ -1484,7 +1553,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 99719 76487",
     "phoneSource": "Google",
-    "website": "https://starpets.in/"
+    "website": "https://starpets.in/",
+    "city": "Gurugram"
   },
   {
     "id": "pet-n-vet",
@@ -1507,7 +1577,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 98130 76970",
     "phoneSource": "Google",
-    "website": "http://petnvet.shop/"
+    "website": "http://petnvet.shop/",
+    "city": "Gurugram"
   },
   {
     "id": "animalia",
@@ -1525,7 +1596,8 @@ window.LISTINGS = [
       "Polyclinic"
     ],
     "price": "Consult ₹600",
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "dr-pooja",
@@ -1547,7 +1619,8 @@ window.LISTINGS = [
     "phoneSource": "Google",
     "open24": false,
     "placeId": "ChIJ41nvYKsZDTkRvApovr2cbes",
-    "website": "https://www.bringyy.com/"
+    "website": "https://www.bringyy.com/",
+    "city": "Gurugram"
   },
   {
     "id": "4-paws",
@@ -1567,7 +1640,8 @@ window.LISTINGS = [
     "open24": false,
     "placeId": "ChIJ8V5tdIgZDTkR1h-NpSDTzlk",
     "phone": "+91 85275 44310",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "bmr",
@@ -1583,7 +1657,8 @@ window.LISTINGS = [
     "tags": [
       "Clinic"
     ],
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "cp-vet-pv",
@@ -1604,7 +1679,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 97172 37914",
     "phoneSource": "Google",
-    "website": "http://cpvet.in/"
+    "website": "http://cpvet.in/",
+    "city": "Gurugram"
   },
   {
     "id": "maxpetz-pv",
@@ -1626,7 +1702,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 98103 83815",
     "phoneSource": "Google",
-    "website": "https://www.maxpetz.com/location/maxpetz-palam-vihar"
+    "website": "https://www.maxpetz.com/location/maxpetz-palam-vihar",
+    "city": "Gurugram"
   },
   {
     "id": "maxpetz-sl2",
@@ -1648,7 +1725,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 98103 93915",
     "phoneSource": "Google",
-    "website": "https://www.maxpetz.com/location/maxpetz-gurugram"
+    "website": "https://www.maxpetz.com/location/maxpetz-gurugram",
+    "city": "Gurugram"
   },
   {
     "id": "pet-hospital-shelter",
@@ -1666,7 +1744,8 @@ window.LISTINGS = [
       "Hospital",
       "Boarding"
     ],
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "vatika-pet",
@@ -1687,7 +1766,8 @@ window.LISTINGS = [
     "placeId": "ChIJAfPOsX89DTkR2QoS2EM4tEo",
     "ratingSource": "Google",
     "phone": "+91 72900 19005",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "pet-life",
@@ -1707,7 +1787,8 @@ window.LISTINGS = [
     "open24": false,
     "placeId": "ChIJnclo85c9DTkRIX2-FNvKc0k",
     "phone": "+91 78378 30800",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "furrvana",
@@ -1729,7 +1810,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 88261 23438",
     "phoneSource": "Google",
-    "website": "http://www.furrvana.co.in/"
+    "website": "http://www.furrvana.co.in/",
+    "city": "Gurugram"
   },
   {
     "id": "companion-care",
@@ -1751,7 +1833,8 @@ window.LISTINGS = [
     "phoneSource": "Google",
     "open24": false,
     "placeId": "ChIJqxtMazMXDTkRTpJvhtXg_x4",
-    "website": "https://www.companioncarepetclinic.com/"
+    "website": "https://www.companioncarepetclinic.com/",
+    "city": "Gurugram"
   },
   {
     "id": "vetopia",
@@ -1772,7 +1855,8 @@ window.LISTINGS = [
     "placeId": "ChIJ-2b8n8cZDTkRdNaZUxnN04g",
     "ratingSource": "Google",
     "phone": "+91 74043 46034",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "south-city-pet",
@@ -1789,7 +1873,8 @@ window.LISTINGS = [
       "Clinic",
       "Surgery"
     ],
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "dr-soni",
@@ -1805,7 +1890,8 @@ window.LISTINGS = [
     "tags": [
       "Clinic"
     ],
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "santosh-pet",
@@ -1821,7 +1907,8 @@ window.LISTINGS = [
     "tags": [
       "Clinic"
     ],
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "pets-lifeline",
@@ -1841,7 +1928,8 @@ window.LISTINGS = [
     "placeId": "ChIJ3YvbuEIZDTkRzAwwHXi2aH0",
     "ratingSource": "Google",
     "phone": "+91 80767 57522",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "pets-life-care",
@@ -1857,7 +1945,8 @@ window.LISTINGS = [
     "tags": [
       "Clinic"
     ],
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "govt-vet",
@@ -1876,7 +1965,8 @@ window.LISTINGS = [
     ],
     "open24": false,
     "placeId": "ChIJJ5Uf_YgXDTkRKEvmUDJj-Tw",
-    "ratingSource": "Google"
+    "ratingSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "golf-course-vets",
@@ -1897,7 +1987,8 @@ window.LISTINGS = [
     "open24": false,
     "placeId": "ChIJe2Y8HrMYDTkRfUjeB1wxAFc",
     "ratingSource": "Google",
-    "website": "https://golfcoursevets.com/?utm_source=google&utm_medium=business_profile&utm_campaign=main_link_to_website_localo"
+    "website": "https://golfcoursevets.com/?utm_source=google&utm_medium=business_profile&utm_campaign=main_link_to_website_localo",
+    "city": "Gurugram"
   },
   {
     "id": "paws-claws",
@@ -1918,7 +2009,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 99711 91027",
     "phoneSource": "Google",
-    "website": "https://paws-and-claws-pet-c-td7e.bolt.host/"
+    "website": "https://paws-and-claws-pet-c-td7e.bolt.host/",
+    "city": "Gurugram"
   },
   {
     "id": "truvet",
@@ -1940,7 +2032,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 98710 10355",
     "phoneSource": "Google",
-    "website": "https://truvet.in/"
+    "website": "https://truvet.in/",
+    "city": "Gurugram"
   },
   {
     "id": "ard-pet",
@@ -1958,7 +2051,8 @@ window.LISTINGS = [
       "Hospital",
       "24 hours"
     ],
-    "open24": true
+    "open24": true,
+    "city": "Gurugram"
   },
   {
     "id": "cp-vet-56",
@@ -1979,7 +2073,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 95609 52323",
     "phoneSource": "Google",
-    "website": "http://cpvet.in/"
+    "website": "http://cpvet.in/",
+    "city": "Gurugram"
   },
   {
     "id": "sjs-pet",
@@ -2001,7 +2096,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "phone": "+91 99710 04223",
     "phoneSource": "Google",
-    "website": "https://www.sjspetcare.com/"
+    "website": "https://www.sjspetcare.com/",
+    "city": "Gurugram"
   },
   {
     "id": "all-tails",
@@ -2018,7 +2114,8 @@ window.LISTINGS = [
       "Clinic",
       "Late hours"
     ],
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "pet-works",
@@ -2037,7 +2134,8 @@ window.LISTINGS = [
     "open24": false,
     "placeId": "ChIJ20ZnId0YDTkRiJG8g0Rdvn4",
     "ratingSource": "Google",
-    "website": "http://www.petworks.in/"
+    "website": "http://www.petworks.in/",
+    "city": "Gurugram"
   },
   {
     "id": "deepet",
@@ -2054,7 +2152,8 @@ window.LISTINGS = [
       "Home visits",
       "Vaccination"
     ],
-    "open24": false
+    "open24": false,
+    "city": "Gurugram"
   },
   {
     "id": "g-7ttszr27ko",
@@ -2075,7 +2174,8 @@ window.LISTINGS = [
     "reviews": 18,
     "pincode": "122505",
     "phone": "+91 70111 78498",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-iicuqcnbwe",
@@ -2096,7 +2196,8 @@ window.LISTINGS = [
     "pincode": "122012",
     "phone": "+91 88828 45899",
     "phoneSource": "Google",
-    "website": "https://pawsandtailsvet.com/"
+    "website": "https://pawsandtailsvet.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-rfh7ehuimm",
@@ -2115,7 +2216,8 @@ window.LISTINGS = [
     "rating": 5,
     "ratingSource": "Google",
     "reviews": 5,
-    "pincode": "122052"
+    "pincode": "122052",
+    "city": "Gurugram"
   },
   {
     "id": "g-k_o0cac5nk",
@@ -2132,7 +2234,8 @@ window.LISTINGS = [
     "lng": 76.9412049,
     "pincode": "122052",
     "phone": "+91 98020 22666",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-mw2opbfdje",
@@ -2151,7 +2254,8 @@ window.LISTINGS = [
     "rating": 5,
     "ratingSource": "Google",
     "reviews": 2,
-    "pincode": "122052"
+    "pincode": "122052",
+    "city": "Gurugram"
   },
   {
     "id": "g-rqkgtgmjxq",
@@ -2172,7 +2276,8 @@ window.LISTINGS = [
     "pincode": "122012",
     "phone": "+91 77019 88100",
     "phoneSource": "Google",
-    "website": "https://www.instagram.com/nurturepetclinic"
+    "website": "https://www.instagram.com/nurturepetclinic",
+    "city": "Gurugram"
   },
   {
     "id": "g-gbtegea-um",
@@ -2190,7 +2295,8 @@ window.LISTINGS = [
     "rating": 5,
     "ratingSource": "Google",
     "reviews": 6,
-    "pincode": "122012"
+    "pincode": "122012",
+    "city": "Gurugram"
   },
   {
     "id": "g-wmv8neodum",
@@ -2211,7 +2317,8 @@ window.LISTINGS = [
     "pincode": "122505",
     "phone": "+91 82877 76480",
     "phoneSource": "Google",
-    "website": "https://avcpetworld.shop/"
+    "website": "https://avcpetworld.shop/",
+    "city": "Gurugram"
   },
   {
     "id": "g-pt9enqxpqo",
@@ -2226,7 +2333,8 @@ window.LISTINGS = [
     "address": "House No. 4 Ground Floor, VATIKA INDIA NEXT, Street F3, Sector 82, Gurugram, Haryana 122012, India",
     "lat": 28.3902155,
     "lng": 76.96130980000001,
-    "pincode": "122012"
+    "pincode": "122012",
+    "city": "Gurugram"
   },
   {
     "id": "g-y7rbixyals",
@@ -2241,7 +2349,8 @@ window.LISTINGS = [
     "address": "Pyramid Urban Homes 2, Sector 86, Gurugram, Haryana 122012, India",
     "lat": 28.3965664,
     "lng": 76.9486424,
-    "pincode": "122012"
+    "pincode": "122012",
+    "city": "Gurugram"
   },
   {
     "id": "g-ttujnjkzm4",
@@ -2263,7 +2372,8 @@ window.LISTINGS = [
     "pincode": "122012",
     "phone": "+91 96275 73856",
     "phoneSource": "Google",
-    "website": "https://lakshya-dog-training.grexa.site/"
+    "website": "https://lakshya-dog-training.grexa.site/",
+    "city": "Gurugram"
   },
   {
     "id": "g-h-clymrivs",
@@ -2284,7 +2394,8 @@ window.LISTINGS = [
     "pincode": "122012",
     "phone": "+91 98711 53631",
     "phoneSource": "Google",
-    "website": "https://vetic.in/clinics/gurgaon/sector-82?utm_source=Organic"
+    "website": "https://vetic.in/clinics/gurgaon/sector-82?utm_source=Organic",
+    "city": "Gurugram"
   },
   {
     "id": "g-cmsw_3i29m",
@@ -2303,7 +2414,8 @@ window.LISTINGS = [
     "rating": 3.4,
     "ratingSource": "Google",
     "reviews": 35,
-    "pincode": "122012"
+    "pincode": "122012",
+    "city": "Gurugram"
   },
   {
     "id": "g-upjpqppo6a",
@@ -2324,7 +2436,8 @@ window.LISTINGS = [
     "pincode": "122012",
     "phone": "+91 92113 28368",
     "phoneSource": "Google",
-    "website": "http://pawfectvetclinic.com/"
+    "website": "http://pawfectvetclinic.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-beyhzrswd0",
@@ -2343,7 +2456,8 @@ window.LISTINGS = [
     "pincode": "122012",
     "phone": "+91 98919 09797",
     "phoneSource": "Google",
-    "website": "https://vetathomes.in/"
+    "website": "https://vetathomes.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-aum0d0g3iu",
@@ -2360,7 +2474,8 @@ window.LISTINGS = [
     "lat": 28.359541,
     "lng": 76.977251,
     "pincode": "122012",
-    "website": "https://wagnwanderwellness.com/"
+    "website": "https://wagnwanderwellness.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-_3pn8i9k-e",
@@ -2380,7 +2495,8 @@ window.LISTINGS = [
     "reviews": 436,
     "pincode": "122101",
     "phone": "+91 76786 09739",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-8ggknekeac",
@@ -2401,7 +2517,8 @@ window.LISTINGS = [
     "pincode": "122101",
     "phone": "+91 98181 84084",
     "phoneSource": "Google",
-    "website": "https://www.rocksandpebblesdogpark.com/"
+    "website": "https://www.rocksandpebblesdogpark.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-0drhpxb7-4",
@@ -2422,7 +2539,8 @@ window.LISTINGS = [
     "pincode": "122012",
     "phone": "+91 88004 74705",
     "phoneSource": "Google",
-    "website": "https://book.houseofhowl.in/"
+    "website": "https://book.houseofhowl.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-bf0qv4_tnu",
@@ -2444,7 +2562,8 @@ window.LISTINGS = [
     "pincode": "122101",
     "phone": "+91 88517 74028",
     "phoneSource": "Google",
-    "website": "http://www.barksandmeows.in/"
+    "website": "http://www.barksandmeows.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-gk22xyh1eo",
@@ -2465,7 +2584,8 @@ window.LISTINGS = [
     "pincode": "122101",
     "phone": "+91 88266 32753",
     "phoneSource": "Google",
-    "website": "https://www.sammypetboarding.com/"
+    "website": "https://www.sammypetboarding.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-3f0b-uxxq8",
@@ -2483,7 +2603,8 @@ window.LISTINGS = [
     "rating": 5,
     "ratingSource": "Google",
     "reviews": 3,
-    "pincode": "122101"
+    "pincode": "122101",
+    "city": "Gurugram"
   },
   {
     "id": "g-rcv6kvtr-k",
@@ -2502,7 +2623,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "reviews": 9,
     "pincode": "122101",
-    "website": "https://thetailsandtrails.com/"
+    "website": "https://thetailsandtrails.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-qmr7tle5bk",
@@ -2523,7 +2645,8 @@ window.LISTINGS = [
     "pincode": "122101",
     "phone": "+91 92662 07788",
     "phoneSource": "Google",
-    "website": "https://petriever.com/"
+    "website": "https://petriever.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-smrci5pd5k",
@@ -2544,7 +2667,8 @@ window.LISTINGS = [
     "reviews": 38,
     "pincode": "122101",
     "phone": "+91 79822 66200",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-msesarb3nk",
@@ -2565,7 +2689,8 @@ window.LISTINGS = [
     "pincode": "122101",
     "phone": "+91 88002 79766",
     "phoneSource": "Google",
-    "website": "https://www.vetscope.in/"
+    "website": "https://www.vetscope.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-zee5mlm4b0",
@@ -2583,7 +2708,8 @@ window.LISTINGS = [
     "rating": 3.7,
     "ratingSource": "Google",
     "reviews": 3,
-    "pincode": "122101"
+    "pincode": "122101",
+    "city": "Gurugram"
   },
   {
     "id": "g-cy1067q4x4",
@@ -2604,7 +2730,8 @@ window.LISTINGS = [
     "pincode": "122101",
     "phone": "+91 98183 17307",
     "phoneSource": "Google",
-    "website": "http://www.elsasdogpark.com/"
+    "website": "http://www.elsasdogpark.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-bryjtxqgje",
@@ -2624,7 +2751,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "reviews": 8,
     "pincode": "122101",
-    "website": "https://www.facebook.com/smokiepetplayhome/"
+    "website": "https://www.facebook.com/smokiepetplayhome/",
+    "city": "Gurugram"
   },
   {
     "id": "g-g5d-njexgu",
@@ -2644,7 +2772,8 @@ window.LISTINGS = [
     "reviews": 259,
     "pincode": "122101",
     "phone": "+91 99711 10272",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-uxnpryx5hc",
@@ -2665,7 +2794,8 @@ window.LISTINGS = [
     "pincode": "122101",
     "phone": "+91 86301 11831",
     "phoneSource": "Google",
-    "website": "https://leashandlatte.com/"
+    "website": "https://leashandlatte.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-tigsiknpgu",
@@ -2686,7 +2816,8 @@ window.LISTINGS = [
     "pincode": "122101",
     "phone": "+91 72918 14160",
     "phoneSource": "Google",
-    "website": "http://www.pawmama.in/"
+    "website": "http://www.pawmama.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-c43vlvf7yg",
@@ -2708,7 +2839,8 @@ window.LISTINGS = [
     "pincode": "122101",
     "phone": "+91 95994 37998",
     "phoneSource": "Google",
-    "website": "https://www.facebook.com/pg/muttvacations/"
+    "website": "https://www.facebook.com/pg/muttvacations/",
+    "city": "Gurugram"
   },
   {
     "id": "g-2cw9wig56g",
@@ -2728,7 +2860,8 @@ window.LISTINGS = [
     "reviews": 4,
     "pincode": "122101",
     "phone": "+91 92051 17176",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-mymsstrbsa",
@@ -2743,7 +2876,8 @@ window.LISTINGS = [
     "address": "PARAS IRENE, Sector 70A, Gurugram, Haryana 122101, India",
     "lat": 28.3858882,
     "lng": 77.01735939999999,
-    "pincode": "122101"
+    "pincode": "122101",
+    "city": "Gurugram"
   },
   {
     "id": "g-knl4cdpiyc",
@@ -2761,7 +2895,8 @@ window.LISTINGS = [
     "rating": 4.8,
     "ratingSource": "Google",
     "reviews": 238,
-    "pincode": "122101"
+    "pincode": "122101",
+    "city": "Gurugram"
   },
   {
     "id": "g-4wp8lxhy-c",
@@ -2782,7 +2917,8 @@ window.LISTINGS = [
     "pincode": "122101",
     "phone": "+91 88103 67016",
     "phoneSource": "Google",
-    "website": "https://www.borkie.in/"
+    "website": "https://www.borkie.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-_qgsmyex3q",
@@ -2803,7 +2939,8 @@ window.LISTINGS = [
     "pincode": "122101",
     "phone": "+91 8071 912 468",
     "phoneSource": "Google",
-    "website": "https://zigly.com/pages/appointment-form"
+    "website": "https://zigly.com/pages/appointment-form",
+    "city": "Gurugram"
   },
   {
     "id": "g-2bk_ispxmg",
@@ -2823,7 +2960,8 @@ window.LISTINGS = [
     "reviews": 22,
     "pincode": "122102",
     "phone": "+91 96545 49421",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-eegviao4jg",
@@ -2844,7 +2982,8 @@ window.LISTINGS = [
     "pincode": "122102",
     "phone": "+91 95485 69761",
     "phoneSource": "Google",
-    "website": "https://duhoonvikrant.wixsite.com/dogcare"
+    "website": "https://duhoonvikrant.wixsite.com/dogcare",
+    "city": "Gurugram"
   },
   {
     "id": "g-jmtp5okjmu",
@@ -2865,7 +3004,8 @@ window.LISTINGS = [
     "pincode": "122101",
     "phone": "+91 96256 46104",
     "phoneSource": "Google",
-    "website": "https://www.cpvet.in/"
+    "website": "https://www.cpvet.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-5yj12uuphc",
@@ -2887,7 +3027,8 @@ window.LISTINGS = [
     "pincode": "122102",
     "phone": "+91 93504 09324",
     "phoneSource": "Google",
-    "website": "https://vetathomes.in/"
+    "website": "https://vetathomes.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-wpejjjqyew",
@@ -2907,7 +3048,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "reviews": 20,
     "pincode": "122102",
-    "website": "http://vetathome.in/"
+    "website": "http://vetathome.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-ccmvssey_w",
@@ -2928,7 +3070,8 @@ window.LISTINGS = [
     "pincode": "122101",
     "phone": "+91 93506 04844",
     "phoneSource": "Google",
-    "website": "https://satcurapetservices.com/"
+    "website": "https://satcurapetservices.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-qr7cabdo8q",
@@ -2944,7 +3087,8 @@ window.LISTINGS = [
     "lat": 28.3608501,
     "lng": 77.0647245,
     "pincode": "122102",
-    "website": "https://cadovetpetclinic.com/"
+    "website": "https://cadovetpetclinic.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-lei2vydwmu",
@@ -2962,7 +3106,8 @@ window.LISTINGS = [
     "rating": 5,
     "ratingSource": "Google",
     "reviews": 12,
-    "pincode": "122102"
+    "pincode": "122102",
+    "city": "Gurugram"
   },
   {
     "id": "g--uq6f1ar1q",
@@ -2983,7 +3128,8 @@ window.LISTINGS = [
     "pincode": "122098",
     "phone": "+91 87503 23141",
     "phoneSource": "Google",
-    "website": "http://www.beckysbowwowhouse.com/"
+    "website": "http://www.beckysbowwowhouse.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-zk_hqnjg8k",
@@ -3003,7 +3149,8 @@ window.LISTINGS = [
     "reviews": 80,
     "pincode": "122101",
     "phone": "+91 83739 17949",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-sdtjyg4hhw",
@@ -3024,7 +3171,8 @@ window.LISTINGS = [
     "pincode": "122102",
     "phone": "+91 99907 74979",
     "phoneSource": "Google",
-    "website": "http://www.omapetboarding.com/"
+    "website": "http://www.omapetboarding.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-pvj4vcewva",
@@ -3044,7 +3192,8 @@ window.LISTINGS = [
     "reviews": 17,
     "pincode": "122101",
     "phone": "+91 98339 56021",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-xlandu3cj0",
@@ -3064,7 +3213,8 @@ window.LISTINGS = [
     "reviews": 98,
     "pincode": "122102",
     "phone": "+91 99536 83830",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-tjtenq906g",
@@ -3085,7 +3235,8 @@ window.LISTINGS = [
     "pincode": "122102",
     "phone": "+91 98186 01094",
     "phoneSource": "Google",
-    "website": "https://kennel1.in/"
+    "website": "https://kennel1.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-zaxy7j5dos",
@@ -3103,7 +3254,8 @@ window.LISTINGS = [
     "rating": 4.8,
     "ratingSource": "Google",
     "reviews": 25,
-    "pincode": "122101"
+    "pincode": "122101",
+    "city": "Gurugram"
   },
   {
     "id": "g-hwzpz84exu",
@@ -3121,7 +3273,8 @@ window.LISTINGS = [
     "rating": 4.4,
     "ratingSource": "Google",
     "reviews": 13,
-    "pincode": "122102"
+    "pincode": "122102",
+    "city": "Gurugram"
   },
   {
     "id": "g-n0amlgzmg0",
@@ -3142,7 +3295,8 @@ window.LISTINGS = [
     "pincode": "122101",
     "phone": "+91 96257 67922",
     "phoneSource": "Google",
-    "website": "https://www.petbacker.in/india/boarding/haryana/gurugram/tinyfeets-home-based-pet-hotel"
+    "website": "https://www.petbacker.in/india/boarding/haryana/gurugram/tinyfeets-home-based-pet-hotel",
+    "city": "Gurugram"
   },
   {
     "id": "g-lrqn4nwg0w",
@@ -3164,7 +3318,8 @@ window.LISTINGS = [
     "pincode": "122101",
     "phone": "+91 89290 00161",
     "phoneSource": "Google",
-    "website": "http://chiennchatboarding.com/"
+    "website": "http://chiennchatboarding.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-jz0pd_vv8y",
@@ -3180,7 +3335,8 @@ window.LISTINGS = [
     "address": "17/3, Dhumaspur Rd, Dhumaspur, Badshahpur, Sector 67, Gurugram, Haryana 122101, India",
     "lat": 28.380558699999998,
     "lng": 77.0748464,
-    "pincode": "122101"
+    "pincode": "122101",
+    "city": "Gurugram"
   },
   {
     "id": "g-sdzovxjn1e",
@@ -3198,7 +3354,8 @@ window.LISTINGS = [
     "lng": 77.0673669,
     "pincode": "122101",
     "phone": "+91 85839 07960",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-opf-toimhu",
@@ -3219,7 +3376,8 @@ window.LISTINGS = [
     "pincode": "122102",
     "phone": "+91 95098 68627",
     "phoneSource": "Google",
-    "website": "https://www.reshopetboarding.com/"
+    "website": "https://www.reshopetboarding.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-ebjrgp9quu",
@@ -3234,7 +3392,8 @@ window.LISTINGS = [
     "address": "K N - 7 Farm, near Mahindra Bodyshop, Sector 63A, Kadarpur, Gurugram, Haryana 122098, India",
     "lat": 28.3955399,
     "lng": 77.1089343,
-    "pincode": "122098"
+    "pincode": "122098",
+    "city": "Gurugram"
   },
   {
     "id": "g-xeg_lqvv6k",
@@ -3255,7 +3414,8 @@ window.LISTINGS = [
     "pincode": "122012",
     "phone": "+91 87888 98211",
     "phoneSource": "Google",
-    "website": "http://jppetclinic.info/?utm_source=gmb&utm_medium=referral"
+    "website": "http://jppetclinic.info/?utm_source=gmb&utm_medium=referral",
+    "city": "Gurugram"
   },
   {
     "id": "g-rr-fi3bn3o",
@@ -3277,7 +3437,8 @@ window.LISTINGS = [
     "pincode": "122012",
     "phone": "+91 98124 80045",
     "phoneSource": "Google",
-    "website": "https://ompethospital.in/"
+    "website": "https://ompethospital.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-x-oz50o0zs",
@@ -3295,7 +3456,8 @@ window.LISTINGS = [
     "rating": 4.6,
     "ratingSource": "Google",
     "reviews": 212,
-    "pincode": "122505"
+    "pincode": "122505",
+    "city": "Gurugram"
   },
   {
     "id": "g-91qmltu324",
@@ -3315,7 +3477,8 @@ window.LISTINGS = [
     "reviews": 126,
     "pincode": "122012",
     "phone": "+91 97184 62200",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-mzsgtb6vlu",
@@ -3335,7 +3498,8 @@ window.LISTINGS = [
     "reviews": 11,
     "pincode": "122012",
     "phone": "+91 95991 62050",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-s7odsteuoc",
@@ -3356,7 +3520,8 @@ window.LISTINGS = [
     "reviews": 90,
     "pincode": "122505",
     "phone": "+91 96509 10098",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-5a7cvp2spo",
@@ -3377,7 +3542,8 @@ window.LISTINGS = [
     "pincode": "122505",
     "phone": "+91 73035 84945",
     "phoneSource": "Google",
-    "website": "https://wagnwanderwellness.com/"
+    "website": "https://wagnwanderwellness.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-jey5vbpg4m",
@@ -3397,7 +3563,8 @@ window.LISTINGS = [
     "reviews": 56,
     "pincode": "122012",
     "phone": "+91 98181 07956",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-mk05iy0zso",
@@ -3416,7 +3583,8 @@ window.LISTINGS = [
     "rating": 5,
     "ratingSource": "Google",
     "reviews": 1,
-    "pincode": "122505"
+    "pincode": "122505",
+    "city": "Gurugram"
   },
   {
     "id": "g-hfau0klo1m",
@@ -3436,7 +3604,8 @@ window.LISTINGS = [
     "reviews": 1,
     "pincode": "122505",
     "phone": "+91 95999 38243",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-t3pa0_pl0a",
@@ -3456,7 +3625,8 @@ window.LISTINGS = [
     "reviews": 3,
     "pincode": "122505",
     "phone": "+91 80596 38150",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-y4ptxuv03a",
@@ -3477,7 +3647,8 @@ window.LISTINGS = [
     "reviews": 30,
     "pincode": "122012",
     "phone": "+91 94683 22948",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-2pday6rcje",
@@ -3498,7 +3669,8 @@ window.LISTINGS = [
     "reviews": 66,
     "pincode": "122505",
     "phone": "+91 87662 84742",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-v_9jbkeof8",
@@ -3518,7 +3690,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "reviews": 3,
     "pincode": "122505",
-    "website": "https://www.instagram.com/guss_cat_sitting?igsh=MWhhN244YTlsOXlvZg=="
+    "website": "https://www.instagram.com/guss_cat_sitting?igsh=MWhhN244YTlsOXlvZg==",
+    "city": "Gurugram"
   },
   {
     "id": "g-zu0crlm-_a",
@@ -3539,7 +3712,8 @@ window.LISTINGS = [
     "reviews": 43,
     "pincode": "122505",
     "phone": "+91 93153 73920",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-uakvqxab2y",
@@ -3560,7 +3734,8 @@ window.LISTINGS = [
     "pincode": "122505",
     "phone": "+91 99907 74979",
     "phoneSource": "Google",
-    "website": "https://www.omapetboarding.com/"
+    "website": "https://www.omapetboarding.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-pkhmhuvxqo",
@@ -3578,7 +3753,8 @@ window.LISTINGS = [
     "rating": 4.6,
     "ratingSource": "Google",
     "reviews": 16,
-    "pincode": "122004"
+    "pincode": "122004",
+    "city": "Gurugram"
   },
   {
     "id": "g-fku7cl9cfu",
@@ -3600,7 +3776,8 @@ window.LISTINGS = [
     "pincode": "122018",
     "phone": "+91 88102 00312",
     "phoneSource": "Google",
-    "website": "https://animalia24x7.com/"
+    "website": "https://animalia24x7.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-ijcnwml5oe",
@@ -3621,7 +3798,8 @@ window.LISTINGS = [
     "reviews": 610,
     "pincode": "122101",
     "phone": "+91 73030 70144",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-9mx-iupbja",
@@ -3642,7 +3820,8 @@ window.LISTINGS = [
     "pincode": "122018",
     "phone": "+91 85880 76740",
     "phoneSource": "Google",
-    "website": "http://cpvet.in/"
+    "website": "http://cpvet.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-8w0kakzfeu",
@@ -3663,7 +3842,8 @@ window.LISTINGS = [
     "pincode": "122018",
     "phone": "+91 95824 28502",
     "phoneSource": "Google",
-    "website": "http://cpvet.in/"
+    "website": "http://cpvet.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-hsh-yb8kk4",
@@ -3683,7 +3863,8 @@ window.LISTINGS = [
     "reviews": 36,
     "pincode": "122018",
     "phone": "+91 124 437 0983",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-k2gwtlgxbg",
@@ -3701,7 +3882,8 @@ window.LISTINGS = [
     "rating": 5,
     "ratingSource": "Google",
     "reviews": 2,
-    "pincode": "122018"
+    "pincode": "122018",
+    "city": "Gurugram"
   },
   {
     "id": "g-9imte6wyf0",
@@ -3722,7 +3904,8 @@ window.LISTINGS = [
     "pincode": "122018",
     "phone": "+91 98919 91003",
     "phoneSource": "Google",
-    "website": "https://www.practo.com/Gurgaon/doctor/dr-sandeep-yadav-veterinarian-1?%20specialization=Veterinarian&practice_id=692291"
+    "website": "https://www.practo.com/Gurgaon/doctor/dr-sandeep-yadav-veterinarian-1?%20specialization=Veterinarian&practice_id=692291",
+    "city": "Gurugram"
   },
   {
     "id": "g--beznjkzgm",
@@ -3740,7 +3923,8 @@ window.LISTINGS = [
     "rating": 5,
     "ratingSource": "Google",
     "reviews": 2,
-    "pincode": "122018"
+    "pincode": "122018",
+    "city": "Gurugram"
   },
   {
     "id": "g-drwbg2vccu",
@@ -3761,7 +3945,8 @@ window.LISTINGS = [
     "pincode": "122018",
     "phone": "+91 88261 23438",
     "phoneSource": "Google",
-    "website": "https://www.furrvana.co.in/"
+    "website": "https://www.furrvana.co.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-fm3rg1pqeu",
@@ -3779,7 +3964,8 @@ window.LISTINGS = [
     "rating": 4.9,
     "ratingSource": "Google",
     "reviews": 75,
-    "pincode": "122018"
+    "pincode": "122018",
+    "city": "Gurugram"
   },
   {
     "id": "g-ioaimosdw0",
@@ -3800,7 +3986,8 @@ window.LISTINGS = [
     "pincode": "122101",
     "phone": "+91 74284 81818",
     "phoneSource": "Google",
-    "website": "https://the-cozy-pet-boarding.grexa.site/"
+    "website": "https://the-cozy-pet-boarding.grexa.site/",
+    "city": "Gurugram"
   },
   {
     "id": "g-q2wel6k-vq",
@@ -3815,7 +4002,8 @@ window.LISTINGS = [
     "address": "C8a/38, dlf alameda, Sector 73, Gurugram, Haryana 122101, India",
     "lat": 28.4103393,
     "lng": 77.0186865,
-    "pincode": "122101"
+    "pincode": "122101",
+    "city": "Gurugram"
   },
   {
     "id": "g-eur9etbr6a",
@@ -3833,7 +4021,8 @@ window.LISTINGS = [
     "rating": 5,
     "ratingSource": "Google",
     "reviews": 4,
-    "pincode": "122018"
+    "pincode": "122018",
+    "city": "Gurugram"
   },
   {
     "id": "g-fcxtck8xfi",
@@ -3848,7 +4037,8 @@ window.LISTINGS = [
     "address": "G Block, South City II, Sector 50, Gurugram, Haryana 122018, India",
     "lat": 28.4151393,
     "lng": 77.0572119,
-    "pincode": "122018"
+    "pincode": "122018",
+    "city": "Gurugram"
   },
   {
     "id": "g-bin-bok6qq",
@@ -3869,7 +4059,8 @@ window.LISTINGS = [
     "pincode": "122011",
     "phone": "+91 89015 09125",
     "phoneSource": "Google",
-    "website": "http://www.peteazy.in/"
+    "website": "http://www.peteazy.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-jtpdmf9zhk",
@@ -3891,7 +4082,8 @@ window.LISTINGS = [
     "pincode": "122018",
     "phone": "+91 95309 10564",
     "phoneSource": "Google",
-    "website": "http://www.healingtouchpethospital.com/"
+    "website": "http://www.healingtouchpethospital.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-qxbvkv_nky",
@@ -3912,7 +4104,8 @@ window.LISTINGS = [
     "pincode": "122003",
     "phone": "+91 95990 55051",
     "phoneSource": "Google",
-    "website": "https://thefurlifepethospital.wordpress.com/"
+    "website": "https://thefurlifepethospital.wordpress.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-m6li6mdm5y",
@@ -3932,7 +4125,8 @@ window.LISTINGS = [
     "reviews": 138,
     "pincode": "122003",
     "phone": "+91 99967 97899",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-avvlpm3j4g",
@@ -3953,7 +4147,8 @@ window.LISTINGS = [
     "pincode": "122101",
     "phone": "+91 96674 44879",
     "phoneSource": "Google",
-    "website": "https://asteria-veterinary.grexa.site/"
+    "website": "https://asteria-veterinary.grexa.site/",
+    "city": "Gurugram"
   },
   {
     "id": "g-uptpzb4w4q",
@@ -3974,7 +4169,8 @@ window.LISTINGS = [
     "reviews": 14,
     "pincode": "122018",
     "phone": "+91 98104 52666",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-jzr1y-mlkg",
@@ -3995,7 +4191,8 @@ window.LISTINGS = [
     "pincode": "122011",
     "phone": "+91 8071 265 282",
     "phoneSource": "Google",
-    "website": "https://stores.zigly.com/locations/gurugram/sector-/zigly-pet-care-vet-clinic-pet-grooming-pet-products-in-sector-57-gurugram--6MJgWX/home"
+    "website": "https://stores.zigly.com/locations/gurugram/sector-/zigly-pet-care-vet-clinic-pet-grooming-pet-products-in-sector-57-gurugram--6MJgWX/home",
+    "city": "Gurugram"
   },
   {
     "id": "g-oa03s6epim",
@@ -4016,7 +4213,8 @@ window.LISTINGS = [
     "reviews": 67,
     "pincode": "122003",
     "phone": "+91 76786 64632",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-1mtfbompm4",
@@ -4036,7 +4234,8 @@ window.LISTINGS = [
     "reviews": 165,
     "pincode": "122011",
     "phone": "+91 88406 67843",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-jt0dqzb0ds",
@@ -4056,7 +4255,8 @@ window.LISTINGS = [
     "reviews": 151,
     "pincode": "122011",
     "phone": "+91 98998 39899",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-0y4kyhxgc0",
@@ -4077,7 +4277,8 @@ window.LISTINGS = [
     "pincode": "122101",
     "phone": "+91 98187 28444",
     "phoneSource": "Google",
-    "website": "https://www.sniffnsnooz.in/"
+    "website": "https://www.sniffnsnooz.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-1qkpjgqnc0",
@@ -4099,7 +4300,8 @@ window.LISTINGS = [
     "pincode": "122011",
     "phone": "+91 88798 91642",
     "phoneSource": "Google",
-    "website": "https://instagram.com/happypets_homeboarding?utm_medium=copy_link"
+    "website": "https://instagram.com/happypets_homeboarding?utm_medium=copy_link",
+    "city": "Gurugram"
   },
   {
     "id": "g-mb4y-ecb9c",
@@ -4118,7 +4320,8 @@ window.LISTINGS = [
     "rating": 4.1,
     "ratingSource": "Google",
     "reviews": 177,
-    "pincode": "122011"
+    "pincode": "122011",
+    "city": "Gurugram"
   },
   {
     "id": "g-6pfcxupyay",
@@ -4139,7 +4342,8 @@ window.LISTINGS = [
     "reviews": 72,
     "pincode": "122098",
     "phone": "+91 79822 24982",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-ytsz0cehgc",
@@ -4159,7 +4363,8 @@ window.LISTINGS = [
     "reviews": 7,
     "pincode": "122098",
     "phone": "+91 98101 17102",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-iot2vpl_jg",
@@ -4180,7 +4385,8 @@ window.LISTINGS = [
     "pincode": "122098",
     "phone": "+91 95602 00944",
     "phoneSource": "Google",
-    "website": "https://www.cpvet.in/"
+    "website": "https://www.cpvet.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-g4q5hgia84",
@@ -4201,7 +4407,8 @@ window.LISTINGS = [
     "pincode": "122011",
     "phone": "+91 98110 43887",
     "phoneSource": "Google",
-    "website": "https://sites.google.com/view/thepetclinic-vinaykjain/home"
+    "website": "https://sites.google.com/view/thepetclinic-vinaykjain/home",
+    "city": "Gurugram"
   },
   {
     "id": "g-57zu9gkky8",
@@ -4220,7 +4427,8 @@ window.LISTINGS = [
     "rating": 3.9,
     "ratingSource": "Google",
     "reviews": 11,
-    "pincode": "122098"
+    "pincode": "122098",
+    "city": "Gurugram"
   },
   {
     "id": "g-n3klld2dfq",
@@ -4237,7 +4445,8 @@ window.LISTINGS = [
     "lng": 77.1115344,
     "pincode": "122011",
     "phone": "+91 92176 17416",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-fv-4y5gocm",
@@ -4258,7 +4467,8 @@ window.LISTINGS = [
     "pincode": "122098",
     "phone": "+91 70429 47427",
     "phoneSource": "Google",
-    "website": "https://tailclub.in/"
+    "website": "https://tailclub.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-qzbu6kcjby",
@@ -4280,7 +4490,8 @@ window.LISTINGS = [
     "pincode": "122003",
     "phone": "+91 80 6906 9783",
     "phoneSource": "Google",
-    "website": "http://www.ultimutt.in/"
+    "website": "http://www.ultimutt.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-hojogeo6zg",
@@ -4302,7 +4513,8 @@ window.LISTINGS = [
     "pincode": "122011",
     "phone": "+91 99999 09644",
     "phoneSource": "Google",
-    "website": "http://www.barkinglotpetresort.com/"
+    "website": "http://www.barkinglotpetresort.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-ijlms3kqwk",
@@ -4322,7 +4534,8 @@ window.LISTINGS = [
     "reviews": 93,
     "pincode": "122098",
     "phone": "+91 98718 30084",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-fnabcgfu8y",
@@ -4343,7 +4556,8 @@ window.LISTINGS = [
     "pincode": "122011",
     "phone": "+91 98960 90995",
     "phoneSource": "Google",
-    "website": "http://www.tailseazy.in/"
+    "website": "http://www.tailseazy.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-dmn6wincgo",
@@ -4363,7 +4577,8 @@ window.LISTINGS = [
     "reviews": 29,
     "pincode": "122098",
     "phone": "+91 93111 56929",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-cutf0spuzi",
@@ -4384,7 +4599,8 @@ window.LISTINGS = [
     "pincode": "122098",
     "phone": "+91 96676 96691",
     "phoneSource": "Google",
-    "website": "http://www.dogstel.in/"
+    "website": "http://www.dogstel.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-bwtrameoc4",
@@ -4403,7 +4619,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "reviews": 46,
     "pincode": "122101",
-    "website": "https://www.facebook.com/Pawtel-Dog-Boarding-Dog-Park-and-Cafe-148509442630682/"
+    "website": "https://www.facebook.com/Pawtel-Dog-Boarding-Dog-Park-and-Cafe-148509442630682/",
+    "city": "Gurugram"
   },
   {
     "id": "g-gae5hon-fu",
@@ -4423,7 +4640,8 @@ window.LISTINGS = [
     "reviews": 3,
     "pincode": "122011",
     "phone": "+91 95604 00864",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-xbehygerne",
@@ -4442,7 +4660,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "reviews": 32,
     "pincode": "122011",
-    "website": "https://pawgarhpalace.com/"
+    "website": "https://pawgarhpalace.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-wbwlmml2q4",
@@ -4460,7 +4679,8 @@ window.LISTINGS = [
     "rating": 5,
     "ratingSource": "Google",
     "reviews": 7,
-    "pincode": "122101"
+    "pincode": "122101",
+    "city": "Gurugram"
   },
   {
     "id": "g-z6jobw8rxw",
@@ -4480,7 +4700,8 @@ window.LISTINGS = [
     "reviews": 8,
     "pincode": "122003",
     "phone": "+91 89200 96943",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-bwfbbvuk1m",
@@ -4501,7 +4722,8 @@ window.LISTINGS = [
     "reviews": 708,
     "pincode": "122505",
     "phone": "+91 70277 77949",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-faqqyejhc8",
@@ -4521,7 +4743,8 @@ window.LISTINGS = [
     "reviews": 8,
     "pincode": "122505",
     "phone": "+91 88823 77167",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-lqjopkjh50",
@@ -4539,7 +4762,8 @@ window.LISTINGS = [
     "rating": 5,
     "ratingSource": "Google",
     "reviews": 1,
-    "pincode": "122505"
+    "pincode": "122505",
+    "city": "Gurugram"
   },
   {
     "id": "g-cj_gp_mohw",
@@ -4560,7 +4784,8 @@ window.LISTINGS = [
     "pincode": "122505",
     "phone": "+91 8071 936 821",
     "phoneSource": "Google",
-    "website": "https://zigly.com/pages/appointment-form"
+    "website": "https://zigly.com/pages/appointment-form",
+    "city": "Gurugram"
   },
   {
     "id": "g-qnnieokkbm",
@@ -4580,7 +4805,8 @@ window.LISTINGS = [
     "reviews": 110,
     "pincode": "122006",
     "phone": "+91 97172 32133",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-te1o3rtylu",
@@ -4600,7 +4826,8 @@ window.LISTINGS = [
     "reviews": 238,
     "pincode": "122001",
     "phone": "+91 88267 12976",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-0p27judpja",
@@ -4620,7 +4847,8 @@ window.LISTINGS = [
     "reviews": 149,
     "pincode": "122001",
     "phone": "+91 99966 49066",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-lwebtd9bee",
@@ -4640,7 +4868,8 @@ window.LISTINGS = [
     "reviews": 68,
     "pincode": "122505",
     "phone": "+91 70427 81861",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-cgawdvcvz0",
@@ -4660,7 +4889,8 @@ window.LISTINGS = [
     "reviews": 24,
     "pincode": "122001",
     "phone": "+91 98110 24125",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-cscvw34wlu",
@@ -4682,7 +4912,8 @@ window.LISTINGS = [
     "pincode": "122001",
     "phone": "+91 81072 61666",
     "phoneSource": "Google",
-    "website": "https://daksh-pet-wellness.grexa.site/"
+    "website": "https://daksh-pet-wellness.grexa.site/",
+    "city": "Gurugram"
   },
   {
     "id": "g-pqexuvowyo",
@@ -4703,7 +4934,8 @@ window.LISTINGS = [
     "reviews": 6,
     "pincode": "122505",
     "phone": "+91 70157 25804",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-uxgmcjmulc",
@@ -4724,7 +4956,8 @@ window.LISTINGS = [
     "reviews": 3,
     "pincode": "122001",
     "phone": "+91 87009 00597",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-bs0jk90adk",
@@ -4745,7 +4978,8 @@ window.LISTINGS = [
     "reviews": 31,
     "pincode": "122001",
     "phone": "+91 95822 12177",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-4zhzdxpmpc",
@@ -4767,7 +5001,8 @@ window.LISTINGS = [
     "pincode": "122006",
     "phone": "+91 84483 31124",
     "phoneSource": "Google",
-    "website": "https://ompethospital.in/"
+    "website": "https://ompethospital.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-fkjbcub1tg",
@@ -4783,7 +5018,8 @@ window.LISTINGS = [
     "address": "Sector 7 Extension, Sector 7 Ext, Sector 7, Gurugram, Haryana 122001, India",
     "lat": 28.4654694,
     "lng": 77.0069023,
-    "pincode": "122001"
+    "pincode": "122001",
+    "city": "Gurugram"
   },
   {
     "id": "g-mhxi8tvf9c",
@@ -4804,7 +5040,8 @@ window.LISTINGS = [
     "pincode": "122505",
     "phone": "+91 73035 84945",
     "phoneSource": "Google",
-    "website": "https://wagnwanderwellness.com/"
+    "website": "https://wagnwanderwellness.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-tvkfmgx8-w",
@@ -4826,7 +5063,8 @@ window.LISTINGS = [
     "pincode": "122001",
     "phone": "+91 99111 00320",
     "phoneSource": "Google",
-    "website": "http://candywithfurries.com/"
+    "website": "http://candywithfurries.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-gkdhj58e6w",
@@ -4846,7 +5084,8 @@ window.LISTINGS = [
     "reviews": 13,
     "pincode": "122001",
     "phone": "+91 90466 77616",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-4blaka4uii",
@@ -4867,7 +5106,8 @@ window.LISTINGS = [
     "reviews": 21,
     "pincode": "122006",
     "phone": "+91 98715 63123",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-sx7vlzshv8",
@@ -4883,7 +5123,8 @@ window.LISTINGS = [
     "address": "Signature Global The Millennia-1, Sector 37D, Gurugram, Haryana 122006, India",
     "lat": 28.4465006,
     "lng": 76.9790252,
-    "pincode": "122006"
+    "pincode": "122006",
+    "city": "Gurugram"
   },
   {
     "id": "g-dx2ubqmfns",
@@ -4904,7 +5145,8 @@ window.LISTINGS = [
     "pincode": "122003",
     "phone": "+91 98966 06336",
     "phoneSource": "Google",
-    "website": "https://vet4petgurugram.com/Best_Dog_Clinic_in_Gurugram.aspx"
+    "website": "https://vet4petgurugram.com/Best_Dog_Clinic_in_Gurugram.aspx",
+    "city": "Gurugram"
   },
   {
     "id": "g-fbud01jpwy",
@@ -4925,7 +5167,8 @@ window.LISTINGS = [
     "pincode": "122007",
     "phone": "+91 99990 05645",
     "phoneSource": "Google",
-    "website": "http://www.petspash.com/"
+    "website": "http://www.petspash.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-dtg6ovfe1o",
@@ -4946,7 +5189,8 @@ window.LISTINGS = [
     "pincode": "122003",
     "phone": "+91 124 437 3200",
     "phoneSource": "Google",
-    "website": "https://vetlab.co.in/"
+    "website": "https://vetlab.co.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-os28grzxp4",
@@ -4966,7 +5210,8 @@ window.LISTINGS = [
     "reviews": 54,
     "pincode": "122001",
     "phone": "+91 70159 81390",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-lvki5lzrbc",
@@ -4986,7 +5231,8 @@ window.LISTINGS = [
     "reviews": 25,
     "pincode": "122001",
     "phone": "+91 82877 18294",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-ywqkstrw74",
@@ -5006,7 +5252,8 @@ window.LISTINGS = [
     "reviews": 18,
     "pincode": "122001",
     "phone": "+91 81680 42713",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-873qxkeaxg",
@@ -5024,7 +5271,8 @@ window.LISTINGS = [
     "rating": 4.8,
     "ratingSource": "Google",
     "reviews": 25,
-    "pincode": "122001"
+    "pincode": "122001",
+    "city": "Gurugram"
   },
   {
     "id": "g-t3cb-lv5cg",
@@ -5043,7 +5291,8 @@ window.LISTINGS = [
     "rating": 3.7,
     "ratingSource": "Google",
     "reviews": 12,
-    "pincode": "122001"
+    "pincode": "122001",
+    "city": "Gurugram"
   },
   {
     "id": "g-wapivoybz8",
@@ -5061,7 +5310,8 @@ window.LISTINGS = [
     "rating": 4.3,
     "ratingSource": "Google",
     "reviews": 41,
-    "pincode": "122003"
+    "pincode": "122003",
+    "city": "Gurugram"
   },
   {
     "id": "g-tz28dylwii",
@@ -5080,7 +5330,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "reviews": 16,
     "pincode": "122003",
-    "website": "https://www.instagram.com/p/CfllsABPZI5/?igshid=YmMyMTA2M2Y="
+    "website": "https://www.instagram.com/p/CfllsABPZI5/?igshid=YmMyMTA2M2Y=",
+    "city": "Gurugram"
   },
   {
     "id": "g-0fjm1tjcg0",
@@ -5101,7 +5352,8 @@ window.LISTINGS = [
     "reviews": 192,
     "pincode": "122001",
     "phone": "+91 75055 24195",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-160qzbvp7i",
@@ -5119,7 +5371,8 @@ window.LISTINGS = [
     "rating": 5,
     "ratingSource": "Google",
     "reviews": 1,
-    "pincode": "122001"
+    "pincode": "122001",
+    "city": "Gurugram"
   },
   {
     "id": "g-mp7koalsii",
@@ -5140,7 +5393,8 @@ window.LISTINGS = [
     "pincode": "122003",
     "phone": "+91 74043 46034",
     "phoneSource": "Google",
-    "website": "http://vetopiapetclinic.com/services.html"
+    "website": "http://vetopiapetclinic.com/services.html",
+    "city": "Gurugram"
   },
   {
     "id": "g-doi75ocrtm",
@@ -5160,7 +5414,8 @@ window.LISTINGS = [
     "reviews": 21,
     "pincode": "122003",
     "phone": "+91 88606 66680",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-oacadxrgse",
@@ -5178,7 +5433,8 @@ window.LISTINGS = [
     "rating": 4,
     "ratingSource": "Google",
     "reviews": 7,
-    "pincode": "122003"
+    "pincode": "122003",
+    "city": "Gurugram"
   },
   {
     "id": "g--2hkauqbb0",
@@ -5199,7 +5455,8 @@ window.LISTINGS = [
     "pincode": "122001",
     "phone": "+91 82878 11501",
     "phoneSource": "Google",
-    "website": "https://mothers-dog-boarding.grexa.site/"
+    "website": "https://mothers-dog-boarding.grexa.site/",
+    "city": "Gurugram"
   },
   {
     "id": "g-uzh8l0vcha",
@@ -5220,7 +5477,8 @@ window.LISTINGS = [
     "pincode": "122009",
     "phone": "+91 92090 01675",
     "phoneSource": "Google",
-    "website": "https://theeye.vet/"
+    "website": "https://theeye.vet/",
+    "city": "Gurugram"
   },
   {
     "id": "g-bvpo989bxm",
@@ -5241,7 +5499,8 @@ window.LISTINGS = [
     "pincode": "122009",
     "phone": "+91 124 427 2550",
     "phoneSource": "Google",
-    "website": "https://www.nitibaghpetclinic.com/"
+    "website": "https://www.nitibaghpetclinic.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-xkknz0yjmw",
@@ -5262,7 +5521,8 @@ window.LISTINGS = [
     "pincode": "122009",
     "phone": "+91 80 6274 4108",
     "phoneSource": "Google",
-    "website": "https://crown.vet/gurugram-vet.asp"
+    "website": "https://crown.vet/gurugram-vet.asp",
+    "city": "Gurugram"
   },
   {
     "id": "g-yimy8e6u-u",
@@ -5283,7 +5543,8 @@ window.LISTINGS = [
     "pincode": "122009",
     "phone": "+91 84474 84840",
     "phoneSource": "Google",
-    "website": "https://siconsthepetsafari.com/"
+    "website": "https://siconsthepetsafari.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-6z7vx3vcug",
@@ -5301,7 +5562,8 @@ window.LISTINGS = [
     "rating": 4.7,
     "ratingSource": "Google",
     "reviews": 147,
-    "pincode": "122009"
+    "pincode": "122009",
+    "city": "Gurugram"
   },
   {
     "id": "g-i9sljy-ji0",
@@ -5322,7 +5584,8 @@ window.LISTINGS = [
     "reviews": 32,
     "pincode": "122009",
     "phone": "+91 99711 19740",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-cljnyxgnhk",
@@ -5343,7 +5606,8 @@ window.LISTINGS = [
     "pincode": "122009",
     "phone": "+91 99100 71544",
     "phoneSource": "Google",
-    "website": "https://wowpets.in/"
+    "website": "https://wowpets.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-g01biq6kvc",
@@ -5366,7 +5630,8 @@ window.LISTINGS = [
     "pincode": "122009",
     "phone": "+91 99716 57996",
     "phoneSource": "Google",
-    "website": "http://www.petresort.co.in/"
+    "website": "http://www.petresort.co.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-o95seb8imw",
@@ -5384,7 +5649,8 @@ window.LISTINGS = [
     "rating": 4.8,
     "ratingSource": "Google",
     "reviews": 5,
-    "pincode": "122003"
+    "pincode": "122003",
+    "city": "Gurugram"
   },
   {
     "id": "g-o4ctfda9qo",
@@ -5405,7 +5671,8 @@ window.LISTINGS = [
     "pincode": "122009",
     "phone": "+91 84474 80400",
     "phoneSource": "Google",
-    "website": "https://www.siconsthepetsafari.com/"
+    "website": "https://www.siconsthepetsafari.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-pgoicswjyy",
@@ -5426,7 +5693,8 @@ window.LISTINGS = [
     "pincode": "122009",
     "phone": "+91 8071 433 162",
     "phoneSource": "Google",
-    "website": "https://zigly.com/pages/appointment-form"
+    "website": "https://zigly.com/pages/appointment-form",
+    "city": "Gurugram"
   },
   {
     "id": "g-z86xbowkua",
@@ -5445,7 +5713,8 @@ window.LISTINGS = [
     "rating": 1,
     "ratingSource": "Google",
     "reviews": 1,
-    "pincode": "122002"
+    "pincode": "122002",
+    "city": "Gurugram"
   },
   {
     "id": "g-pxo2rrsz8i",
@@ -5466,7 +5735,8 @@ window.LISTINGS = [
     "pincode": "122002",
     "phone": "+91 87500 51999",
     "phoneSource": "Google",
-    "website": "https://vetprime.pookies.xyz/"
+    "website": "https://vetprime.pookies.xyz/",
+    "city": "Gurugram"
   },
   {
     "id": "g-rvgkdmjlx0",
@@ -5486,7 +5756,8 @@ window.LISTINGS = [
     "reviews": 24,
     "pincode": "122009",
     "phone": "+91 99905 83480",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-orbqhj2vhm",
@@ -5506,7 +5777,8 @@ window.LISTINGS = [
     "reviews": 12,
     "pincode": "122009",
     "phone": "+91 95604 53929",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-sj5pipoi7w",
@@ -5525,7 +5797,8 @@ window.LISTINGS = [
     "rating": 3.3,
     "ratingSource": "Google",
     "reviews": 3,
-    "pincode": "122003"
+    "pincode": "122003",
+    "city": "Gurugram"
   },
   {
     "id": "g-imzkpl6wo0",
@@ -5545,7 +5818,8 @@ window.LISTINGS = [
     "reviews": 38,
     "pincode": "122505",
     "phone": "+91 87663 52260",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-wwgqkl4mr4",
@@ -5566,7 +5840,8 @@ window.LISTINGS = [
     "pincode": "122505",
     "phone": "+91 88993 86787",
     "phoneSource": "Google",
-    "website": "https://global-pet-care.localo.site/?utm_source=google&utm_medium=business_profile&utm_campaign=main_link_to_website_localo"
+    "website": "https://global-pet-care.localo.site/?utm_source=google&utm_medium=business_profile&utm_campaign=main_link_to_website_localo",
+    "city": "Gurugram"
   },
   {
     "id": "g-jb3hcfg65s",
@@ -5586,7 +5861,8 @@ window.LISTINGS = [
     "ratingSource": "Google",
     "reviews": 8,
     "pincode": "122505",
-    "website": "https://vet-on-call.grexa.site/"
+    "website": "https://vet-on-call.grexa.site/",
+    "city": "Gurugram"
   },
   {
     "id": "g-7ppdbrronc",
@@ -5606,7 +5882,8 @@ window.LISTINGS = [
     "reviews": 152,
     "pincode": "122505",
     "phone": "+91 99911 04187",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-sbi-qieapg",
@@ -5627,7 +5904,8 @@ window.LISTINGS = [
     "reviews": 26,
     "pincode": "122505",
     "phone": "+91 81784 87687",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-fh2wm25u9m",
@@ -5648,7 +5926,8 @@ window.LISTINGS = [
     "pincode": "122505",
     "phone": "+91 96677 51884",
     "phoneSource": "Google",
-    "website": "https://magicalfurstayco.com/"
+    "website": "https://magicalfurstayco.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-nhkadlycxm",
@@ -5668,7 +5947,8 @@ window.LISTINGS = [
     "reviews": 122,
     "pincode": "122006",
     "phone": "+91 87006 50039",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-rc43nkwy60",
@@ -5691,7 +5971,8 @@ window.LISTINGS = [
     "pincode": "122006",
     "phone": "+91 99996 05040",
     "phoneSource": "Google",
-    "website": "https://www.bow-bowsden.com/"
+    "website": "https://www.bow-bowsden.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-ysmvjwpadc",
@@ -5712,7 +5993,8 @@ window.LISTINGS = [
     "pincode": "122006",
     "phone": "+91 89306 06675",
     "phoneSource": "Google",
-    "website": "http://www.pinakavets.com/"
+    "website": "http://www.pinakavets.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-h1q631afhw",
@@ -5734,7 +6016,8 @@ window.LISTINGS = [
     "pincode": "122006",
     "phone": "+91 95402 46465",
     "phoneSource": "Google",
-    "website": "https://pethealthcaregroomingcentre.in/"
+    "website": "https://pethealthcaregroomingcentre.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-od--qwou5e",
@@ -5752,7 +6035,8 @@ window.LISTINGS = [
     "rating": 5,
     "ratingSource": "Google",
     "reviews": 5,
-    "pincode": "122006"
+    "pincode": "122006",
+    "city": "Gurugram"
   },
   {
     "id": "g-pyk6ye2zpe",
@@ -5772,7 +6056,8 @@ window.LISTINGS = [
     "reviews": 2,
     "pincode": "122006",
     "phone": "+91 92055 83137",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-_9o7ofjory",
@@ -5792,7 +6077,8 @@ window.LISTINGS = [
     "reviews": 22,
     "pincode": "122006",
     "phone": "+91 87083 97114",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-vqo-ssahak",
@@ -5812,7 +6098,8 @@ window.LISTINGS = [
     "reviews": 72,
     "pincode": "122006",
     "phone": "+91 77180 39529",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-epnxthfagq",
@@ -5831,7 +6118,8 @@ window.LISTINGS = [
     "rating": 5,
     "ratingSource": "Google",
     "reviews": 11,
-    "pincode": "122006"
+    "pincode": "122006",
+    "city": "Gurugram"
   },
   {
     "id": "g-mz32uidq8u",
@@ -5852,7 +6140,8 @@ window.LISTINGS = [
     "pincode": "122006",
     "phone": "+91 88269 65008",
     "phoneSource": "Google",
-    "website": "https://monkoodog.com/"
+    "website": "https://monkoodog.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-7qoslnciwc",
@@ -5874,7 +6163,8 @@ window.LISTINGS = [
     "pincode": "122006",
     "phone": "+91 86838 41587",
     "phoneSource": "Google",
-    "website": "https://vetoncall.in/"
+    "website": "https://vetoncall.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-rtmc98rnvg",
@@ -5889,7 +6179,8 @@ window.LISTINGS = [
     "address": "Near, Satya The Hermitage, society, Sector 103, Gurugram, Haryana 122006, India",
     "lat": 28.496194799999998,
     "lng": 76.9905414,
-    "pincode": "122006"
+    "pincode": "122006",
+    "city": "Gurugram"
   },
   {
     "id": "g-dtnxnnwii4",
@@ -5911,7 +6202,8 @@ window.LISTINGS = [
     "pincode": "122006",
     "phone": "+91 93155 36558",
     "phoneSource": "Google",
-    "website": "https://www.instagram.com/chien.n.chat/"
+    "website": "https://www.instagram.com/chien.n.chat/",
+    "city": "Gurugram"
   },
   {
     "id": "g-r0-set9toc",
@@ -5931,7 +6223,8 @@ window.LISTINGS = [
     "reviews": 327,
     "pincode": "122006",
     "phone": "+91 88265 96894",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-wlgxvmd9ls",
@@ -5953,7 +6246,8 @@ window.LISTINGS = [
     "pincode": "122017",
     "phone": "+91 98979 69954",
     "phoneSource": "Google",
-    "website": "https://www.instagram.com/cherryspetboarding/profilecard/?igsh=eXg0dDd5YnJleGt6"
+    "website": "https://www.instagram.com/cherryspetboarding/profilecard/?igsh=eXg0dDd5YnJleGt6",
+    "city": "Gurugram"
   },
   {
     "id": "g-mcqhm4pqss",
@@ -5971,7 +6265,8 @@ window.LISTINGS = [
     "rating": 4.3,
     "ratingSource": "Google",
     "reviews": 3,
-    "pincode": "122006"
+    "pincode": "122006",
+    "city": "Gurugram"
   },
   {
     "id": "g-gmcccdz8tm",
@@ -5992,7 +6287,8 @@ window.LISTINGS = [
     "pincode": "122017",
     "phone": "+91 98119 81049",
     "phoneSource": "Google",
-    "website": "http://barkplay.in/"
+    "website": "http://barkplay.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-zex5b82fho",
@@ -6014,7 +6310,8 @@ window.LISTINGS = [
     "pincode": "122006",
     "phone": "+91 96259 63624",
     "phoneSource": "Google",
-    "website": "https://www.facebook.com/profile.php?id=61578100747464"
+    "website": "https://www.facebook.com/profile.php?id=61578100747464",
+    "city": "Gurugram"
   },
   {
     "id": "g-i6xt5eb9ss",
@@ -6034,7 +6331,8 @@ window.LISTINGS = [
     "reviews": 135,
     "pincode": "122006",
     "phone": "+91 79887 53521",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-kjs3kebpkc",
@@ -6054,7 +6352,8 @@ window.LISTINGS = [
     "reviews": 516,
     "pincode": "122006",
     "phone": "+91 94163 15202",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-jhrqyt5bk0",
@@ -6075,7 +6374,8 @@ window.LISTINGS = [
     "pincode": "122006",
     "phone": "+91 73035 84945",
     "phoneSource": "Google",
-    "website": "https://wagnwanderwellness.com/"
+    "website": "https://wagnwanderwellness.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-jiszavh-ea",
@@ -6095,7 +6395,8 @@ window.LISTINGS = [
     "reviews": 66,
     "pincode": "122017",
     "phone": "+91 78275 06871",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-76b5f9o4po",
@@ -6117,7 +6418,8 @@ window.LISTINGS = [
     "pincode": "122017",
     "phone": "+91 92058 85825",
     "phoneSource": "Google",
-    "website": "https://thepettails.gonukkad.com/"
+    "website": "https://thepettails.gonukkad.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g--ossgmxtt8",
@@ -6137,7 +6439,8 @@ window.LISTINGS = [
     "reviews": 11,
     "pincode": "122006",
     "phone": "+91 81309 63137",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-e8s96_xjpu",
@@ -6158,7 +6461,8 @@ window.LISTINGS = [
     "pincode": "122017",
     "phone": "+91 98106 91056",
     "phoneSource": "Google",
-    "website": "https://shuperpet.in/"
+    "website": "https://shuperpet.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-yjhuzlwyhw",
@@ -6176,7 +6480,8 @@ window.LISTINGS = [
     "rating": 5,
     "ratingSource": "Google",
     "reviews": 3,
-    "pincode": "122006"
+    "pincode": "122006",
+    "city": "Gurugram"
   },
   {
     "id": "g-54ia70u-pe",
@@ -6191,7 +6496,8 @@ window.LISTINGS = [
     "address": "Shop-2, Gauri Properties Building Chaudhary, TVS Rd, Block C 1, Ashok Vihar Phase III Extension, Gurugram, Haryana 122006, India",
     "lat": 28.4999552,
     "lng": 77.0271911,
-    "pincode": "122006"
+    "pincode": "122006",
+    "city": "Gurugram"
   },
   {
     "id": "g-4t09fy6mum",
@@ -6212,7 +6518,8 @@ window.LISTINGS = [
     "pincode": "122017",
     "phone": "+91 93105 24553",
     "phoneSource": "Google",
-    "website": "https://thepetshotel.in/about.php"
+    "website": "https://thepetshotel.in/about.php",
+    "city": "Gurugram"
   },
   {
     "id": "g-tuunj_z5h8",
@@ -6232,7 +6539,8 @@ window.LISTINGS = [
     "reviews": 295,
     "pincode": "122015",
     "phone": "+91 83979 70048",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-1yqhqmqp-0",
@@ -6251,7 +6559,8 @@ window.LISTINGS = [
     "rating": 3.7,
     "ratingSource": "Google",
     "reviews": 21,
-    "pincode": "122002"
+    "pincode": "122002",
+    "city": "Gurugram"
   },
   {
     "id": "g-3j1cxrhfa4",
@@ -6271,7 +6580,8 @@ window.LISTINGS = [
     "reviews": 22,
     "pincode": "122002",
     "phone": "+91 82877 18294",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-gcfqta4f0c",
@@ -6287,7 +6597,8 @@ window.LISTINGS = [
     "lat": 28.4733364,
     "lng": 77.0923419,
     "pincode": "122002",
-    "website": "https://deepetservices.com/blog/dog-broken-leg-treatment.php"
+    "website": "https://deepetservices.com/blog/dog-broken-leg-treatment.php",
+    "city": "Gurugram"
   },
   {
     "id": "g-74ylwixvfi",
@@ -6308,7 +6619,8 @@ window.LISTINGS = [
     "pincode": "122002",
     "phone": "+91 89290 43121",
     "phoneSource": "Google",
-    "website": "https://vetic.in/"
+    "website": "https://vetic.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-gdyxumeciy",
@@ -6328,7 +6640,8 @@ window.LISTINGS = [
     "reviews": 13,
     "pincode": "122015",
     "phone": "+91 99923 18402",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-r6yek52qms",
@@ -6350,7 +6663,8 @@ window.LISTINGS = [
     "pincode": "122009",
     "phone": "+91 88269 65008",
     "phoneSource": "Google",
-    "website": "https://monkoodog.com/"
+    "website": "https://monkoodog.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-wt6eacigpm",
@@ -6366,7 +6680,8 @@ window.LISTINGS = [
     "lat": 28.486809400000002,
     "lng": 77.0838472,
     "pincode": "122002",
-    "website": "https://wagnwanderwellness.com/"
+    "website": "https://wagnwanderwellness.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-leazafcl4a",
@@ -6387,7 +6702,8 @@ window.LISTINGS = [
     "pincode": "122002",
     "phone": "+91 97735 55804",
     "phoneSource": "Google",
-    "website": "https://sites.google.com/view/poss-pets-one-stop-solution/home"
+    "website": "https://sites.google.com/view/poss-pets-one-stop-solution/home",
+    "city": "Gurugram"
   },
   {
     "id": "g-bbqo4pg_rw",
@@ -6409,7 +6725,8 @@ window.LISTINGS = [
     "pincode": "122002",
     "phone": "+91 97737 78205",
     "phoneSource": "Google",
-    "website": "https://mgroad.petgroomingstudio.in/pets-care"
+    "website": "https://mgroad.petgroomingstudio.in/pets-care",
+    "city": "Gurugram"
   },
   {
     "id": "g-lipvsx0cao",
@@ -6429,7 +6746,8 @@ window.LISTINGS = [
     "reviews": 12,
     "pincode": "122002",
     "phone": "+91 98116 11402",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-hv6ydbcwzo",
@@ -6447,7 +6765,8 @@ window.LISTINGS = [
     "pincode": "122015",
     "phone": "+91 93116 63364",
     "phoneSource": "Google",
-    "website": "https://www.dudeandfortune.com/"
+    "website": "https://www.dudeandfortune.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-jbhtah4_uw",
@@ -6468,7 +6787,8 @@ window.LISTINGS = [
     "reviews": 9,
     "pincode": "122009",
     "phone": "+91 63980 06200",
-    "phoneSource": "Google"
+    "phoneSource": "Google",
+    "city": "Gurugram"
   },
   {
     "id": "g-j3k2obtciu",
@@ -6486,7 +6806,8 @@ window.LISTINGS = [
     "rating": 4,
     "ratingSource": "Google",
     "reviews": 4,
-    "pincode": "122017"
+    "pincode": "122017",
+    "city": "Gurugram"
   },
   {
     "id": "g-1-9wcogzd0",
@@ -6508,7 +6829,8 @@ window.LISTINGS = [
     "pincode": "122017",
     "phone": "+91 88006 82777",
     "phoneSource": "Google",
-    "website": "https://www.thepawsfriend.com/"
+    "website": "https://www.thepawsfriend.com/",
+    "city": "Gurugram"
   },
   {
     "id": "g-zjn6epecrc",
@@ -6528,7 +6850,8 @@ window.LISTINGS = [
     "rating": 5,
     "ratingSource": "Google",
     "reviews": 1,
-    "pincode": "122017"
+    "pincode": "122017",
+    "city": "Gurugram"
   },
   {
     "id": "g-rc8vkes-1u",
@@ -6549,7 +6872,8 @@ window.LISTINGS = [
     "pincode": "122017",
     "phone": "+91 79829 70090",
     "phoneSource": "Google",
-    "website": "http://fidojet.in/"
+    "website": "http://fidojet.in/",
+    "city": "Gurugram"
   },
   {
     "id": "g-fryx9s-zog",
@@ -6569,6 +6893,4833 @@ window.LISTINGS = [
     "reviews": 1,
     "pincode": "122017",
     "phone": "+91 75838 25050",
+    "phoneSource": "Google",
+    "city": "Gurugram"
+  },
+  {
+    "id": "g-rtvmfqenrb6u",
+    "type": "shelter",
+    "name": "Chardikala Animal Shelter",
+    "area": "Siraspur",
+    "city": "Delhi",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": true,
+    "placeId": "ChIJnRjA9e0HDTkRtVmfqENrB6U",
+    "address": "Khasra number 881, Siraspur Rd, near rd farm, Badli Industrial Area, Siraspur, New Delhi, Delhi, 110082, India",
+    "lat": 28.7501808,
+    "lng": 77.12639349999999,
+    "rating": 4.1,
+    "ratingSource": "Google",
+    "reviews": 252,
+    "pincode": "110082",
+    "website": "https://www.instagram.com/invites/contact/?i=duqsjc2avo1p&utm_content=8pvpacy"
+  },
+  {
+    "id": "g-r_xfhrsp9cfu",
+    "type": "shelter",
+    "name": "Sanjay Gandhi Animal Care Centre",
+    "area": "Raja Garden",
+    "city": "Delhi",
+    "tags": [
+      "Shelter",
+      "Vet care"
+    ],
+    "open24": true,
+    "placeId": "ChIJD0IOAnUDDTkR_XfhRSp9CfU",
+    "address": "Shivaji College & Delhi Home Guards Head Office, Near:, Raja Garden, New Delhi, Delhi, 110027, India",
+    "lat": 28.657365100000003,
+    "lng": 77.12304879999999,
+    "rating": 3.6,
+    "ratingSource": "Google",
+    "reviews": 8657,
+    "pincode": "110027",
+    "phone": "+91 95608 02425",
+    "phoneSource": "Google",
+    "website": "http://www.sanjaygandhianimalcarecentre.org/"
+  },
+  {
+    "id": "g-rvj9zdd2tw64",
+    "type": "shelter",
+    "name": "Red Paws Rescue Head Office",
+    "area": "Hauz Khas",
+    "city": "Delhi",
+    "tags": [
+      "Shelter",
+      "Rescue"
+    ],
+    "open24": false,
+    "placeId": "ChIJq6qqpoodDTkRVj9Zdd2tW64",
+    "address": "29A, 1st Floor, Hauz Khas Village, Hauz Khas Village, Deer Park, Hauz Khas, New Delhi, Delhi 110016, India",
+    "lat": 28.5540994,
+    "lng": 77.1945255,
+    "rating": 3.6,
+    "ratingSource": "Google",
+    "reviews": 174,
+    "pincode": "110016",
+    "website": "http://www.redpawsrescue.com/"
+  },
+  {
+    "id": "g-r3hsifgfqqh8",
+    "type": "shelter",
+    "name": "Friendicoes SECA",
+    "area": "Defence Colony",
+    "city": "Delhi",
+    "tags": [
+      "Shelter",
+      "Vet care"
+    ],
+    "open24": false,
+    "placeId": "ChIJmW3JSVfiDDkR3hSIFgFQQH8",
+    "address": "No 271 & 273, Block M, Jungpura Extension, Defence Colony, New Delhi, Delhi 110024, India",
+    "lat": 28.5807428,
+    "lng": 77.2390621,
+    "rating": 3.9,
+    "ratingSource": "Google",
+    "reviews": 4354,
+    "pincode": "110024",
+    "phone": "+91 11 3571 2939",
+    "phoneSource": "Google",
+    "website": "https://friendicoes.org/"
+  },
+  {
+    "id": "g-rezcsceb6mls",
+    "type": "shelter",
+    "name": "Kalyani Animal Welfare Foundation",
+    "area": "Bhatti Kalan",
+    "city": "Delhi",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJyZqSdv7fDDkREzCSCeB6Mls",
+    "address": "Khasra No. 849 & 850, Village: Bhati, 3, Main Chhatarpur Rd, near Radha Swami Satsang Road, Bhatti Kalan, New Delhi, Delhi 110074, India",
+    "lat": 28.4366181,
+    "lng": 77.19999829999999,
+    "rating": 4.2,
+    "ratingSource": "Google",
+    "reviews": 174,
+    "pincode": "110074",
+    "phone": "+91 98189 11612",
+    "phoneSource": "Google",
+    "website": "https://www.kalyaniawf.org.in/"
+  },
+  {
+    "id": "g-r4n_s6wdsaku",
+    "type": "shelter",
+    "name": "People For Animals",
+    "area": "Sansad Marg Area",
+    "city": "Delhi",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJFYVVh8riDDkR4N_S6wdSakU",
+    "address": "14, Ashoka Rd, Sansad Marg Area, New Delhi, Delhi 110001, India",
+    "lat": 28.620210999999998,
+    "lng": 77.21769019999999,
+    "rating": 3.3,
+    "ratingSource": "Google",
+    "reviews": 464,
+    "pincode": "110001",
+    "phone": "+91 11 2335 7088",
+    "phoneSource": "Google",
+    "website": "https://www.peopleforanimalsindia.org/"
+  },
+  {
+    "id": "g-rieuqs-zmu1y",
+    "type": "shelter",
+    "name": "Wings and Tails Foundation| Animal NGO in Delhi",
+    "area": "Nizamuddin East",
+    "city": "Delhi",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJhShN563jDDkRIeuqS-zMu1Y",
+    "address": "C-27, Block C, Nizamuddin East, New Delhi, Delhi 110013, India",
+    "lat": 28.5893195,
+    "lng": 77.2517908,
+    "rating": 4.5,
+    "ratingSource": "Google",
+    "reviews": 51,
+    "pincode": "110013",
+    "website": "https://wingsandtailsfoundation.org/"
+  },
+  {
+    "id": "g-rzzmzaoups_s",
+    "type": "shelter",
+    "name": "PRITI LOVE RESCUE FOUNDATION",
+    "area": "Siraspur",
+    "city": "Delhi",
+    "tags": [
+      "Shelter",
+      "Rescue"
+    ],
+    "open24": true,
+    "placeId": "ChIJn9ENMzgBDTkRZzMzaOuPs_s",
+    "address": "Khasra No.881, House Village, near RD Farm Road, Siraspur, Delhi, 110042, India",
+    "lat": 28.750093899999996,
+    "lng": 77.12688729999999,
+    "rating": 4.2,
+    "ratingSource": "Google",
+    "reviews": 17,
+    "pincode": "110042",
+    "phone": "+91 99119 75717",
     "phoneSource": "Google"
+  },
+  {
+    "id": "g-rwtqlzyvgfni",
+    "type": "shelter",
+    "name": "Heart for strays",
+    "area": "Karol Bagh",
+    "city": "Delhi",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": true,
+    "placeId": "ChIJEQgb3LL9DDkRWTQlzYVGFNI",
+    "address": "8813, Raja Ln, Sidipura, Karol Bagh, New Delhi, Delhi, 110005, India",
+    "lat": 28.654704400000004,
+    "lng": 77.200931,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 4,
+    "pincode": "110005",
+    "phone": "+91 99680 84970",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rys2qevqrn3g",
+    "type": "shelter",
+    "name": "Jeevashram Foundation",
+    "area": "Rajokri",
+    "city": "Delhi",
+    "tags": [
+      "Shelter",
+      "Vet care"
+    ],
+    "open24": false,
+    "placeId": "ChIJD66r2qseDTkRyS2qevQRN3g",
+    "address": "near Shiv Temple, Avenue Jhakaranda, Rajokri, New Delhi, Delhi 110038, India",
+    "lat": 28.5189763,
+    "lng": 77.1063501,
+    "rating": 3.9,
+    "ratingSource": "Google",
+    "reviews": 432,
+    "pincode": "110038",
+    "phone": "+91 84480 83884",
+    "phoneSource": "Google",
+    "website": "http://jeevashram.org/index.php"
+  },
+  {
+    "id": "g-rlofg_z-59-i",
+    "type": "shelter",
+    "name": "Dogs shelter",
+    "area": "Saket",
+    "city": "Delhi",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJx5f6_AjhDDkRlOfG_z-59-I",
+    "address": "G6F4+JXG, Block D, Saket, New Delhi, Delhi 110017, India",
+    "lat": 28.524061399999997,
+    "lng": 77.2074418,
+    "rating": 3.8,
+    "ratingSource": "Google",
+    "reviews": 9,
+    "pincode": "110017",
+    "phone": "+91 85956 42096",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rfxtagagisce",
+    "type": "shelter",
+    "name": "Bezubaan Saathi Animal Trust",
+    "area": "Najafgarh",
+    "city": "Delhi",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJ3d-qnRYPDTkRfXtagAgIscE",
+    "address": "Aashirvad Vatika, Old Khaira Rd, behind VS Cricket Academy, Prem Nagar, Najafgarh, New Delhi, Delhi, 110043, India",
+    "lat": 28.6026673,
+    "lng": 76.9741672,
+    "rating": 4.2,
+    "ratingSource": "Google",
+    "reviews": 69,
+    "pincode": "110043",
+    "phone": "+91 96251 71209",
+    "phoneSource": "Google",
+    "website": "https://www.instagram.com/bezubaansaathitrust?igsh=MTE2OGI0bnU2amRvOQ==&utm_source=qr"
+  },
+  {
+    "id": "g-rqymiqgdbhli",
+    "type": "shelter",
+    "name": "SONADI ANIMAL CARE CENTER",
+    "area": "Najafgarh",
+    "city": "Delhi",
+    "tags": [
+      "Shelter",
+      "Vet care"
+    ],
+    "open24": false,
+    "placeId": "ChIJl-g0jNsPDTkRQyMIQgDbhLI",
+    "address": "near Sai Baba Mandir, opp. Metro Piller P-85, Sainik Enclave, Old Dharampura, Masudabad, Najafgarh, New Delhi, Delhi, 110043, India",
+    "lat": 28.6131666,
+    "lng": 77.0045401,
+    "rating": 3.3,
+    "ratingSource": "Google",
+    "reviews": 922,
+    "pincode": "110043",
+    "phone": "+91 92121 31218",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-r_uqwlj3ovoi",
+    "type": "shelter",
+    "name": "Sai Jeev Animal Welfare.",
+    "area": "Chhatarpur",
+    "city": "Delhi",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJwfGkKm3hDDkR_uqWlJ3ovoI",
+    "address": "F6J3+7GF, Unnamed Road, Asola Wild Life Sanctuary, Chhatarpur, New Delhi, Delhi 110068, India",
+    "lat": 28.480677099999998,
+    "lng": 77.20379,
+    "rating": 3.8,
+    "ratingSource": "Google",
+    "reviews": 25,
+    "pincode": "110068",
+    "phone": "+91 81303 27393",
+    "phoneSource": "Google",
+    "website": "http://saianimalwelfare.com/"
+  },
+  {
+    "id": "g-rw79w_1il42m",
+    "type": "shelter",
+    "name": "Animal Shelter Alipur NGO Pehal Ek Jeevan Ki",
+    "area": "Alipur",
+    "city": "Delhi",
+    "tags": [
+      "Shelter",
+      "Vet care"
+    ],
+    "open24": true,
+    "placeId": "ChIJUVqlfgABDTkRW79w_1iL42M",
+    "address": "Q4VF+XC6, Seed Farm Rd, Alipur, Delhi, 110082, India",
+    "lat": 28.7949232,
+    "lng": 77.1235203,
+    "rating": 4.5,
+    "ratingSource": "Google",
+    "reviews": 20,
+    "pincode": "110082",
+    "website": "http://www.pehalekjeevanki.com/"
+  },
+  {
+    "id": "g-rrir2rxir1qi",
+    "type": "shelter",
+    "name": "Sai jeev ashram trust",
+    "area": "Chhatarpur",
+    "city": "Delhi",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJhUBLiIPhDDkRRiR2rxIR1qI",
+    "address": "30, Gausala road, Satbari, Chhatarpur, New Delhi, Delhi 110068, India",
+    "lat": 28.480605999999998,
+    "lng": 77.2035616,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 3,
+    "pincode": "110068",
+    "phone": "+91 81303 27393",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rwbo-dzsvmee",
+    "type": "shelter",
+    "name": "Pukaar Animal Sewa Helpline",
+    "area": "Rama Krishna Puram",
+    "city": "Delhi",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJLfvLGhgXPggRWbO-DzSVmEE",
+    "address": "1, Mohammadpur Main Rd, Bhikaji Cama Place, Rama Krishna Puram, New Delhi, Delhi 110066, India",
+    "lat": 28.564597100000004,
+    "lng": 77.1866588,
+    "rating": 4.6,
+    "ratingSource": "Google",
+    "reviews": 102,
+    "pincode": "110066",
+    "phone": "+91 1800 102 9001",
+    "phoneSource": "Google",
+    "website": "https://www.pukaaranimalsewahelpline.com/"
+  },
+  {
+    "id": "g-r2hibbxonaou",
+    "type": "shelter",
+    "name": "Karma Animal Foundation",
+    "area": "Gurugram",
+    "city": "Gurugram",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJQ5GBKIkjDTkR2hIBbXoNaOU",
+    "address": "Surya Farms, Bhondsi, Gurgaon - Sohna Road, next to Country inn by Carlson, Gurugram, Haryana 122102, India",
+    "lat": 28.3405103,
+    "lng": 77.0714756,
+    "rating": 4.1,
+    "ratingSource": "Google",
+    "reviews": 91,
+    "pincode": "122102",
+    "phone": "+91 98110 28965",
+    "phoneSource": "Google",
+    "website": "https://www.karmaanimalfoundation.org/"
+  },
+  {
+    "id": "g-rx4ebbrizlvq",
+    "type": "shelter",
+    "name": "Paramjeev Seva Foundation",
+    "area": "Narela",
+    "city": "Delhi",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": true,
+    "placeId": "ChIJp7UZekGpDTkRx4EbbRizlvQ",
+    "address": "Saboli Rd, near Y2K Cricket Arena, near MCD TOLL, Narela, New Delhi, Delhi, 110040, India",
+    "lat": 28.8688877,
+    "lng": 77.0911421,
+    "rating": 4.4,
+    "ratingSource": "Google",
+    "reviews": 17,
+    "pincode": "110040",
+    "phone": "+91 89200 10110",
+    "phoneSource": "Google",
+    "website": "https://paramjeevsevafoundation.com/"
+  },
+  {
+    "id": "g-rgsjy42-dwtk",
+    "type": "shelter",
+    "name": "Animal Shelter",
+    "area": "Maulana Azad Medical College Campus",
+    "city": "Delhi",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJl_lBXij9DDkRgsJy42-dWtk",
+    "address": "Animal Shelter, 110002, Maulana Azad Medical College Campus, Balmiki Basti, New Delhi, Delhi, 110002, India",
+    "lat": 28.635268699999997,
+    "lng": 77.2379108,
+    "pincode": "110002"
+  },
+  {
+    "id": "g-rel9z4stz8fk",
+    "type": "shelter",
+    "name": "People For Animals Public Policy Foundation",
+    "area": "Gulmohar Park",
+    "city": "Delhi",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJO4p-FGziDDkRel9z4StZ8fk",
+    "address": "Plot 26 Gate No. 3, opposite Gulmohar Enclave, Gulmohar Enclave, Gulmohar Park, New Delhi, Delhi 110049, India",
+    "lat": 28.5594739,
+    "lng": 77.2096835,
+    "rating": 3.7,
+    "ratingSource": "Google",
+    "reviews": 6,
+    "pincode": "110049",
+    "phone": "+91 11 4708 3776",
+    "phoneSource": "Google",
+    "website": "https://www.peopleforanimalsindia.org/"
+  },
+  {
+    "id": "g-ryka2um8zu6e",
+    "type": "shelter",
+    "name": "Umeed for Animals Foundation (Gurgaon)",
+    "area": "Bhondsi",
+    "city": "Gurugram",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJVX_A9cQhDTkRyKa2uM8Zu6E",
+    "address": "B-11A BEHLPA, Sohna road, Bhondsi, Gurugram, Mahendwara, Haryana 122102, India",
+    "lat": 28.332285199999998,
+    "lng": 77.0833274,
+    "rating": 3.8,
+    "ratingSource": "Google",
+    "reviews": 77,
+    "pincode": "122102",
+    "phone": "+91 99999 56541",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rpmyoiv3ksr0",
+    "type": "shelter",
+    "name": "Pawsible Animal Rescue and Care Trust (PARC)",
+    "area": "Mehrauli",
+    "city": "Delhi",
+    "tags": [
+      "Shelter",
+      "Rescue"
+    ],
+    "open24": false,
+    "placeId": "ChIJfU1yFsYfDTkRPMyoiV3Ksr0",
+    "address": "Mehrauli Village, Mehrauli, New Delhi, Delhi 110030, India",
+    "lat": 28.522638299999997,
+    "lng": 77.1819458,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 5,
+    "pincode": "110030",
+    "phone": "+91 76800 09700",
+    "phoneSource": "Google",
+    "website": "https://www.pawsiblechronicles.com/"
+  },
+  {
+    "id": "g-rk6of0nvhyky",
+    "type": "shelter",
+    "name": "Dr Paw Veterinary Clinic (A Unit of Save Animals In India, A Rescue Foundation)",
+    "area": "Greater Kailash",
+    "city": "Delhi",
+    "tags": [
+      "Shelter",
+      "Rescue",
+      "Vet care"
+    ],
+    "open24": true,
+    "placeId": "ChIJab7kUbLjDDkRk6oF0nVHykY",
+    "address": "R 21, Basement, Hansraj Gupta Rd, Greater Kailash-1, Block R, Part 1, Greater Kailash, New Delhi, Delhi 110048, India",
+    "lat": 28.547993599999998,
+    "lng": 77.23953689999999,
+    "rating": 4.2,
+    "ratingSource": "Google",
+    "reviews": 214,
+    "pincode": "110048",
+    "phone": "+91 93104 46407",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rnc9db7fywci",
+    "type": "vet",
+    "name": "NeighbourhoodWoof Timarpur Kennels",
+    "area": "Timarpur",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJR9sH0sL9DDkRnc9Db7FYwCI",
+    "address": "61 123, Lucknow Rd, near INMAS Bus Stand, Timarpur, Delhi, 110054, India",
+    "lat": 28.703562299999998,
+    "lng": 77.2197858,
+    "rating": 4.4,
+    "ratingSource": "Google",
+    "reviews": 94,
+    "pincode": "110054",
+    "phone": "+91 98183 27373",
+    "phoneSource": "Google",
+    "website": "https://facebook.com/neighbourhoodwoof"
+  },
+  {
+    "id": "g-raannm8mpqfw",
+    "type": "shelter",
+    "name": "Pukaar Animal Sewa Helpline",
+    "area": "Rama Krishna Puram",
+    "city": "Delhi",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJ__0Qoa0dDTkRAaNNm8mpQfw",
+    "address": "1, Mohammadpur Main Rd, Bhikaji Cama Place, Rama Krishna Puram, New Delhi, Delhi 110066, India",
+    "lat": 28.566152199999998,
+    "lng": 77.1871862,
+    "rating": 4,
+    "ratingSource": "Google",
+    "reviews": 24,
+    "pincode": "110066",
+    "phone": "+91 1800 102 9001",
+    "phoneSource": "Google",
+    "website": "https://www.pukaaranimalsewahelpline.com/"
+  },
+  {
+    "id": "g-r15lbxh3-drg",
+    "type": "shelter",
+    "name": "Jeevshakti Foundation",
+    "area": "Paschim Vihar",
+    "city": "Delhi",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJnwYfqvEDDTkR15lbxH3-dRg",
+    "address": "10A, Block C, Paschim Puri, Paschim Vihar, New Delhi, Delhi, 110063, India",
+    "lat": 28.664241,
+    "lng": 77.1164459,
+    "rating": 4.7,
+    "ratingSource": "Google",
+    "reviews": 34,
+    "pincode": "110063",
+    "phone": "+91 98115 37111",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rsfm9edxouas",
+    "type": "shelter",
+    "name": "radha jeev seva foundation",
+    "area": "sai chowk",
+    "city": "Delhi",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": true,
+    "placeId": "ChIJ296faBThDDkRSfm9EdXOUAs",
+    "address": "62, Dakshinpuri Rd, Dakshinpuri Extension, Block 14, Dakshin Puri Extension, sai chowk, New Delhi, Delhi, 110062, India",
+    "lat": 28.521475199999998,
+    "lng": 77.2419634,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 2,
+    "pincode": "110062"
+  },
+  {
+    "id": "g-rxpdl5w7scnm",
+    "type": "shelter",
+    "name": "Animal Welfare Organisation",
+    "area": "Khera Khurd",
+    "city": "Delhi",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJkaaQ7lgHDTkRxPDl5W7scNM",
+    "address": "Bobby Farm Iradat Nagar, Khera Khurd, Delhi, 110082, India",
+    "lat": 28.7858867,
+    "lng": 77.1018105,
+    "pincode": "110082",
+    "website": "https://aashiyanabynaman.in/"
+  },
+  {
+    "id": "g-retybzidwj04",
+    "type": "vet",
+    "name": "Fluffy Bliss Persian Cattery",
+    "area": "Dwarka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Cats welcome"
+    ],
+    "open24": true,
+    "placeId": "ChIJg0Rve_cbDTkRETyBzidwJ04",
+    "address": "A-18 Tomar Niwas, Block A, Gali no 1, Pochanpur, near Rinku General Store, Sector 23, Dwarka, Delhi, 110077, India",
+    "lat": 28.5648263,
+    "lng": 77.0423014,
+    "rating": 4.4,
+    "ratingSource": "Google",
+    "reviews": 58,
+    "pincode": "110077"
+  },
+  {
+    "id": "g-rcath_jnlmwe",
+    "type": "vet",
+    "name": "Animal Planet Pet Care Center",
+    "area": "Shahdara",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJlZyLqUj7DDkRcatH_JnLMWE",
+    "address": "B-3, West Nathu Colony, Nathu Colony, Shahdara, Delhi, 110093, India",
+    "lat": 28.690891799999996,
+    "lng": 77.29977819999999,
+    "rating": 4.2,
+    "ratingSource": "Google",
+    "reviews": 18,
+    "pincode": "110093",
+    "phone": "+91 98113 74234",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-r3ashern0tny",
+    "type": "shelter",
+    "name": "All Creatures Great And Small Animal Sanctuary",
+    "area": "Gurugram",
+    "city": "Gurugram",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJK5Fe-GPfDDkR3AsHeRN0TnY",
+    "address": "Pawta rd Village Selakhari PO Dhauj, Tehsil and dist, Selakhari, Haryana 121004, India",
+    "lat": 28.3627903,
+    "lng": 77.1977307,
+    "rating": 4.5,
+    "ratingSource": "Google",
+    "reviews": 189,
+    "pincode": "121004",
+    "phone": "+91 80763 58301",
+    "phoneSource": "Google",
+    "website": "http://allcreaturesgreatandsmall.in/"
+  },
+  {
+    "id": "g-roxrb6hdt7c0",
+    "type": "vet",
+    "name": "Vikas pet shop & Grooming salon",
+    "area": "Punjabi Bagh",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Grooming"
+    ],
+    "open24": false,
+    "placeId": "ChIJAQAAkAcDDTkROxRb6hdT7c0",
+    "address": "Wz 24, Extension, Bhagwan Das Nagar, East Punjabi Bagh, Punjabi Bagh, Delhi, 110026, India",
+    "lat": 28.672332299999994,
+    "lng": 77.1500977,
+    "rating": 3.5,
+    "ratingSource": "Google",
+    "reviews": 1057,
+    "pincode": "110026",
+    "phone": "+91 97111 72134",
+    "phoneSource": "Google",
+    "website": "https://www.instagram.com/vikaspetshops?igsh=YzFsemFvd2Y2anpj"
+  },
+  {
+    "id": "g-ro4vf7ntvl8s",
+    "type": "shelter",
+    "name": "PEOPLE FOR ANIMALS (PFA) GURGAON",
+    "area": "Sadhrana Bamripur",
+    "city": "Gurugram",
+    "tags": [
+      "Shelter",
+      "Vet care"
+    ],
+    "open24": true,
+    "placeId": "ChIJYcW7NjAUDTkRO4vf7nTvL8s",
+    "address": "Sadhrana Bamripur, Sadrana, Gurugram, Haryana 122505, India",
+    "lat": 28.4647296,
+    "lng": 76.9053545,
+    "rating": 4.1,
+    "ratingSource": "Google",
+    "reviews": 1040,
+    "pincode": "122505",
+    "phone": "+91 98188 38628",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rgprojezcaq4",
+    "type": "shelter",
+    "name": "Saviours Of Stray Pets Foundation",
+    "area": "Sector 79",
+    "city": "Gurugram",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": true,
+    "placeId": "ChIJZyTw2dkjDTkRgPROJezCAq4",
+    "address": "near Golf Retreat Family Resort On The Golden Green Road, Sector 79, Gurugram, Haryana 122101, India",
+    "lat": 28.3630639,
+    "lng": 77.0104616,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 121,
+    "pincode": "122101",
+    "phone": "+91 98216 82806",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rbpfpkmydxtq",
+    "type": "shelter",
+    "name": "IndieLove Welfare Foundation",
+    "area": "Sector 59",
+    "city": "Gurugram",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJ7Q5QRfMhDTkRBpFpKMydXtQ",
+    "address": "Mangiram Bhati, near Nadir’s Ark, Block A, Sector 59, Gurugram, Haryana 122098, India",
+    "lat": 28.4046319,
+    "lng": 77.11377499999999,
+    "rating": 4.6,
+    "ratingSource": "Google",
+    "reviews": 206,
+    "pincode": "122098",
+    "phone": "+91 93540 76230",
+    "phoneSource": "Google",
+    "website": "https://www.facebook.com/indielovedesi"
+  },
+  {
+    "id": "g-r5mm29wxon9y",
+    "type": "shelter",
+    "name": "Street Star Animal Foundation",
+    "area": "Sector 110",
+    "city": "Gurugram",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJq6qq6vsZDTkR5mm29WxON9Y",
+    "address": "P-117, near Assembly of Believers Church, New Palam Vihar, Block K1, New Palam Vihar Phase 1, Sector 110, Gurugram, Haryana 122017, India",
+    "lat": 28.5097503,
+    "lng": 77.0166886,
+    "rating": 3.4,
+    "ratingSource": "Google",
+    "reviews": 12,
+    "pincode": "122017",
+    "phone": "+91 96430 65948",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rgzqq995ls3y",
+    "type": "shelter",
+    "name": "Friendicoes Animal Shelter, Gurgaon",
+    "area": "Sector 59",
+    "city": "Gurugram",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJazTBPwAhDTkRGzQQ995LS3Y",
+    "address": "C437+3X4, Alahawas, Sector 59, Gurugram, Haryana 122098, India",
+    "lat": 28.4026346,
+    "lng": 77.11495579999999,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 7,
+    "pincode": "122098",
+    "website": "https://friendicoes.org/"
+  },
+  {
+    "id": "g-rnz903xatsmk",
+    "type": "shelter",
+    "name": "Kaiden2Kats Foundation",
+    "area": "Sector 62",
+    "city": "Gurugram",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJlxOluPMjDTkRnZ903xatsMk",
+    "address": "Gali no 1, kila number 14, Nangli Umarpur Rd, Sector 62, Gurugram, Haryana 122098, India",
+    "lat": 28.406816,
+    "lng": 77.0837332,
+    "rating": 4.8,
+    "ratingSource": "Google",
+    "reviews": 132,
+    "pincode": "122098",
+    "phone": "+91 97179 65519",
+    "phoneSource": "Google",
+    "website": "http://www.kaiden2kats.in/"
+  },
+  {
+    "id": "g-ri_7m3a0xf3m",
+    "type": "shelter",
+    "name": "Stray Talk India",
+    "area": "Sector 26A",
+    "city": "Gurugram",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJIyZQtdwZDTkRi_7m3A0Xf3M",
+    "address": "A-13/36, A-13 St, DLF Phase 1, Sector 26A, Gurugram, Haryana 122002, India",
+    "lat": 28.472792499999997,
+    "lng": 77.0964576,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 40,
+    "pincode": "122002",
+    "website": "https://instagram.com/straytalkindia?igshid=YmMyMTA2M2Y="
+  },
+  {
+    "id": "g-rp8ioolg8n6s",
+    "type": "shelter",
+    "name": "Janm Foundation animal shelter",
+    "area": "Bhondsi",
+    "city": "Gurugram",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJE3OWdXIjDTkRp8iOOLG8n6s",
+    "address": "near RBMS Public School, Bhondsi, Gurugram, Haryana 122102, India",
+    "lat": 28.3461945,
+    "lng": 77.0812248,
+    "rating": 4.7,
+    "ratingSource": "Google",
+    "reviews": 13,
+    "pincode": "122102"
+  },
+  {
+    "id": "g-rnk8j3wy5uce",
+    "type": "shelter",
+    "name": "Sare Animal Welfare Association",
+    "area": "Sector 92",
+    "city": "Gurugram",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": true,
+    "placeId": "ChIJeUaidJgVDTkRnK8j3WY5ucE",
+    "address": "Rising Homes, Sector 92, Gurugram, Haryana 122505, India",
+    "lat": 28.4119721,
+    "lng": 76.9145937,
+    "rating": 4.5,
+    "ratingSource": "Google",
+    "reviews": 4,
+    "pincode": "122505",
+    "website": "http://www.sareanimalwelfareassociation.com/"
+  },
+  {
+    "id": "g-rnhrw6yu8stk",
+    "type": "vet",
+    "name": "Bird Charity Hospital",
+    "area": "Sector 12",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic",
+      "Hospital"
+    ],
+    "open24": false,
+    "placeId": "ChIJfT0PLDQYDTkRnHrW6yu8STk",
+    "address": "Jain Mandir Rd, Jacobpura, Sector 12, Gurugram, Haryana 122001, India",
+    "lat": 28.4621127,
+    "lng": 77.02930409999999,
+    "rating": 4.6,
+    "ratingSource": "Google",
+    "reviews": 300,
+    "pincode": "122001",
+    "phone": "+91 124 233 1740",
+    "phoneSource": "Google",
+    "website": "http://birdhospitalgurgaon.com/"
+  },
+  {
+    "id": "g-rrag7qgzf0jc",
+    "type": "shelter",
+    "name": "Animal Rescue Brigade",
+    "area": "Gurugram",
+    "city": "Gurugram",
+    "tags": [
+      "Shelter",
+      "Rescue",
+      "Vet care"
+    ],
+    "open24": false,
+    "placeId": "ChIJf7XLUAAlDTkRrAg7qGZf0Jc",
+    "address": "8349+6MM, Alipur, Haryana 122103, India",
+    "lat": 28.3047032,
+    "lng": 77.06935639999999,
+    "rating": 4.9,
+    "ratingSource": "Google",
+    "reviews": 34,
+    "pincode": "122103",
+    "phone": "+91 99904 75050",
+    "phoneSource": "Google",
+    "website": "https://www.instagram.com/animal_rescue_brigade?igsh=ZWJyaDVzazFrbHNn&utm_source=qr"
+  },
+  {
+    "id": "g-r5ctstw1mw-o",
+    "type": "shelter",
+    "name": "Radhey Sewa Dog Feeding Point Sec29ggm Dashrath Putra Foundation",
+    "area": "Sector 29",
+    "city": "Gurugram",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJsdIyZQAZDTkR5CtSTW1MW-o",
+    "address": "21, Sector 28, Chakkarpur, Sector 29, Gurugram, Haryana 122009, India",
+    "lat": 28.469035299999998,
+    "lng": 77.06312249999999,
+    "pincode": "122009",
+    "website": "http://www.radheysewa.com/"
+  },
+  {
+    "id": "g-ry9drbjavfog",
+    "type": "shelter",
+    "name": "Pashupati 24x7 Animal Care Centre",
+    "area": "Sector 51",
+    "city": "Gurugram",
+    "tags": [
+      "Shelter",
+      "24x7",
+      "Vet care"
+    ],
+    "open24": true,
+    "placeId": "ChIJY90XgLgjDTkRy9DRBJAvFog",
+    "address": "Plot No L1, near Ocus Quantum, Sector 51, Gurugram, Haryana 122011, India",
+    "lat": 28.4248153,
+    "lng": 77.0696493,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 24,
+    "pincode": "122011",
+    "phone": "+91 78277 03060",
+    "phoneSource": "Google",
+    "website": "https://pashupati-24x7-animal.grexa.site/"
+  },
+  {
+    "id": "g-r0c_dw3xw3ci",
+    "type": "vet",
+    "name": "DR RAGHUBIR S MEHLA",
+    "area": "Sector 45",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJg9jvUhIZDTkR0c_dw3xW3cI",
+    "address": "The Elite Vets Advance Pet Care DSS 107 & 108, Ground Floor, Huda Market, Block C, Uday Nagar, Sector 45, Gurugram, Haryana 122003, India",
+    "lat": 28.4431399,
+    "lng": 77.0673182,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 9,
+    "pincode": "122003",
+    "phone": "+91 92663 95550",
+    "phoneSource": "Google",
+    "website": "https://theelitevets.in/"
+  },
+  {
+    "id": "g-rnsn4yo6w7da",
+    "type": "shelter",
+    "name": "STRAYGOD HOME FOUNDATION",
+    "area": "Gurugram",
+    "city": "Gurugram",
+    "tags": [
+      "Shelter",
+      "Home boarding"
+    ],
+    "open24": true,
+    "placeId": "ChIJLRCSmxZBDTkRnSn4Yo6w7DA",
+    "address": "STRAYGOD home foundation, Sampka, Jatola, Haryana 122503, India",
+    "lat": 28.3715086,
+    "lng": 76.807249,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 46,
+    "pincode": "122503",
+    "phone": "+91 74948 27197",
+    "phoneSource": "Google",
+    "website": "https://straygodhomefoundation.care/"
+  },
+  {
+    "id": "g-rysh6jvjajig",
+    "type": "vet",
+    "name": "Dogtor Swastik Pet Clinic",
+    "area": "Sector 91",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJF_CenVw9DTkRySH6jVJajIg",
+    "address": "Sector 90 Chowk, 91, IMT Rd, Sector 90, Sector 91, Meoka, Gurugram, Haryana 122505, India",
+    "lat": 28.406295699999998,
+    "lng": 76.9280177,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 1,
+    "pincode": "122505"
+  },
+  {
+    "id": "g-rtbih1xckpvk",
+    "type": "vet",
+    "name": "Vet at home by Wag N Wander",
+    "area": "ultimus society",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic",
+      "Home visits"
+    ],
+    "open24": true,
+    "placeId": "ChIJoV3nHuY9DTkRtbiH1xcKpvk",
+    "address": "GF-35, near Aarvy Hospital, Sector 90, ultimus society, Gurugram, Haryana 122505, India",
+    "lat": 28.4122825,
+    "lng": 76.9415301,
+    "pincode": "122505",
+    "website": "https://wagnwanderwellness.com/"
+  },
+  {
+    "id": "g-rqvd8fs7y7gq",
+    "type": "vet",
+    "name": "Vetician",
+    "area": "Sector 82",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJp2SgXkE9DTkRQVD8fs7Y7GQ",
+    "address": "9th floor, 83, Avenue Vlpl, Unit no. 904, Sector 82, Gurugram, Haryana 122012, India",
+    "lat": 28.3913444,
+    "lng": 76.9536816,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 1,
+    "pincode": "122012",
+    "phone": "+91 95400 08455",
+    "phoneSource": "Google",
+    "website": "https://vetician.com/"
+  },
+  {
+    "id": "g-rtqlyvq7himq",
+    "type": "vet",
+    "name": "Veterinary Wellness",
+    "area": "Sector 47",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJfZ8cjl0ZDTkRtQLYVq7HimQ",
+    "address": "Office No. 716, 7th Floor, ILD Trade centre, near Subhash Chowk, Malibu Towne, Sector 47, Gurugram, Haryana 122018, India",
+    "lat": 28.4249686,
+    "lng": 77.0389659,
+    "rating": 4.9,
+    "ratingSource": "Google",
+    "reviews": 70,
+    "pincode": "122018",
+    "phone": "+91 87966 57257",
+    "phoneSource": "Google",
+    "website": "https://veterinarywellness.in/"
+  },
+  {
+    "id": "g-rxvfwfplirws",
+    "type": "vet",
+    "name": "Animalmela",
+    "area": "bhondsi",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJwVtVkZ4jDTkRxVFWfplIrws",
+    "address": "2nd floor, Emaar the palm square, Sector 66, bhondsi, Gurugram, Haryana 122101, India",
+    "lat": 28.401849700000003,
+    "lng": 77.05007800000001,
+    "rating": 4.6,
+    "ratingSource": "Google",
+    "reviews": 16,
+    "pincode": "122101",
+    "phone": "+91 96901 81181",
+    "phoneSource": "Google",
+    "website": "https://www.animalmela.com/"
+  },
+  {
+    "id": "g-r4nqutujk8te",
+    "type": "vet",
+    "name": "HI-TECH VET CARE",
+    "area": "Sector 66",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJGcDgrPciDTkR4NquTuJk8TE",
+    "address": "B-1403, Ireo Uptown, Chowk, near M3M URBANA, Badshahpur, Sector 66, Gurugram, Haryana 122101, India",
+    "lat": 28.392485899999997,
+    "lng": 77.0540907,
+    "rating": 3,
+    "ratingSource": "Google",
+    "reviews": 2,
+    "pincode": "122101",
+    "phone": "+91 79880 42100",
+    "phoneSource": "Google",
+    "website": "http://hitechvetcare.com/"
+  },
+  {
+    "id": "g-ry3iojtc1n_i",
+    "type": "vet",
+    "name": "RD VET CARE",
+    "area": "Sector 56",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJhcIOghsjDTkRY3iOJtc1N_I",
+    "address": "H.N. 7P, near KIRTI HOSPITAL, Sector 56, Gurugram, Haryana 122011, India",
+    "lat": 28.424861,
+    "lng": 77.09287859999999,
+    "rating": 4.5,
+    "ratingSource": "Google",
+    "reviews": 244,
+    "pincode": "122011",
+    "phone": "+91 96676 44022",
+    "phoneSource": "Google",
+    "website": "https://rdvetcare.com/"
+  },
+  {
+    "id": "g-rxaqh3nu4alg",
+    "type": "vet",
+    "name": "Animed Animal Hospital Gurgaon",
+    "area": "Sector 46",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic",
+      "Hospital"
+    ],
+    "open24": true,
+    "placeId": "ChIJq9KPSccZDTkRXAQH3Nu4alg",
+    "address": "Animed Veterinary Clinic, 1107, Huda Colony, Sector 46, Gurugram, Haryana 122003, India",
+    "lat": 28.4353274,
+    "lng": 77.0506207,
+    "rating": 4.9,
+    "ratingSource": "Google",
+    "reviews": 76,
+    "pincode": "122003",
+    "phone": "+91 70757 57549",
+    "phoneSource": "Google",
+    "website": "https://animedgurugram.com/?utm_source=google&utm_medium=business_profile&utm_campaign=main_link_to_website_localo"
+  },
+  {
+    "id": "g-rxfsmubbtqng",
+    "type": "vet",
+    "name": "Pet Clinic & Pet Boarding",
+    "area": "Sector 51",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJf5TSTzUjDTkRxFSMUBBTqng",
+    "address": "379, Sector 51 Rd, Block N, Mayfield Garden, Sector 51, Gurugram, Haryana 122018, India",
+    "lat": 28.424258299999998,
+    "lng": 77.0637732,
+    "rating": 3,
+    "ratingSource": "Google",
+    "reviews": 2,
+    "pincode": "122018",
+    "phone": "+91 98104 52666",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-ronlqi-i0nei",
+    "type": "vet",
+    "name": "Snoopdogs pet care and boarding",
+    "area": "Sector 57",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJSeyFubYZDTkRONlQI-i0NeI",
+    "address": "562, First floor, sector 27, Sector 57, Gurugram, Haryana 122011, India",
+    "lat": 28.4264613,
+    "lng": 77.0779878,
+    "pincode": "122011",
+    "phone": "+91 87009 09296",
+    "phoneSource": "Google",
+    "website": "https://snoopdogspetcare.com/"
+  },
+  {
+    "id": "g-rrv6zan5vv-c",
+    "type": "vet",
+    "name": "animal hospital",
+    "area": "Sadhrana Bamripur",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic",
+      "Hospital"
+    ],
+    "open24": false,
+    "placeId": "ChIJ024qzTEUDTkRRv6ZAn5Vv-c",
+    "address": "Sadhrana Bamripur, Gurugram, Haryana 122505, India",
+    "lat": 28.464637099999997,
+    "lng": 76.9054816,
+    "rating": 4.3,
+    "ratingSource": "Google",
+    "reviews": 31,
+    "pincode": "122505"
+  },
+  {
+    "id": "g-r1venm7ccpps",
+    "type": "vet",
+    "name": "HERBAL TRENDS",
+    "area": "Sector 10",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJY_Z8LpcXDTkR1vENm7CcPPs",
+    "address": "Lane No. - 8, Pataudi Rd, Kadipur Industrial Area, Sector 10, Gurugram, Haryana 122006, India",
+    "lat": 28.450456,
+    "lng": 76.99296369999999,
+    "rating": 4.9,
+    "ratingSource": "Google",
+    "reviews": 14,
+    "pincode": "122006",
+    "phone": "+91 99100 37950",
+    "phoneSource": "Google",
+    "website": "https://herbaltrends.tradeindia.com/"
+  },
+  {
+    "id": "g-ror36voysiiw",
+    "type": "vet",
+    "name": "Vetify animal clinic",
+    "area": "Sector 9B",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJVw_6bQAXDTkRor36VoySiIw",
+    "address": "FX6M+4QC, Basai Village, Sector 9B, Gurugram, Haryana 122006, India",
+    "lat": 28.460318899999997,
+    "lng": 76.9844026,
+    "pincode": "122006"
+  },
+  {
+    "id": "g-rbejxcevnjn4",
+    "type": "vet",
+    "name": "Clade Pharma",
+    "area": "Sector 11",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJe2EjCq0ZDTkRBeJXcEvNJn4",
+    "address": "Shop no 1, Plot no 477-A/20, near Tikona Park, Shakti Nagar, Laxmi Garden, Sector 11, Gurugram, Haryana 122001, India",
+    "lat": 28.453856899999998,
+    "lng": 77.01532139999999,
+    "rating": 4.2,
+    "ratingSource": "Google",
+    "reviews": 5,
+    "pincode": "122001",
+    "phone": "+91 81781 58023",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-r-klo53ltnay",
+    "type": "vet",
+    "name": "SRAM Foods Agencies",
+    "area": "Gandhi Nagar",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJ0bD-yYcXDTkR-KLo53LtNAY",
+    "address": "House No. 424, Gali Number 11, Shakti Park Colony, Gandhi Nagar, Gurugram, Haryana 122001, India",
+    "lat": 28.452635899999997,
+    "lng": 77.0099043,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 9,
+    "pincode": "122001",
+    "phone": "+91 97162 10437",
+    "phoneSource": "Google",
+    "website": "https://sramfood.divinewebs.com/"
+  },
+  {
+    "id": "g-rhuy8fulc59i",
+    "type": "vet",
+    "name": "Dog And Cat Clinic",
+    "area": "Sector 6",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic",
+      "Cats welcome"
+    ],
+    "open24": false,
+    "placeId": "ChIJVVVVQdIZDTkRhuy8fuLC59I",
+    "address": "93, Bhim Nagar, Bhim Nagar, Sector 6, Gurugram, Haryana 122001, India",
+    "lat": 28.4706606,
+    "lng": 77.0201664,
+    "rating": 3.3,
+    "ratingSource": "Google",
+    "reviews": 12,
+    "pincode": "122001",
+    "phone": "+91 124 233 3761",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rqultjkwsu-8",
+    "type": "vet",
+    "name": "Vetify Animal Clinic Sec-7 Gurgaon",
+    "area": "Sector 7",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJ-ZYxq2MZDTkRqULtJKwsu-8",
+    "address": "Shop No. 33, Huda Market Rd, Urban Estate, Sector 7, Gurugram, Haryana 122001, India",
+    "lat": 28.472155599999997,
+    "lng": 77.01771029999999,
+    "rating": 4.9,
+    "ratingSource": "Google",
+    "reviews": 57,
+    "pincode": "122001",
+    "phone": "+91 88823 77167",
+    "phoneSource": "Google",
+    "website": "https://thevetify.com/"
+  },
+  {
+    "id": "g-rfc0jymweg2c",
+    "type": "vet",
+    "name": "Pet clinic",
+    "area": "Patel Nagar",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJ6_kw8OkZDTkRFc0JymWEg2c",
+    "address": "711, 5, Patel Nagar, Gurugram, Haryana 122001, India",
+    "lat": 28.4630603,
+    "lng": 77.0387004,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 1,
+    "pincode": "122001"
+  },
+  {
+    "id": "g-rfnmcfu5aaxe",
+    "type": "vet",
+    "name": "Vetic Pet Clinic Sec-15 Gurgaon",
+    "area": "Sector 15",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJA6BwfVIZDTkRFNmCfU5AAxE",
+    "address": "Huda Market, SCO - 30, near Sec15, Sector 15 Part 2, Sector 15, Gurugram, Haryana 122001, India",
+    "lat": 28.4579572,
+    "lng": 77.04437209999999,
+    "rating": 4.3,
+    "ratingSource": "Google",
+    "reviews": 135,
+    "pincode": "122001",
+    "phone": "+91 92053 59675",
+    "phoneSource": "Google",
+    "website": "https://vetic.in/clinics/gurgaon/sector-15/?utm_source=GMB&utm_medium=Organic"
+  },
+  {
+    "id": "g-rj5qq_lalkse",
+    "type": "vet",
+    "name": "Vet at Home",
+    "area": "Sector 13",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic",
+      "Home visits"
+    ],
+    "open24": false,
+    "placeId": "ChIJq8RC2bcZDTkRj5qQ_lAlKSE",
+    "address": "Khasra No. 2022, Old Delhi Rd, near Sapna Nursery, Rajiv Nagar, Sector 13, Gurugram, Haryana 122007, India",
+    "lat": 28.4726666,
+    "lng": 77.0415278,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 2,
+    "pincode": "122007",
+    "phone": "+91 98919 09797",
+    "phoneSource": "Google",
+    "website": "https://vetathomes.in/"
+  },
+  {
+    "id": "g-rwm-vd1ihfiq",
+    "type": "vet",
+    "name": "Atri Dr Hari Narayan",
+    "area": "Sector 11",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJq6qqajoYDTkRWM-vD1ihFIQ",
+    "address": "168/16, Roop House, Pol-Vet Consultant, Shivajinagar, Shivajinagar, Shivaji Nagar, Sector 11, Gurugram, Haryana 122001, India",
+    "lat": 28.455638,
+    "lng": 77.02767419999999,
+    "pincode": "122001",
+    "phone": "+91 124 232 3040",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rgyggi99vsea",
+    "type": "vet",
+    "name": "Unik vet health care",
+    "area": "Sector 12",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJxwARCgAZDTkRGYGgI99vseA",
+    "address": "F25G+RJ9, Jacobpura, Sector 12, Gurugram, Haryana 122001, India",
+    "lat": 28.4595304,
+    "lng": 77.026608,
+    "pincode": "122001"
+  },
+  {
+    "id": "g-rfnyuhqt7kmo",
+    "type": "vet",
+    "name": "Van the Vet",
+    "area": "Sector 29",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJBxNADAAZDTkRFNyUHqT7kmo",
+    "address": "1st Floor, SCO 334, opposite Haldiram's, next to Dr Agarwal's Eye Hospital, Sector 29, Gurugram, Haryana 122009, India",
+    "lat": 28.463025000000002,
+    "lng": 77.066058,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 38,
+    "pincode": "122009",
+    "phone": "+91 92173 74241",
+    "phoneSource": "Google",
+    "website": "https://www.vanthevet.com/"
+  },
+  {
+    "id": "g-rvvnw3hfg2tm",
+    "type": "vet",
+    "name": "Pawrulz E-Solutions Pvt Ltd",
+    "area": "Sector 43",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJCXJpbtcZDTkRvVnw3hFG2TM",
+    "address": "C-1536, Basement, Vyapar Kendra Rd, in front of Nirulas Restaurant, Block C, Sushant Lok Phase I, Sector 43, Gurugram, Haryana 122009, India",
+    "lat": 28.4534454,
+    "lng": 77.08286919999999,
+    "rating": 4.1,
+    "ratingSource": "Google",
+    "reviews": 108,
+    "pincode": "122009",
+    "phone": "+91 92890 90881",
+    "phoneSource": "Google",
+    "website": "https://pawrulz.com/"
+  },
+  {
+    "id": "g-rdqkcjam0sju",
+    "type": "vet",
+    "name": "Metro Pet Hospital",
+    "area": "Sector 43",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic",
+      "Hospital"
+    ],
+    "open24": false,
+    "placeId": "ChIJB76wKcUYDTkRDQKCjaM0sjU",
+    "address": "Shop no D-02, Supermart 2, Sector 30 M Wide Main Rd, Block C2, DLF Phase IV, Sector 43, Gurugram, Haryana 122009, India",
+    "lat": 28.4614735,
+    "lng": 77.0879903,
+    "rating": 4.4,
+    "ratingSource": "Google",
+    "reviews": 63,
+    "pincode": "122009",
+    "phone": "+91 124 401 0387",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rcou7-os6pss",
+    "type": "vet",
+    "name": "Blue Coat Vet",
+    "area": "Kanahi",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJd74slVgZDTkRcOu7-OS6Pss",
+    "address": "C-1532, Vyapar Kendra Rd, Block C, Sushant Lok Phase I, Kanahi, Gurugram, Haryana 122009, India",
+    "lat": 28.453922,
+    "lng": 77.0832227,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 279,
+    "pincode": "122009",
+    "phone": "+91 73898 91754",
+    "phoneSource": "Google",
+    "website": "https://bluecoatvet.com/?utm_source=google&utm_medium=business_profile&utm_campaign=main_link_to_website_localo"
+  },
+  {
+    "id": "g-rys7bn7bo_zo",
+    "type": "vet",
+    "name": "Doglicious - Fresh Superfood for Dogs",
+    "area": "DLF Phase IV",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJk4PE1d0ZDTkRyS7bn7bO_Zo",
+    "address": "Bakshi Mansion, Plot No 1126, Sector 28, DLF Phase IV, Gurugram, Haryana 122009, India",
+    "lat": 28.4692201,
+    "lng": 77.08668709999999,
+    "rating": 4.9,
+    "ratingSource": "Google",
+    "reviews": 52,
+    "pincode": "122009",
+    "phone": "+91 98898 87980",
+    "phoneSource": "Google",
+    "website": "https://www.doglicious.in/"
+  },
+  {
+    "id": "g-re1ghaeq8zdi",
+    "type": "vet",
+    "name": "Dr Ambuj Pet Clinic",
+    "area": "Sector 43",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJ16p0Mj8ZDTkRE1gHAEQ8zdI",
+    "address": "Sushant shopping arcade, D-138, Block B, Sushant Lok Phase I, Sector 43, Gurugram, Haryana 122009, India",
+    "lat": 28.460616599999998,
+    "lng": 77.0786576,
+    "rating": 3.7,
+    "ratingSource": "Google",
+    "reviews": 3,
+    "pincode": "122009",
+    "phone": "+91 99107 97429",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-ry7w4sblgbqy",
+    "type": "vet",
+    "name": "Sec 29 gurgaon",
+    "area": "Sector 44",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJkQgQJAAZDTkRY7w4SBlGBqY",
+    "address": "sector 29, Arya Samaj Rd, Sector 44, Gurugram, Haryana 122003, India",
+    "lat": 28.4568548,
+    "lng": 77.0726246,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 1,
+    "pincode": "122003"
+  },
+  {
+    "id": "g-r3lxianjtplc",
+    "type": "vet",
+    "name": "White Cat's House",
+    "area": "Aya Nagar",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Cats welcome"
+    ],
+    "open24": false,
+    "placeId": "ChIJ-c4J51gfDTkR3LXiaNJTPlc",
+    "address": "6, Block G, Aya Nagar Extension, Aya Nagar, New Delhi, Delhi 110047, India",
+    "lat": 28.4677226,
+    "lng": 77.1328707,
+    "pincode": "110047"
+  },
+  {
+    "id": "g-r7h5f4lfodks",
+    "type": "vet",
+    "name": "Oscar For Life Pet Clinic, Boarding & Grooming",
+    "area": "Asola",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Grooming"
+    ],
+    "open24": true,
+    "placeId": "ChIJh3FTIQAfDTkR7H5F4lFOdKs",
+    "address": "KR Marg, Regency Farms, Asola, New Delhi, Delhi 110074, India",
+    "lat": 28.4460822,
+    "lng": 77.18756549999999,
+    "rating": 4.7,
+    "ratingSource": "Google",
+    "reviews": 47,
+    "pincode": "110074",
+    "phone": "+91 72176 38396",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rouvyjpbgmtq",
+    "type": "vet",
+    "name": "Gau-Shala Daulatabad",
+    "area": "Sector 107",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJZ0U0AzIXDTkROUVyjPBgMTQ",
+    "address": "Sector 107, Gurugram, Haryana 122006, India",
+    "lat": 28.5030395,
+    "lng": 76.9765407,
+    "rating": 4.8,
+    "ratingSource": "Google",
+    "reviews": 12,
+    "pincode": "122006",
+    "phone": "+91 95400 25435",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rkzvjxxg79pa",
+    "type": "vet",
+    "name": "OP PET CLINIC",
+    "area": "Daulatabad",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJ-4f8TUYXDTkRKzVjXxG79pA",
+    "address": "151, Marg, Daulatabad, Gurugram, Haryana 122006, India",
+    "lat": 28.4963275,
+    "lng": 76.991016,
+    "pincode": "122006"
+  },
+  {
+    "id": "g-rpwzwyhtcb1i",
+    "type": "vet",
+    "name": "Haryana pet clinic",
+    "area": "Sector 5",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJQfNU29EZDTkRpwZwYHtCB1I",
+    "address": "opposite Hooda, ground, Part 3, Sector 5, Gurugram, Haryana 122006, India",
+    "lat": 28.479410299999998,
+    "lng": 77.01759469999999,
+    "pincode": "122006",
+    "phone": "+91 82781 43754",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rdy5gymxzx8o",
+    "type": "vet",
+    "name": "Dr Kanwarbir",
+    "area": "Sector 23",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJF8yBGREZDTkRdY5gYmxzX8o",
+    "address": "580 P, Palam Vihar Rd, Cartarpuri Alias Daulatpur Nas, Huda, Sector 23, Gurugram, Haryana 122017, India",
+    "lat": 28.5091732,
+    "lng": 77.0453836,
+    "pincode": "122017",
+    "website": "https://www.maxpetz.com/doctors/kanwarbir_sandhu"
+  },
+  {
+    "id": "g-rhvvpnaxtyz4",
+    "type": "vet",
+    "name": "Tropical Animal Genetics (P) Ltd",
+    "area": "Sector 26",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJaYnCg29wDjkRhvvpnaXTyz4",
+    "address": "Ground Floor, Global Arcade, Guru Dronacharya Metro, G2, Mehrauli-Gurgaon Rd, Sikanderpur, Sector 26, Gurugram, Haryana 122002, India",
+    "lat": 28.4814956,
+    "lng": 77.1013213,
+    "rating": 4.3,
+    "ratingSource": "Google",
+    "reviews": 6,
+    "pincode": "122002",
+    "website": "http://taggnx.com/"
+  },
+  {
+    "id": "g-rpvbwt-sxyew",
+    "type": "vet",
+    "name": "Dr Kharb's Pet Clinic",
+    "area": "Vasant Kunj",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJxyI3BuIfDTkRPVBWt-sXyEw",
+    "address": "2009, Vasant Kunj Rd, Pocket 2, Sector D, Vasant Kunj, New Delhi, Delhi 110070, India",
+    "lat": 28.510978599999998,
+    "lng": 77.1665756,
+    "rating": 3.5,
+    "ratingSource": "Google",
+    "reviews": 28,
+    "pincode": "110070",
+    "phone": "+91 99688 44927",
+    "phoneSource": "Google",
+    "website": "http://www.kharbspetclinic.in/"
+  },
+  {
+    "id": "g-rxe8eneqa6mk",
+    "type": "vet",
+    "name": "Little Paw's Vet Clinic",
+    "area": "Chhatarpur",
+    "city": "Gurugram",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJ39fMcj0fDTkRxe8eneqA6Mk",
+    "address": "e red light, Shop no 1 A 299, Mehrauli-Gurgaon Rd, near Delhi glass studio, Opposite to chattarpur metro station, Andheria Mor Village, Chhatarpur, New Delhi, Delhi 110074, India",
+    "lat": 28.5072893,
+    "lng": 77.1766746,
+    "rating": 4.6,
+    "ratingSource": "Google",
+    "reviews": 490,
+    "pincode": "110074",
+    "phone": "+91 95608 16099",
+    "phoneSource": "Google",
+    "website": "https://www.littlepawsclinic.in/"
+  },
+  {
+    "id": "g-ryk_ff7bn8_c",
+    "type": "vet",
+    "name": "RENALPETCARE INDIA",
+    "area": "Satbari",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJNzqxhfUfDTkRYK_FF7bn8_c",
+    "address": "GATE BEFORE SAI MANDIR, Ansal Villas, Satbari, New Delhi, Delhi 110074, India",
+    "lat": 28.4782901,
+    "lng": 77.1881872,
+    "rating": 4.3,
+    "ratingSource": "Google",
+    "reviews": 71,
+    "pincode": "110074",
+    "phone": "+91 98109 35278",
+    "phoneSource": "Google",
+    "website": "http://www.petexotica.com/"
+  },
+  {
+    "id": "g-rxb1pafponta",
+    "type": "vet",
+    "name": "Life Line veterinary clinic",
+    "area": "Satbari",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJ19kRVdMfDTkRxB1PaFponTA",
+    "address": "Khasara no 429, Ansal Villas, Satbari, New Delhi, Delhi 110074, India",
+    "lat": 28.4832884,
+    "lng": 77.1885017,
+    "rating": 4.1,
+    "ratingSource": "Google",
+    "reviews": 21,
+    "pincode": "110074",
+    "phone": "+91 88265 29791",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rcdor7mo23nu",
+    "type": "vet",
+    "name": "Paws and Claws",
+    "area": "Sultanpur",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJ0e3x0EUeDTkRcDOR7MO23NU",
+    "address": "shop no.581 Cabin no 1, Main, Sultanpur Mandi Rd, near Sultanpur Estate, Sultanpur, New Delhi, Delhi 110030, India",
+    "lat": 28.4926304,
+    "lng": 77.1643635,
+    "rating": 4,
+    "ratingSource": "Google",
+    "reviews": 54,
+    "pincode": "110030"
+  },
+  {
+    "id": "g-rrlnn7yjpxek",
+    "type": "vet",
+    "name": "Paw Buddy Pet Clinic",
+    "area": "Vasant Kunj",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJb9r6ewAfDTkRrLNN7YjpXEk",
+    "address": "DDA Market, Pocket 1, Sector D, Vasant Kunj, New Delhi, Delhi 110070, India",
+    "lat": 28.510069899999998,
+    "lng": 77.1677711,
+    "rating": 4.8,
+    "ratingSource": "Google",
+    "reviews": 33,
+    "pincode": "110070",
+    "phone": "+91 63953 65676",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rgv76srmhd6k",
+    "type": "vet",
+    "name": "Kumar's Critter Care and Surgery",
+    "area": "Vasant Kunj",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJ8XyMymMfDTkRgv76sRMHd6k",
+    "address": "618, Pocket B-C, Sector-A, Vasant Kunj, New Delhi, Delhi 110070, India",
+    "lat": 28.512160299999998,
+    "lng": 77.1669415,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 2,
+    "pincode": "110070",
+    "website": "https://www.instagram.com/dr.pramod_kccs/"
+  },
+  {
+    "id": "g-rdmgn_yep1yy",
+    "type": "vet",
+    "name": "Trigunas Veterinary Clinic",
+    "area": "Sainik Farm",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJB61PN7PhDDkRDmGN_YEp1yY",
+    "address": "C-1/66, Central Ave, Pocket C, Raju Park, Sainik Farm, New Delhi, Delhi 110080, India",
+    "lat": 28.504168999999997,
+    "lng": 77.2254028,
+    "rating": 4.5,
+    "ratingSource": "Google",
+    "reviews": 78,
+    "pincode": "110080",
+    "phone": "+91 99104 00800",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rreucc7g-way",
+    "type": "vet",
+    "name": "Dr Ansari Pet hospital",
+    "area": "Sainik Farm",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Hospital"
+    ],
+    "open24": false,
+    "placeId": "ChIJJQNV8ObhDDkRReUcc7g-waY",
+    "address": "Gate no 3, C1, IGNOU Rd, Freedom Fighters Enclave, Neb Sarai, Sainik Farm, New Delhi, Delhi 110068, India",
+    "lat": 28.5090412,
+    "lng": 77.2007979,
+    "rating": 4.2,
+    "ratingSource": "Google",
+    "reviews": 267,
+    "pincode": "110068",
+    "phone": "+91 99102 81741",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rivo7wtpntrw",
+    "type": "vet",
+    "name": "Farm Pet Clinic",
+    "area": "Sainik Farm",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Pet resort"
+    ],
+    "open24": false,
+    "placeId": "ChIJ9xwDL8HhDDkRivo7WTpnTrw",
+    "address": "J Block Market, Parking Lot, H-183, Police Chowki Road, Block H, Neb Sarai, Sainik Farm, New Delhi, Delhi 110080, India",
+    "lat": 28.503297699999997,
+    "lng": 77.2141049,
+    "rating": 4.2,
+    "ratingSource": "Google",
+    "reviews": 129,
+    "pincode": "110080",
+    "phone": "+91 93138 00306",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rpjsvt2zcpec",
+    "type": "vet",
+    "name": "Woofs-n-Wags Pet Boarding & Day Creche with Pet Clinic",
+    "area": "Sainik Farm",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJA8rlVbzhDDkRPJsVt2ZcPec",
+    "address": "Lane W-5, beside Sportznmore, Block E, Sainik Farm, New Delhi, Delhi 110080, India",
+    "lat": 28.5022682,
+    "lng": 77.2185684,
+    "rating": 4.8,
+    "ratingSource": "Google",
+    "reviews": 69,
+    "pincode": "110080",
+    "phone": "+91 98115 60097",
+    "phoneSource": "Google",
+    "website": "https://www.woofsnwags.in/"
+  },
+  {
+    "id": "g-rtdnz1opt8-u",
+    "type": "vet",
+    "name": "vetsync-test-ishar",
+    "area": "Sainik Farm",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJz-ulX5fhDDkRTDNz1opT8-U",
+    "address": "vaishno apartment, 125 c/1, Block A 1, Neb Sarai, Sainik Farm, New Delhi, Delhi 110068, India",
+    "lat": 28.50511,
+    "lng": 77.20062899999999,
+    "pincode": "110068",
+    "phone": "+91 63615 11045",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rcgdedc0iw3u",
+    "type": "vet",
+    "name": "Sonu Rajput",
+    "area": "Sangam Vihar",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJBXAbRDrhDDkRcgdeDC0iW3U",
+    "address": "house number 302, L-1, Street Number 5, Budh Bazar, Block L 2, Devli, Sangam Vihar, New Delhi, Delhi 110080, India",
+    "lat": 28.494642499999998,
+    "lng": 77.2272364,
+    "pincode": "110080"
+  },
+  {
+    "id": "g-rotgn-7rgs8c",
+    "type": "vet",
+    "name": "Pet Vet Clinic",
+    "area": "Khanpur",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJG_yqVqLhDDkROtGN-7rgS8c",
+    "address": "Shop No. D, 135, Devli Rd, D Block, Krishna Park Colony, Jawahar Park, Khanpur, New Delhi, Delhi 110080, India",
+    "lat": 28.507488,
+    "lng": 77.232265,
+    "rating": 4.1,
+    "ratingSource": "Google",
+    "reviews": 218,
+    "pincode": "110080",
+    "phone": "+91 99112 67715",
+    "phoneSource": "Google",
+    "website": "https://www.dizitalxpert.com/"
+  },
+  {
+    "id": "g-rnft9ir4itqg",
+    "type": "vet",
+    "name": "Pet Club",
+    "area": "Khanpur",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJV_t5dUfhDDkRNft9Ir4ItQg",
+    "address": "F-1664,65, Dr Ambedkar Nagar, Sector 1st , Tigri, Khanpur Tigri, Khanpur Extension, Khanpur, New Delhi, Delhi 110080, India",
+    "lat": 28.512505899999997,
+    "lng": 77.2347558,
+    "rating": 4.7,
+    "ratingSource": "Google",
+    "reviews": 3,
+    "pincode": "110080",
+    "phone": "+91 97739 27639",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-riv-05upv6dw",
+    "type": "vet",
+    "name": "Veterinary dispensory Govt. Of GNCT of Delhi",
+    "area": "Badarpur",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJh1HD61vnDDkRiv-05UPV6Dw",
+    "address": "A509, Lakhpat Colony- II, Part 1, Mithapur Extension, Badarpur, New Delhi, Delhi 110044, India",
+    "lat": 28.4984564,
+    "lng": 77.3165387,
+    "rating": 2.5,
+    "ratingSource": "Google",
+    "reviews": 17,
+    "pincode": "110044"
+  },
+  {
+    "id": "g-rlggy87vgjok",
+    "type": "vet",
+    "name": "Animo pet world delhi",
+    "area": "Lal Kuan",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJFZz3rOnnDDkRlggy87VGJOk",
+    "address": "nagia complex, G 19 _ 20, Vishwakarma Colony, Lal Kuan, New Delhi, Delhi 110044, India",
+    "lat": 28.4969638,
+    "lng": 77.28817219999999,
+    "rating": 2.3,
+    "ratingSource": "Google",
+    "reviews": 3,
+    "pincode": "110044",
+    "phone": "+91 97114 77533",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rl6lppqpyhri",
+    "type": "vet",
+    "name": "Rajesh Pilot Veterinary Hospital",
+    "area": "Tughlakabad",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Hospital"
+    ],
+    "open24": false,
+    "placeId": "ChIJQSdueDfhDDkRL6LppqPYhrI",
+    "address": "G76G+F6V, CH Ganga Baksh Marg, Tughlakabad, New Delhi, Delhi 110044, India",
+    "lat": 28.5112384,
+    "lng": 77.27553979999999,
+    "rating": 3.2,
+    "ratingSource": "Google",
+    "reviews": 45,
+    "pincode": "110044"
+  },
+  {
+    "id": "g-r3jzjr_xcasm",
+    "type": "vet",
+    "name": "Veterinary hospital",
+    "area": "Lal Kuan",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Hospital"
+    ],
+    "open24": true,
+    "placeId": "ChIJ-x1uBIPnDDkR3jZjr_XcAsM",
+    "address": "Nagi complex G 19 vishwakarma colony, Suraj Kund Rd, Vishwakarma, Lal Kuan, New Delhi, Delhi 110044, India",
+    "lat": 28.4969301,
+    "lng": 77.2881089,
+    "pincode": "110044",
+    "phone": "+91 89497 84827",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rkwztqci49qg",
+    "type": "vet",
+    "name": "गौशाला रेवला खानपुर",
+    "area": "Rewla Khanpur",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJMZ0XDGcRDTkRkwZTQCI49qg",
+    "address": "Unnamed Road, Rewla Khanpur, Delhi, 110043, India",
+    "lat": 28.555083699999997,
+    "lng": 76.98947509999999,
+    "rating": 4.8,
+    "ratingSource": "Google",
+    "reviews": 72,
+    "pincode": "110043"
+  },
+  {
+    "id": "g-r4nwwcz3_r8m",
+    "type": "vet",
+    "name": "Shri Dada Dev gau sala",
+    "area": "Kanganheri",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJNVSpYgARDTkR4nWwCZ3_r8M",
+    "address": "G2V3+CV4, Najafgarh Kapashera Rd, Kanganheri, Delhi, 110071, India",
+    "lat": 28.543590299999998,
+    "lng": 77.0045861,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 6,
+    "pincode": "110071"
+  },
+  {
+    "id": "g-rmsusxwuo1mw",
+    "type": "vet",
+    "name": "DeePet Services - Vet Doctor",
+    "area": "Dwarka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJO6EraUUZDTkRmSUsxwUO1Mw",
+    "address": "18, Carterpuri Rd, behind New Bloom Nursery, Bijwasan, Dwarka, New Delhi, Delhi, 110061, India",
+    "lat": 28.523934999999998,
+    "lng": 77.051825,
+    "rating": 4.2,
+    "ratingSource": "Google",
+    "reviews": 187,
+    "pincode": "110061",
+    "phone": "+91 80765 63747",
+    "phoneSource": "Google",
+    "website": "https://deepetservices.com/"
+  },
+  {
+    "id": "g-ridee_z1es_g",
+    "type": "vet",
+    "name": "Pet care services in Dwarka",
+    "area": "Dwarka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJ73UFnMUbDTkRIDEe_z1Es_g",
+    "address": "188/8 Behind New Bloom Nursery, Carterpuri Road, Bijwasan, near Sector 26, Dwarka, New Delhi, Delhi, 110061, India",
+    "lat": 28.523936199999998,
+    "lng": 77.0502666,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 5,
+    "pincode": "110061",
+    "phone": "+91 72380 02900",
+    "phoneSource": "Google",
+    "website": "https://deepetservices.com/pet-boarding.php"
+  },
+  {
+    "id": "g-rysbcqpgr3jg",
+    "type": "shelter",
+    "name": "Friendicoes seca abc center bijwasan Vetnairy hospital",
+    "area": "Dwarka",
+    "city": "Delhi",
+    "tags": [
+      "Shelter",
+      "Hospital",
+      "Vet care"
+    ],
+    "open24": false,
+    "placeId": "ChIJua8uQAAbDTkRYSbcQpgr3jg",
+    "address": "G3Q2+8M8, Sector 27 Dwarka, Dwarka, Delhi, 110077, India",
+    "lat": 28.5381125,
+    "lng": 77.05197059999999,
+    "rating": 4.5,
+    "ratingSource": "Google",
+    "reviews": 4,
+    "pincode": "110077",
+    "website": "https://fooundit.com/pin/friendicoes-seca-delhi"
+  },
+  {
+    "id": "g-rhu1feihquug",
+    "type": "vet",
+    "name": "RATHI PET CLINIC",
+    "area": "Bijwasan",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJHSehS78bDTkRHu1feihQuUg",
+    "address": "shop number 2, near deep medicos, near railway crossing, Nayak Pura, Bijwasan, New Delhi, Delhi, 110061, India",
+    "lat": 28.533968,
+    "lng": 77.0496701,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 53,
+    "pincode": "110061",
+    "phone": "+91 78276 11541",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rhqqznd3w8xk",
+    "type": "vet",
+    "name": "Gvh manesar",
+    "area": "Vasant Kunj",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJwXbWNOMdDTkRHqQZND3w8xk",
+    "address": "AMIT JAIN, NARMADA, TOWER-1, Nelson Mandela Marg, Pocket 6, D6, Sector D, Vasant Kunj, New Delhi, Delhi 110070, India",
+    "lat": 28.5260784,
+    "lng": 77.144531,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 1,
+    "pincode": "110070"
+  },
+  {
+    "id": "g-relcvvafw9dg",
+    "type": "vet",
+    "name": "Govt. Veterinary Hospital",
+    "area": "Rangpuri",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Hospital"
+    ],
+    "open24": false,
+    "placeId": "ChIJ49JfIQAdDTkRELCvVaFW9Dg",
+    "address": "Shop No 7, Old Shiv Temple, Shiva Rd, Milakpur Kohi Rangpuri, Rangpuri, New Delhi, Delhi 110037, India",
+    "lat": 28.538277700000002,
+    "lng": 77.1212869,
+    "rating": 3.9,
+    "ratingSource": "Google",
+    "reviews": 8,
+    "pincode": "110037"
+  },
+  {
+    "id": "g-r1vqd2ikk0g0",
+    "type": "vet",
+    "name": "Vet On Call",
+    "area": "Mahipalpur",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Home visits"
+    ],
+    "open24": false,
+    "placeId": "ChIJS6NEXAAdDTkR1vqD2iKk0g0",
+    "address": "7 L, 93, Street Number 7, Block E, Mahipalpur Village, Mahipalpur, New Delhi, Delhi 110037, India",
+    "lat": 28.5437487,
+    "lng": 77.1239274,
+    "pincode": "110037"
+  },
+  {
+    "id": "g-r1tqmyx-ejic",
+    "type": "vet",
+    "name": "Vet at home",
+    "area": "Vasant Kunj",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Home visits"
+    ],
+    "open24": false,
+    "placeId": "ChIJA-JkobAdDTkR1tqMyX-ejic",
+    "address": "D11, Pocket 6, D6, Sector D, Vasant Kunj, New Delhi, Delhi 110070, India",
+    "lat": 28.525561099999997,
+    "lng": 77.1433419,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 10,
+    "pincode": "110070",
+    "phone": "+91 98919 09797",
+    "phoneSource": "Google",
+    "website": "https://vetathomes.in/"
+  },
+  {
+    "id": "g-rmjcftwhfira",
+    "type": "vet",
+    "name": "Alphapet Hospital",
+    "area": "Vasant Kunj",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Hospital"
+    ],
+    "open24": true,
+    "placeId": "ChIJyTFrlnAeDTkRmjCftWhfIRA",
+    "address": "B2, Delhi Jal Board Rd, Pocket 2, Sector B, Vasant Kunj, New Delhi, Delhi 110070, India",
+    "lat": 28.5247764,
+    "lng": 77.1596692,
+    "rating": 4.2,
+    "ratingSource": "Google",
+    "reviews": 433,
+    "pincode": "110070",
+    "phone": "+91 11 4105 5287",
+    "phoneSource": "Google",
+    "website": "https://alphapet.hospital/"
+  },
+  {
+    "id": "g-rjtwiwgubqgg",
+    "type": "vet",
+    "name": "Dr Kharb's Pet Clinic & Surgery",
+    "area": "Munirka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJq6qq6pUdDTkRJtWIWguBqGg",
+    "address": "3, Shopping Complex, Munirka Vihar DDA Market, Nelson Mandela Marg, Munirka Vihar, Munirka, New Delhi, Delhi 110067, India",
+    "lat": 28.554344699999998,
+    "lng": 77.166825,
+    "rating": 4.2,
+    "ratingSource": "Google",
+    "reviews": 617,
+    "pincode": "110067",
+    "phone": "+91 99688 44927",
+    "phoneSource": "Google",
+    "website": "http://www.kharbspetclinic.in/"
+  },
+  {
+    "id": "g-rlunvfncjooc",
+    "type": "vet",
+    "name": "Vet's Best Pet Clinic Dr. Lokkit",
+    "area": "Vasant Kunj",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJuxr2HrodDTkRlunvfnCjoOc",
+    "address": "C-17, main road, masoodpur, Vasanth kunj, D6, Sector D, Vasant Kunj, New Delhi, Delhi 110070, India",
+    "lat": 28.5263212,
+    "lng": 77.1530609,
+    "rating": 4.8,
+    "ratingSource": "Google",
+    "reviews": 437,
+    "pincode": "110070",
+    "phone": "+91 91166 03111",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-ry1pueea0xxa",
+    "type": "vet",
+    "name": "Dr R T Sharma",
+    "area": "Vasant Kunj",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJ7xXf13keDTkRY1pUEea0XXA",
+    "address": "C9/7, near Guardian Pharmacy, Masoodpur, Sector B, Vasant Kunj, New Delhi, Delhi 110070, India",
+    "lat": 28.527048699999998,
+    "lng": 77.15183019999999,
+    "rating": 4.4,
+    "ratingSource": "Google",
+    "reviews": 898,
+    "pincode": "110070",
+    "phone": "+91 98100 36255",
+    "phoneSource": "Google",
+    "website": "https://www.drrtsharma.in/"
+  },
+  {
+    "id": "g-rqhkwilbbjmg",
+    "type": "vet",
+    "name": "Government Veterinary Hospital",
+    "area": "Vasant Kunj",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Hospital"
+    ],
+    "open24": false,
+    "placeId": "ChIJ__8_8NUdDTkRqHKwILBbjMg",
+    "address": "Main Road, Masoodpur, Sector B, Vasant Kunj, New Delhi, Delhi 110070, India",
+    "lat": 28.528591499999997,
+    "lng": 77.1510443,
+    "rating": 3.2,
+    "ratingSource": "Google",
+    "reviews": 143,
+    "pincode": "110070",
+    "phone": "+91 95211 60788",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rze75ue1g6ds",
+    "type": "vet",
+    "name": "Vetic Pet Clinic Vasant Kunj",
+    "area": "Vasant Kunj",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJnzXW9ZsdDTkRze75ue1g6Ds",
+    "address": "First Floor, A 93, Main Road, near Vasant Kunj, Masoodpur, Sector B, Vasant Kunj, New Delhi, Delhi 110070, India",
+    "lat": 28.5265982,
+    "lng": 77.1532205,
+    "rating": 4.6,
+    "ratingSource": "Google",
+    "reviews": 222,
+    "pincode": "110070",
+    "phone": "+91 92113 00360",
+    "phoneSource": "Google",
+    "website": "https://vetic.in/clinics/delhi/vasant-kunj?utm_source=GMB&utm_medium=Organic"
+  },
+  {
+    "id": "g-r4bhvddqjnva",
+    "type": "vet",
+    "name": "Furry Tales Veterinary Pet Clinic for Dogs and Cats",
+    "area": "Vasant Kunj",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Cats welcome"
+    ],
+    "open24": false,
+    "placeId": "ChIJY2r8ldUdDTkR4BhvddqjnvA",
+    "address": "K-95/A-8,9, Kunj Market, Masoodpur, Vasant Kunj, D6, Sector D, Vasant Kunj, New Delhi, Delhi 110070, India",
+    "lat": 28.526656799999998,
+    "lng": 77.15239679999999,
+    "rating": 4.9,
+    "ratingSource": "Google",
+    "reviews": 394,
+    "pincode": "110070",
+    "phone": "+91 97738 44061",
+    "phoneSource": "Google",
+    "website": "https://www.instagram.com/furrytalesvet/"
+  },
+  {
+    "id": "g-rlde1hagnav0",
+    "type": "vet",
+    "name": "Pets Can Fly",
+    "area": "Vasant Kunj",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJCylSEgsdDTkRlDe1hAGnAV0",
+    "address": "Kishangarh Village, Vasant Kunj, New Delhi, Delhi 110070, India",
+    "lat": 28.520028099999998,
+    "lng": 77.1691003,
+    "rating": 4.9,
+    "ratingSource": "Google",
+    "reviews": 95,
+    "pincode": "110070",
+    "website": "http://www.petscanfly.com/"
+  },
+  {
+    "id": "g-rxmij3qfouh4",
+    "type": "vet",
+    "name": "FUR & PAWS PET CLINIC",
+    "area": "Mehrauli",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJ_QpipicfDTkRxmIj3qFOuh4",
+    "address": "IN FRONT OF GOL GUMBAD MEHRAULI NEAR MEHRAULI BUS TERMINAL, Ward Number 1, Mehrauli Village, Mehrauli, DELHI, New Delhi, Delhi 110030, India",
+    "lat": 28.5228409,
+    "lng": 77.181296,
+    "rating": 4.2,
+    "ratingSource": "Google",
+    "reviews": 25,
+    "pincode": "110030",
+    "phone": "+91 96549 87161",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rscw3nwhzjg8",
+    "type": "vet",
+    "name": "MCD Veterinary Clinic (animal hospital)",
+    "area": "Vasant Kunj",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Hospital"
+    ],
+    "open24": false,
+    "placeId": "ChIJAdrAA9UdDTkRSCW3nWhzJg8",
+    "address": "Main road, Abdul Gaffar Khan Marg, next to Flyover, Masoodpur, Sector B, Vasant Kunj, New Delhi, Delhi 110070, India",
+    "lat": 28.5279776,
+    "lng": 77.1509446,
+    "rating": 3.2,
+    "ratingSource": "Google",
+    "reviews": 31,
+    "pincode": "110070"
+  },
+  {
+    "id": "g-r4iscxfmv0lm",
+    "type": "shelter",
+    "name": "Pet Hospital & Boarding Shelter",
+    "area": "Vasant Kunj",
+    "city": "Delhi",
+    "tags": [
+      "Shelter",
+      "Hospital",
+      "Vet care"
+    ],
+    "open24": false,
+    "placeId": "ChIJkRfoo9UdDTkR4ISCxfmV0LM",
+    "address": "G5G2+RR7, Kishangarh - Mehrauli Rd, Masoodpur, Sector B, Vasant Kunj, New Delhi, Delhi 110070, India",
+    "lat": 28.527035100000003,
+    "lng": 77.1520329,
+    "rating": 4,
+    "ratingSource": "Google",
+    "reviews": 1,
+    "pincode": "110070",
+    "phone": "+91 11 2686 5737",
+    "phoneSource": "Google",
+    "website": "http://www.drrtsharma.in/"
+  },
+  {
+    "id": "g-rr_qhohgigas",
+    "type": "vet",
+    "name": "Dr Lalrinawma Khiangte",
+    "area": "Vasant Kunj",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJ5fDBRgAdDTkRr_QHOHGIgAs",
+    "address": "B10, Pocket 10, Sector B, Vasant Kunj, New Delhi, Delhi 110070, India",
+    "lat": 28.532407600000003,
+    "lng": 77.1534819,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 3,
+    "pincode": "110070"
+  },
+  {
+    "id": "g-rqgh2_frnga8",
+    "type": "vet",
+    "name": "Dr Awmtea Khiangte",
+    "area": "Vasant Kunj",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJZblfWwAdDTkRqgH2_fRngA8",
+    "address": "B10, Pocket 10, Sector B, Vasant Kunj, New Delhi, Delhi 110070, India",
+    "lat": 28.5324262,
+    "lng": 77.1534531,
+    "pincode": "110070"
+  },
+  {
+    "id": "g-r-aulvuq4zpy",
+    "type": "vet",
+    "name": "Pets Bond Clinic",
+    "area": "Mehrauli",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJZxSdFmgUHCsR-AULvUq4zPY",
+    "address": "Word 2, Bhagwan Valmiki Marg, mandir f, Mehrauli, New Delhi, Delhi 110030, India",
+    "lat": 28.522980399999998,
+    "lng": 77.1787311,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 10,
+    "pincode": "110030",
+    "phone": "+91 99585 90892",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rqhi5l4iqexe",
+    "type": "vet",
+    "name": "Pet Care Diagnostic",
+    "area": "Vasant Kunj",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJtdjCo9UdDTkRQHI5L4IQExE",
+    "address": "G5G2+RP3, Kishangarh - Mehrauli Rd, Masoodpur, Sector B, Vasant Kunj, New Delhi, Delhi 110070, India",
+    "lat": 28.527020999999998,
+    "lng": 77.15180099999999,
+    "pincode": "110070",
+    "phone": "+91 11 2689 1088",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rertmdj_4yrw",
+    "type": "vet",
+    "name": "FUR & PAW'S PET CLINIC",
+    "area": "Munirka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJNexR5SEdDTkRertMdj_4yrw",
+    "address": "FA-6, Centre, near Udupai Restaurant, Phase-II, Munirka, Delhi, New Delhi, Delhi 110067, India",
+    "lat": 28.55513,
+    "lng": 77.17615049999999,
+    "rating": 4.6,
+    "ratingSource": "Google",
+    "reviews": 10,
+    "pincode": "110067",
+    "phone": "+91 93193 89683",
+    "phoneSource": "Google",
+    "website": "https://www.facebook.com/profile.php?id=61552356890629&mibextid=ZbWKwL"
+  },
+  {
+    "id": "g-rxsdqlknzlqq",
+    "type": "vet",
+    "name": "VETLAB (South Delhi Hauz Khas)",
+    "area": "Hauz Khas",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJtY7kyBMdDTkRxSdQlkNZLqQ",
+    "address": "D-8, opposite HDFC Bank, Hauz Khas Market, Block D, Hauz Khas, New Delhi, Delhi 110016, India",
+    "lat": 28.5522171,
+    "lng": 77.208709,
+    "rating": 4.4,
+    "ratingSource": "Google",
+    "reviews": 402,
+    "pincode": "110016",
+    "phone": "+91 95826 00464",
+    "phoneSource": "Google",
+    "website": "https://vetlab.co.in/"
+  },
+  {
+    "id": "g-rvymegtg1afc",
+    "type": "vet",
+    "name": "Vetic Pet Clinic Malviya Nagar",
+    "area": "Malviya Nagar",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJfX8AZMXjDDkRvymEgtg1Afc",
+    "address": "E7/9&10, Ground Floor, near Malviya Nagar Road, Block E, Malviya Nagar, Delhi, New Delhi, Delhi 110017, India",
+    "lat": 28.533028299999998,
+    "lng": 77.20745339999999,
+    "rating": 4.6,
+    "ratingSource": "Google",
+    "reviews": 736,
+    "pincode": "110017",
+    "phone": "+91 85959 04405",
+    "phoneSource": "Google",
+    "website": "https://vetic.in/clinics/delhi/malviya-nagar?utm_source=GMB&utm_medium=Organic"
+  },
+  {
+    "id": "g-ruw5pqg_mfuo",
+    "type": "vet",
+    "name": "Zigly Pet Care",
+    "area": "Green Park",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJrWs8boHjDDkRuw5pQg_MFuo",
+    "address": "S-4, Green Park Main Market, near Bandhan Bank, Green Park Main, Block T, Green Park Extension, Green Park, New Delhi, Delhi 110016, India",
+    "lat": 28.558135099999998,
+    "lng": 77.2023751,
+    "rating": 4.8,
+    "ratingSource": "Google",
+    "reviews": 464,
+    "pincode": "110016",
+    "phone": "+91 8071 936 812",
+    "phoneSource": "Google",
+    "website": "https://zigly.com/pages/appointment-form"
+  },
+  {
+    "id": "g-rynkrusuhzwc",
+    "type": "vet",
+    "name": "Saket Pet Clinic",
+    "area": "Saket",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJ____S_HhDDkRYnkRUSUhzWc",
+    "address": "Pramod Mahajan Marg, Saket, New Delhi, Delhi 110017, India",
+    "lat": 28.527319499999997,
+    "lng": 77.2057421,
+    "rating": 3.9,
+    "ratingSource": "Google",
+    "reviews": 649,
+    "pincode": "110017",
+    "phone": "+91 98113 77732",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-r0b1dpett9my",
+    "type": "vet",
+    "name": "Dog and Cat Clinic",
+    "area": "Malviya Nagar",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Cats welcome"
+    ],
+    "open24": false,
+    "placeId": "ChIJiYrSzR3iDDkR0b1DpETT9mY",
+    "address": "3/31-34, LGF, Gallon plaza, Gitanjali Road, shop no-3, 3/31, Shivalik Rd, next to Hong Kong express Restaurant, Block 3, Malviya Nagar, New Delhi, Delhi 110017, India",
+    "lat": 28.534138199999997,
+    "lng": 77.2072997,
+    "rating": 4.3,
+    "ratingSource": "Google",
+    "reviews": 532,
+    "pincode": "110017",
+    "website": "http://dogandcatclinic.co.in/"
+  },
+  {
+    "id": "g-rc9scxyo51-i",
+    "type": "vet",
+    "name": "Puplife Pet Clinic",
+    "area": "Saket",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJU-yj16zhDDkRC9Scxyo51-I",
+    "address": "Lower Ground, J Block Market Parking Lot, J -296, near Cut & Style Saloon, Block J, Saket, New Delhi, Delhi 110017, India",
+    "lat": 28.521808999999998,
+    "lng": 77.2157114,
+    "rating": 4.7,
+    "ratingSource": "Google",
+    "reviews": 792,
+    "pincode": "110017",
+    "phone": "+91 99993 52666",
+    "phoneSource": "Google",
+    "website": "https://www.puplifepetclinic.com/"
+  },
+  {
+    "id": "g-rbey8h7b-0ji",
+    "type": "vet",
+    "name": "Pet Planet Dog & Cat Clinic",
+    "area": "Gulmohar Park",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Cats welcome"
+    ],
+    "open24": false,
+    "placeId": "ChIJNRg8mWviDDkRBEY8H7B-0jI",
+    "address": "Shop No.-16, DDA MARKET, Block D, Gulmohar Park, New Delhi, Delhi 110049, India",
+    "lat": 28.557381,
+    "lng": 77.213044,
+    "rating": 4.4,
+    "ratingSource": "Google",
+    "reviews": 243,
+    "pincode": "110049",
+    "phone": "+91 98100 36254",
+    "phoneSource": "Google",
+    "website": "https://diziclinics.vercel.app/"
+  },
+  {
+    "id": "g-rhqh-wwqofwe",
+    "type": "vet",
+    "name": "Samaria Dog & CAT CLINIC",
+    "area": "Madangir",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Cats welcome"
+    ],
+    "open24": false,
+    "placeId": "ChIJZfTUHSvhDDkRhQh-WwQOFwE",
+    "address": "1452, Gali Number 42, DDA Flats, JJ Colony, Sector 4, Madangir, New Delhi, Delhi 110062, India",
+    "lat": 28.5166599,
+    "lng": 77.2272876,
+    "rating": 4.8,
+    "ratingSource": "Google",
+    "reviews": 429,
+    "pincode": "110062",
+    "website": "https://samariapetshop.com/"
+  },
+  {
+    "id": "g-ra4hoj9dlst0",
+    "type": "vet",
+    "name": "KMS VETS - Pet Clinic in South Delhi",
+    "area": "Malviya Nagar",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJ2eaqURziDDkRa4hoJ9dlst0",
+    "address": "C-71, GROUND FLOOR, next to Axis Bank, Block C, Malviya Nagar, New Delhi, Delhi 110017, India",
+    "lat": 28.537256199999998,
+    "lng": 77.2105065,
+    "rating": 3.9,
+    "ratingSource": "Google",
+    "reviews": 508,
+    "pincode": "110017",
+    "phone": "+91 72919 99418",
+    "phoneSource": "Google",
+    "website": "http://kmsvets.in/"
+  },
+  {
+    "id": "g-r16mpk5-9ueu",
+    "type": "vet",
+    "name": "Canine Care",
+    "area": "Malviya Nagar",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJhxNklXTjDDkR16mPK5-9UEU",
+    "address": "C-52, Geetanjali Marg, Block C, Shivalik Colony, Malviya Nagar, New Delhi, Delhi 110017, India",
+    "lat": 28.5388777,
+    "lng": 77.21213730000001,
+    "rating": 4.3,
+    "ratingSource": "Google",
+    "reviews": 285,
+    "pincode": "110017",
+    "phone": "+91 11 4151 0064",
+    "phoneSource": "Google",
+    "website": "http://caninecareindia.com/"
+  },
+  {
+    "id": "g-rk1zur_w1evi",
+    "type": "vet",
+    "name": "VetSERV Diagnostics",
+    "area": "Sarvapriya Vihar",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJsfratzQfDTkRK1zur_w1EVI",
+    "address": "2/6 FF, Block 2, Sarvapriya Vihar, New Delhi, Delhi 110016, India",
+    "lat": 28.5428802,
+    "lng": 77.2037357,
+    "rating": 4.2,
+    "ratingSource": "Google",
+    "reviews": 99,
+    "pincode": "110016",
+    "phone": "+91 11 4170 4826",
+    "phoneSource": "Google",
+    "website": "https://www.vetserv.co.in/"
+  },
+  {
+    "id": "g-rrjj6h9qmszg",
+    "type": "vet",
+    "name": "Dognostics",
+    "area": "Panchsheel Enclave",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJNTUYPEzjDDkRrjj6H9qmSzg",
+    "address": "D-108, Block D, Panchsheel Enclave, New Delhi, Delhi 110017, India",
+    "lat": 28.546367699999998,
+    "lng": 77.2293334,
+    "rating": 4.2,
+    "ratingSource": "Google",
+    "reviews": 59,
+    "pincode": "110017",
+    "phone": "+91 98108 57551",
+    "phoneSource": "Google",
+    "website": "http://www.dognostics.in/"
+  },
+  {
+    "id": "g-rgmc41ccg-ho",
+    "type": "vet",
+    "name": "Vet Fort Pet Clinic",
+    "area": "Saket",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJ-wgr2_HhDDkRGmc41CCg-Ho",
+    "address": "Khirki Main, market, T-88c, Press Enclave Marg, opposite MGF Metropolitan, Khidki Village, Saket, New Delhi, Delhi 110017, India",
+    "lat": 28.5307909,
+    "lng": 77.2203354,
+    "rating": 4.7,
+    "ratingSource": "Google",
+    "reviews": 200,
+    "pincode": "110017",
+    "phone": "+91 88878 29840",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rmvkhkjvktpw",
+    "type": "vet",
+    "name": "Tannishtha Pet Clinic",
+    "area": "Sainik Farm",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJI30W5wfhDDkRmVKhkjvkTPw",
+    "address": "Shop No.5, Ch, CHARAN SINGH COMPLEX, Mehrauli - Badarpur Rd, near Saket Metro Station, Saidulajab, Saiyad ul Ajaib, Sainik Farm, New Delhi, Delhi 110030, India",
+    "lat": 28.5199622,
+    "lng": 77.2046309,
+    "rating": 4.3,
+    "ratingSource": "Google",
+    "reviews": 14,
+    "pincode": "110030",
+    "website": "https://www.tannishthapetclinic.com/"
+  },
+  {
+    "id": "g-raoka57qeiv0",
+    "type": "vet",
+    "name": "Pets 4 Delhi",
+    "area": "Madangir",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJTbpydZDhDDkRaoKa57qeIv0",
+    "address": "23/699, DDA Flats, JJ Colony, Sector 4, Madangir, New Delhi, Delhi 110062, India",
+    "lat": 28.519555999999998,
+    "lng": 77.229164,
+    "rating": 4.8,
+    "ratingSource": "Google",
+    "reviews": 312,
+    "pincode": "110062",
+    "phone": "+91 99114 61912",
+    "phoneSource": "Google",
+    "website": "https://pets4delhi.co.in/"
+  },
+  {
+    "id": "g-rquy_c6or6ik",
+    "type": "vet",
+    "name": "Vetic Pet Clinic SDA Market",
+    "area": "Hauz Khas",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJOSfDQJ3jDDkRQuy_C6OR6Ik",
+    "address": "FF & SF, SDA Market, C-16, opposite IIT Flyover, Block C 5, Hauz Khas Enclave, Hauz Khas, New Delhi, Delhi 110016, India",
+    "lat": 28.546309899999997,
+    "lng": 77.1967478,
+    "rating": 4.8,
+    "ratingSource": "Google",
+    "reviews": 310,
+    "pincode": "110016",
+    "phone": "+91 92119 91784",
+    "phoneSource": "Google",
+    "website": "https://vetic.in/clinics/delhi/sda-market?utm_source=GMB&utm_medium=Organic"
+  },
+  {
+    "id": "g-rwvyexf5xtxo",
+    "type": "vet",
+    "name": "Sherrjon Pet Clinic",
+    "area": "Lajpat Nagar",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJkWumIS_jDDkRwvyexF5xtXo",
+    "address": "1, C219, Railway closed Fatak, near Lajpat Nagar, Shvalik, DDA Flats, Lajpat Nagar, New Delhi, Delhi 110017, India",
+    "lat": 28.5334705,
+    "lng": 77.21158199999999,
+    "rating": 4.2,
+    "ratingSource": "Google",
+    "reviews": 5,
+    "pincode": "110017"
+  },
+  {
+    "id": "g-rxdifsucgxug",
+    "type": "vet",
+    "name": "ThePetNest",
+    "area": "Sainik Farm",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJj9f9JbqfxkYRxDIfSuCgXUg",
+    "address": "55, 2nd Floor, Lane 2, Westend Marg, near Saket Metro Station, Saidulajab, Saiyad ul Ajaib, Sainik Farm, New Delhi, Delhi 110030, India",
+    "lat": 28.519432000000002,
+    "lng": 77.200873,
+    "rating": 4,
+    "ratingSource": "Google",
+    "reviews": 116,
+    "pincode": "110030",
+    "phone": "+91 89297 94931",
+    "phoneSource": "Google",
+    "website": "https://thepetnest.com/"
+  },
+  {
+    "id": "g-rhjxanuxd1q0",
+    "type": "vet",
+    "name": "Satcura Pet Services",
+    "area": "Pushp Vihar",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJ2SgUPAHhDDkRHJXAnuXd1q0",
+    "address": "DLF Avenue, A4, Press Enclave Marg, Saket District Centre, District Centre, Sector 6, Pushp Vihar, New Delhi, Delhi 110017, India",
+    "lat": 28.528399800000003,
+    "lng": 77.2159054,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 2,
+    "pincode": "110017",
+    "phone": "+91 93506 04844",
+    "phoneSource": "Google",
+    "website": "https://satcurapetservices.com/"
+  },
+  {
+    "id": "g-rfoaiwcsg87a",
+    "type": "vet",
+    "name": "Royal Kennel Club of India",
+    "area": "Hauz Khas",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJAQBwZwviDDkRfoaIwcSG87A",
+    "address": "16 DDA Market, Anand Niketan, Block C7, Bhim Nagri, Hauz Khas, New Delhi, Delhi 110016, India",
+    "lat": 28.5513808,
+    "lng": 77.1997804,
+    "rating": 4.5,
+    "ratingSource": "Google",
+    "reviews": 11,
+    "pincode": "110016",
+    "phone": "+91 11 4607 8980",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-r1fhagjlkjxg",
+    "type": "vet",
+    "name": "Balakrishnan Dr Mana",
+    "area": "Hauz Khas",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJq6qqqosdDTkR1FhagjlKjXg",
+    "address": "8, I I T Campus, Hauz Khas, Deer Park, Hauz Khas, New Delhi, Delhi 110016, India",
+    "lat": 28.554935399999998,
+    "lng": 77.1916732,
+    "pincode": "110016",
+    "phone": "+91 11 2686 3014",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rsthfyc0jhwm",
+    "type": "vet",
+    "name": "The Canine Health",
+    "area": "Hauz Khas",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJAQBwZwviDDkRsTHFyc0JHWM",
+    "address": "16, DDA Market, Anand Niketan,, Block C7, Bhim Nagri, Hauz Khas, Delhi, New Delhi, Delhi 110016, India",
+    "lat": 28.5513808,
+    "lng": 77.1997804,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 1,
+    "pincode": "110016"
+  },
+  {
+    "id": "g-rxboo8adezjy",
+    "type": "vet",
+    "name": "A&V Supplies pvt.ltd",
+    "area": "Greater Kailash",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJwfnXZbzjDDkRxbOo8adezjY",
+    "address": "S 359, S Swaran Singh Bhandari Marg, S Block, S block, Greater Kailash I, Greater Kailash, New Delhi, Delhi 110048, India",
+    "lat": 28.5469494,
+    "lng": 77.23701899999999,
+    "rating": 4.9,
+    "ratingSource": "Google",
+    "reviews": 14,
+    "pincode": "110048",
+    "phone": "+91 99711 34598",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rdf1ykyq1fko",
+    "type": "vet",
+    "name": "Dog and Cat Pet Clinic GK 1",
+    "area": "Greater Kailash",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Cats welcome"
+    ],
+    "open24": false,
+    "placeId": "ChIJ3xZzOYvjDDkRdf1yKyQ1fKo",
+    "address": "Ground floor, S-5, opposite m block market, Greater Kailash-1, Block S, Greater Kailash I, Greater Kailash, New Delhi, Delhi 110048, India",
+    "lat": 28.5501978,
+    "lng": 77.23301599999999,
+    "rating": 4.5,
+    "ratingSource": "Google",
+    "reviews": 68,
+    "pincode": "110048",
+    "phone": "+91 98732 62422",
+    "phoneSource": "Google",
+    "website": "https://dogs-and-309698.grexa.site/"
+  },
+  {
+    "id": "g-rzmck0soggqe",
+    "type": "vet",
+    "name": "Meow Kitten",
+    "area": "Sheikh Sarai",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Cats welcome"
+    ],
+    "open24": false,
+    "placeId": "ChIJTzbutBfjDDkRZmcK0sogGQE",
+    "address": "T-196/k, near Panchsheel Metro Station, Savitri Nagar, Sheikh Sarai Phase 1, Sheikh Sarai, New Delhi, Delhi 110017, India",
+    "lat": 28.5397558,
+    "lng": 77.2220068,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 4,
+    "pincode": "110017",
+    "phone": "+91 99998 23746",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rp5nz7bjplui",
+    "type": "vet",
+    "name": "Globe Pet Clinic",
+    "area": "Saket",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJB8bb85vhDDkRP5nZ7BjPluI",
+    "address": "T88 Press inclave marg opposite MGF mall saket 110017 near saket court red light, opposite MGF mall, Saket, New Delhi, Delhi 110017, India",
+    "lat": 28.5307849,
+    "lng": 77.22041399999999,
+    "rating": 4.7,
+    "ratingSource": "Google",
+    "reviews": 13,
+    "pincode": "110017",
+    "phone": "+91 88878 29840",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rnsnx2zodgjc",
+    "type": "vet",
+    "name": "Dr. Whoof",
+    "area": "Malviya Nagar",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJRQDKKwDjDDkRNsnX2ZoDGJc",
+    "address": "B - 50, Block C, Shivalik Colony, Malviya Nagar, New Delhi, Delhi 110017, India",
+    "lat": 28.538867999999997,
+    "lng": 77.2121307,
+    "rating": 1,
+    "ratingSource": "Google",
+    "reviews": 1,
+    "pincode": "110017"
+  },
+  {
+    "id": "g-rxvolz9zj1g0",
+    "type": "vet",
+    "name": "VetGo Doctor Home service",
+    "area": "Hauz Khas",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Home visits"
+    ],
+    "open24": true,
+    "placeId": "ChIJxZc5cAoxNEsRXVolZ9Zj1G0",
+    "address": "Hauz Khas Market Rd, Hauz Khas Market, Block D, Hauz Khas, New Delhi, Delhi 110016, India",
+    "lat": 28.5514513,
+    "lng": 77.2090994,
+    "rating": 4.3,
+    "ratingSource": "Google",
+    "reviews": 6,
+    "pincode": "110016",
+    "phone": "+91 80034 12340",
+    "phoneSource": "Google",
+    "website": "https://vetgo.in/"
+  },
+  {
+    "id": "g-rv2a_bpsend4",
+    "type": "vet",
+    "name": "MaxPetZ Animal Hospital East of kailash",
+    "area": "East of Kailash",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Hospital"
+    ],
+    "open24": true,
+    "placeId": "ChIJZS6HU5LjDDkRV2a_BPSeNd4",
+    "address": "8, Lala Lajpat Rai Rd, in front of Metro Pillar Number 74, Block E, East of Kailash, New Delhi, Delhi 110065, India",
+    "lat": 28.5569489,
+    "lng": 77.2406926,
+    "rating": 4.4,
+    "ratingSource": "Google",
+    "reviews": 1564,
+    "pincode": "110065",
+    "phone": "+91 84484 49955",
+    "phoneSource": "Google",
+    "website": "https://maxpetz.com/location/maxpetz-east-of-kailash-delhi"
+  },
+  {
+    "id": "g-rcoguwtyki-a",
+    "type": "vet",
+    "name": "Zigly Pet Care 24 X 7 Hospital, Pet Grooming & Pet Products",
+    "area": "Greater Kailash",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "24x7",
+      "Grooming",
+      "Hospital"
+    ],
+    "open24": true,
+    "placeId": "ChIJVwnpusvjDDkRCogUWTykI-A",
+    "address": "Ground Floor, Metro Pillar No 89, A-1, nearby Kailash Colony Metro Station, Kailash Colony, Block A, Greater Kailash, New Delhi, Delhi 110048, India",
+    "lat": 28.553430799999997,
+    "lng": 77.244181,
+    "rating": 4.5,
+    "ratingSource": "Google",
+    "reviews": 645,
+    "pincode": "110048",
+    "phone": "+91 8071 936 810",
+    "phoneSource": "Google",
+    "website": "https://zigly.com/pages/appointment-form"
+  },
+  {
+    "id": "g-rtizmljag7va",
+    "type": "vet",
+    "name": "Vetic Pet Clinic Greater Kailash 1",
+    "area": "Greater Kailash",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJoSzX4MbjDDkRTiZMlJAg7VA",
+    "address": "R, 75, Hansraj Gupta Rd, near GK1, Greater Kailash-1, Block R, Greater Kailash I, Greater Kailash, Delhi, New Delhi, Delhi 110048, India",
+    "lat": 28.5491212,
+    "lng": 77.2432808,
+    "rating": 4.6,
+    "ratingSource": "Google",
+    "reviews": 982,
+    "pincode": "110048",
+    "phone": "+91 98113 79153",
+    "phoneSource": "Google",
+    "website": "https://vetic.in/clinics/delhi/greater-kailash?utm_source=GMB&utm_medium=Organic"
+  },
+  {
+    "id": "g-rhofufxofhhm",
+    "type": "vet",
+    "name": "MaxPetZ Greater Kailash 1",
+    "area": "Greater Kailash",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJIXgT38zjDDkRhOfUfXOfhhM",
+    "address": "R, 55, Greater Kailash-1, Block R, Greater Kailash I, Greater Kailash, New Delhi, Delhi 110048, India",
+    "lat": 28.5484497,
+    "lng": 77.2418355,
+    "rating": 4.1,
+    "ratingSource": "Google",
+    "reviews": 1304,
+    "pincode": "110048",
+    "phone": "+91 11 4760 3910",
+    "phoneSource": "Google",
+    "website": "https://www.maxpetz.com/location/maxpetz-gk-1"
+  },
+  {
+    "id": "g-rdlziat3s3ye",
+    "type": "vet",
+    "name": "STAR VET MULTISPECIALITY PET HEALTHCARE",
+    "area": "Chittaranjan Park",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJDb2ya_vjDDkRdLZiAt3S3YE",
+    "address": "D-587, Block D, Chittaranjan Park, New Delhi, Delhi 110019, India",
+    "lat": 28.538691999999998,
+    "lng": 77.25404759999999,
+    "rating": 4.8,
+    "ratingSource": "Google",
+    "reviews": 351,
+    "pincode": "110019",
+    "phone": "+91 78276 00272",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-r2-b__em_ums",
+    "type": "vet",
+    "name": "Dr. Gandhi's Pet Hospital",
+    "area": "East of Kailash",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Hospital"
+    ],
+    "open24": false,
+    "placeId": "ChIJS9aueLXjDDkR2-b__em_UMs",
+    "address": "No. 11, DDA Mini Market, Block E, East of Kailash, Block E, East of Kailash, New Delhi, Delhi 110065, India",
+    "lat": 28.557071099999998,
+    "lng": 77.2429952,
+    "rating": 4,
+    "ratingSource": "Google",
+    "reviews": 434,
+    "pincode": "110065",
+    "phone": "+91 11 4477 8311",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rsr0ynkqbswu",
+    "type": "vet",
+    "name": "Petship dog and cat clinic",
+    "area": "Kalkaji",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Cats welcome"
+    ],
+    "open24": false,
+    "placeId": "ChIJswP3ygThDDkRsR0YNKQbswU",
+    "address": "J, 1/18, Kalka Public School Rd, DDA Flats Kalkaji, Block J 1, Kalkaji, New Delhi, Delhi 110019, India",
+    "lat": 28.5279946,
+    "lng": 77.2565534,
+    "rating": 4.6,
+    "ratingSource": "Google",
+    "reviews": 444,
+    "pincode": "110019",
+    "phone": "+91 78348 56985",
+    "phoneSource": "Google",
+    "website": "https://www.petship.in/"
+  },
+  {
+    "id": "g-rqog6kwciti8",
+    "type": "vet",
+    "name": "DCC Animal Hospital Greater Kailash",
+    "area": "Greater Kailash",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Hospital"
+    ],
+    "open24": false,
+    "placeId": "ChIJxz88oU3jDDkRqOG6KWCiTI8",
+    "address": "E-556, Block E, Greater Kailash II, Greater Kailash, New Delhi, Delhi 110048, India",
+    "lat": 28.5386464,
+    "lng": 77.2401027,
+    "rating": 4.8,
+    "ratingSource": "Google",
+    "reviews": 383,
+    "pincode": "110048",
+    "phone": "+91 93115 60101",
+    "phoneSource": "Google",
+    "website": "https://www.dccpets.in/greater-kailash.html?utm_source=google&utm_medium=organic&utm_campaign=gbp_greater_kailash"
+  },
+  {
+    "id": "g-ruood0ncyruu",
+    "type": "vet",
+    "name": "Paw well pet clinic",
+    "area": "Tughlakabad",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJLZxTQkjhDDkRUOOd0NcyruU",
+    "address": "Rz_313A/20, Tughlakabad Extension, Tughlakabad, New Delhi, Delhi, 110019, India",
+    "lat": 28.522924,
+    "lng": 77.2573709,
+    "rating": 4.5,
+    "ratingSource": "Google",
+    "reviews": 101,
+    "pincode": "110019",
+    "phone": "+91 90793 68567",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rud_myjck1v8",
+    "type": "vet",
+    "name": "SKY VET ANIMAL CARE",
+    "area": "Kalkaji",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJTWA6_RvjDDkRUD_MYjCk1v8",
+    "address": "Ground Floor, Double Story, A-385, nearby Chaudhary Food Corner, Block A, Kalkaji, New Delhi, Delhi 110019, India",
+    "lat": 28.543411400000004,
+    "lng": 77.24898759999999,
+    "rating": 4.8,
+    "ratingSource": "Google",
+    "reviews": 225,
+    "pincode": "110019",
+    "phone": "+91 92206 28505",
+    "phoneSource": "Google",
+    "website": "https://www.chattybao.com/Skyvet-Animal-Care"
+  },
+  {
+    "id": "g-rvonovwk5hkq",
+    "type": "vet",
+    "name": "Alaknanda Pet Clinic",
+    "area": "Kalkaji",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJ7yAkB2XhDDkRVoNOVwK5hkQ",
+    "address": "Raj Towers, G-1, Alaknanda Market, Kalkaji, New Delhi, Delhi 110019, India",
+    "lat": 28.5252502,
+    "lng": 77.25442919999999,
+    "rating": 4.2,
+    "ratingSource": "Google",
+    "reviews": 294,
+    "pincode": "110019",
+    "phone": "+91 98100 29018",
+    "phoneSource": "Google",
+    "website": "http://alaknandapetclinic.com/"
+  },
+  {
+    "id": "g-rab8viusq7cc",
+    "type": "vet",
+    "name": "New Delhi Veternary Clinic",
+    "area": "Greater Kailash",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJQ_PKvkriDDkRAb8viusq7cc",
+    "address": "Shop no 48, Ajit arcade, Lala Lajpat Rai Rd, Kailash Colony, Greater Kailash -1[ near metro pillar no -74, Kalash Enclave, Greater Kailash, New Delhi, Delhi 110048, India",
+    "lat": 28.5568164,
+    "lng": 77.24016710000001,
+    "rating": 4.6,
+    "ratingSource": "Google",
+    "reviews": 168,
+    "pincode": "110048",
+    "phone": "+91 98106 65953",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rxgcdapnvvzq",
+    "type": "vet",
+    "name": "PathVets",
+    "area": "Chittaranjan Park",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJSZW2I9HjDDkRXGcdaPnvvZQ",
+    "address": "No 40/50, Ground Floor, 40/50, near Kotak Mahindra Bank, Block B, Chittaranjan Park, New Delhi, Delhi 110019, India",
+    "lat": 28.5413511,
+    "lng": 77.24877649999999,
+    "rating": 3.9,
+    "ratingSource": "Google",
+    "reviews": 40,
+    "pincode": "110019",
+    "phone": "+91 8071 500 123",
+    "phoneSource": "Google",
+    "website": "http://www.pathvets.in/"
+  },
+  {
+    "id": "g-rpo0hi4-rrsu",
+    "type": "vet",
+    "name": "Pet Care Kingdom",
+    "area": "Kalkaji",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJfykOM2ThDDkRPo0Hi4-RrSU",
+    "address": "J-1- 249, DDA Flats Rd, near PNB Bank, DDA Flats Kalkaji, Block J 1, Kalkaji, New Delhi, Delhi 110019, India",
+    "lat": 28.5268635,
+    "lng": 77.2568016,
+    "pincode": "110019"
+  },
+  {
+    "id": "g-rpegemdi0jse",
+    "type": "vet",
+    "name": "Rex Vet Superspeciality Pet Healthcare",
+    "area": "Chittaranjan Park",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJF2FdG0njDDkRPEGEmdI0JsE",
+    "address": "B-315, CR Park Main Rd, Block B, Chittaranjan Park, New Delhi, Delhi 110019, India",
+    "lat": 28.5418688,
+    "lng": 77.2472224,
+    "rating": 4.4,
+    "ratingSource": "Google",
+    "reviews": 488,
+    "pincode": "110019",
+    "phone": "+91 80001 00056",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-r1ueygft2joi",
+    "type": "vet",
+    "name": "Vet Clinic",
+    "area": "Greater Kailash",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJz6qqqn3hDDkR1UeYGFt2JOI",
+    "address": "W-177, Block W, Greater Kailash II, Greater Kailash, New Delhi, Delhi 110048, India",
+    "lat": 28.533845999999997,
+    "lng": 77.2360412,
+    "rating": 4.2,
+    "ratingSource": "Google",
+    "reviews": 21,
+    "pincode": "110048",
+    "phone": "+91 11 2922 4392",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rfr7ik18hl_i",
+    "type": "vet",
+    "name": "Maxvets Wheels4paws Mobile Veterinary Clinic & Grooming Services",
+    "area": "Greater Kailash",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Grooming"
+    ],
+    "open24": false,
+    "placeId": "ChIJo_efS4_jDDkRFR7iK18hl_I",
+    "address": "Ground Floor, R-55, Chirag Enclave Main Rd, Hemkunt Colony, Greater Kailash, New Delhi, Delhi 110048, India",
+    "lat": 28.5481527,
+    "lng": 77.2482023,
+    "rating": 3.7,
+    "ratingSource": "Google",
+    "reviews": 3,
+    "pincode": "110048",
+    "website": "http://maxvets.com/wheels4paws"
+  },
+  {
+    "id": "g-rpxrzw4fq7rs",
+    "type": "vet",
+    "name": "Dr Aggarwal Veterinary Clinic",
+    "area": "Greater Kailash",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJZ3rdPyviDDkRPXRZw4fq7Rs",
+    "address": "Shop No-20, Local Market, Greater Kailash Part 3, Block E, Greater Kailash II, Greater Kailash, New Delhi, Delhi 110048, India",
+    "lat": 28.537851099999997,
+    "lng": 77.23907930000001,
+    "rating": 4.2,
+    "ratingSource": "Google",
+    "reviews": 23,
+    "pincode": "110048",
+    "phone": "+91 98102 15401",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-ryrplwmioiou",
+    "type": "vet",
+    "name": "Dr Kalpna Thakur",
+    "area": "Greater Kailash",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJ10kKYPnjDDkRYrplwmIOIoU",
+    "address": "R, 55, Greater Kailash-1, Block R, Greater Kailash I, Greater Kailash, New Delhi, Delhi 110048, India",
+    "lat": 28.548529499999997,
+    "lng": 77.24205599999999,
+    "pincode": "110048",
+    "website": "https://www.maxpetz.com/doctors/kalpna_thakur"
+  },
+  {
+    "id": "g-rkm7aovhvvne",
+    "type": "vet",
+    "name": "Dr. Whoof Pet Clinic - Dr. Anup Goyal",
+    "area": "Greater Kailash",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJSbx5bj7jDDkRKM7AOVhvvNE",
+    "address": "Basement, E-343A, Greater Kailash-1, Block B, Greater Kailash I, Greater Kailash, New Delhi, Delhi 110048, India",
+    "lat": 28.551523,
+    "lng": 77.2397666,
+    "rating": 4.9,
+    "ratingSource": "Google",
+    "reviews": 40,
+    "pincode": "110048",
+    "phone": "+91 88009 10966",
+    "phoneSource": "Google",
+    "website": "https://drwhoof.com/"
+  },
+  {
+    "id": "g-r03afh38k2wk",
+    "type": "vet",
+    "name": "Paravet Rahul",
+    "area": "Greater Kailash",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJf3NBG23jDDkR03AFH38K2wk",
+    "address": "Kailash Colony, Block A, Greater Kailash, New Delhi, Delhi 110048, India",
+    "lat": 28.5534601,
+    "lng": 77.24258069999999,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 6,
+    "pincode": "110048"
+  },
+  {
+    "id": "g-rs0b3raab-d8",
+    "type": "vet",
+    "name": "Veterinary Medicine",
+    "area": "Chittaranjan Park",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJm3LsDizhDDkRS0b3RAAB-d8",
+    "address": "M 47, Pocket 52, Chittaranjan Park, New Delhi, Delhi 110019, India",
+    "lat": 28.5339095,
+    "lng": 77.249094,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 2,
+    "pincode": "110019",
+    "website": "http://www.linkedin.chanchalvet.com/"
+  },
+  {
+    "id": "g-rmab6zskdo0m",
+    "type": "vet",
+    "name": "BBL Marketing",
+    "area": "East of Kailash",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJzUbt8gDjDDkRmaB6zSKDO0M",
+    "address": "26, DDA Mini Market, E Block Rd, Block E, East of Kailash, New Delhi, Delhi, 110065, India",
+    "lat": 28.5568676,
+    "lng": 77.2431481,
+    "pincode": "110065",
+    "phone": "+91 81788 84292",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rjvmgbvyzeko",
+    "type": "vet",
+    "name": "Dogs and cats clinic",
+    "area": "Chittaranjan Park",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Cats welcome"
+    ],
+    "open24": false,
+    "placeId": "ChIJPS2omJTjDDkRJVmgBvYZEko",
+    "address": "E.779, Block E, Chittaranjan Park, New Delhi, Delhi 110019, India",
+    "lat": 28.5364138,
+    "lng": 77.2536023,
+    "rating": 4.5,
+    "ratingSource": "Google",
+    "reviews": 16,
+    "pincode": "110019",
+    "phone": "+91 98732 62422",
+    "phoneSource": "Google",
+    "website": "https://dogs-and-cats.grexa.site/"
+  },
+  {
+    "id": "g-rqktfkd_ynvq",
+    "type": "vet",
+    "name": "HIMAL BIOSCIENCE",
+    "area": "Okhla Industrial Estate",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJWyRsQF7hDDkRQkTFKD_YNVQ",
+    "address": "D, Pocket D, Okhla Phase II, Okhla Industrial Estate, New Delhi, Delhi 110020, India",
+    "lat": 28.535558499999997,
+    "lng": 77.2729651,
+    "rating": 4.6,
+    "ratingSource": "Google",
+    "reviews": 44,
+    "pincode": "110020",
+    "phone": "+91 96439 67303",
+    "phoneSource": "Google",
+    "website": "http://himalbioscience.in/"
+  },
+  {
+    "id": "g-rdjvooeqr6ya",
+    "type": "vet",
+    "name": "Happy Pet Solutions",
+    "area": "Okhla Industrial Estate",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJzRRLAKfjDDkRdJVoOeQR6yA",
+    "address": "S-101, Pocket D, Okhla Phase II, Okhla Industrial Estate, New Delhi, Delhi 110020, India",
+    "lat": 28.5367081,
+    "lng": 77.272993,
+    "rating": 3,
+    "ratingSource": "Google",
+    "reviews": 10,
+    "pincode": "110020",
+    "phone": "+91 96670 81783",
+    "phoneSource": "Google",
+    "website": "https://happypetsolutions.in/"
+  },
+  {
+    "id": "g-ry1tbg5s8dt8",
+    "type": "vet",
+    "name": "Deltech Health Care Pvt. Ltd.",
+    "area": "Nehru Place",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJWS0DXMXjDDkRY1TBG5s8DT8",
+    "address": "402, Skyline House, 85, Nehru Place, New Delhi, Delhi 110019, India",
+    "lat": 28.5489031,
+    "lng": 77.25419099999999,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 1,
+    "pincode": "110019",
+    "phone": "+91 11 4180 8389",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rciizaiatonc",
+    "type": "vet",
+    "name": "Dr. Whoof Pet Clinic & Grooming",
+    "area": "Kalkaji",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Grooming"
+    ],
+    "open24": false,
+    "placeId": "ChIJnX4ir-bjDDkRcIizaiatONc",
+    "address": "E-11, Ground Floor, B-1, Block E, Kalkaji, New Delhi, Delhi 110019, India",
+    "lat": 28.5417244,
+    "lng": 77.2549271,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 19,
+    "pincode": "110019",
+    "phone": "+91 87964 55509",
+    "phoneSource": "Google",
+    "website": "https://drwhoof.com/"
+  },
+  {
+    "id": "g-rczh8yxkl7r4",
+    "type": "vet",
+    "name": "Dr. Whoof Pet Clinic - Dr. K. K. Gupta",
+    "area": "Kalkaji",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJRxvSQTrjDDkRCzh8YXKl7r4",
+    "address": "E-11, on Lower Ground Floor, Shop, B-1, Block E, Kalkaji, New Delhi, Delhi 110019, India",
+    "lat": 28.541750699999998,
+    "lng": 77.2548776,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 6,
+    "pincode": "110019",
+    "phone": "+91 87964 55509",
+    "phoneSource": "Google",
+    "website": "https://drwhoof.com/"
+  },
+  {
+    "id": "g-rxczna6p3sbc",
+    "type": "vet",
+    "name": "Triguna’s Dog Clinic – Sarita Vihar",
+    "area": "Sarita Vihar",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJbQrfp6jmDDkRxCzna6P3sBc",
+    "address": "Shop No 17, F&G Market, Pocket G, Sarita Vihar, New Delhi, Delhi 110076, India",
+    "lat": 28.5324413,
+    "lng": 77.29500089999999,
+    "rating": 4.4,
+    "ratingSource": "Google",
+    "reviews": 190,
+    "pincode": "110076",
+    "phone": "+91 93508 77756",
+    "phoneSource": "Google",
+    "website": "http://www.trigunasdogclinic.com/"
+  },
+  {
+    "id": "g-rkng2i5wuklg",
+    "type": "vet",
+    "name": "Persian Kitten Cats and Dog (Delhi NCR).",
+    "area": "Jasola Vihar",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Cats welcome"
+    ],
+    "open24": true,
+    "placeId": "ChIJcbjQ2RPlDDkRKng2I5WuKLg",
+    "address": "Gate No. 4 Rd, opposite Pocket 11, Pocket 11, Jasola Vihar, New Delhi, Delhi 110025, India",
+    "lat": 28.551755699999998,
+    "lng": 77.2924484,
+    "rating": 4.6,
+    "ratingSource": "Google",
+    "reviews": 558,
+    "pincode": "110025",
+    "phone": "+91 80770 05066",
+    "phoneSource": "Google",
+    "website": "https://babypersiankitten.com/"
+  },
+  {
+    "id": "g-rzarhae5pir8",
+    "type": "vet",
+    "name": "Veterinary Hospital",
+    "area": "Sarita Vihar",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Hospital"
+    ],
+    "open24": false,
+    "placeId": "ChIJLdA3-qXmDDkRZarHae5pIr8",
+    "address": "G7MX+58Q, Pocket E, Sarita Vihar, New Delhi, Delhi 110076, India",
+    "lat": 28.5329576,
+    "lng": 77.2983641,
+    "rating": 3.7,
+    "ratingSource": "Google",
+    "reviews": 136,
+    "pincode": "110076",
+    "phone": "+91 88607 19451",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rvgzk3kxnimu",
+    "type": "vet",
+    "name": "Fur balls pet clinic",
+    "area": "Okhla",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJN1aTpSnlDDkRvgZK3KxNiMU",
+    "address": "G- 3 /2, Nala wala road, near Eye 7 hospital, Shaheen Bagh, Block F, Jamia Nagar, Okhla, New Delhi, Delhi 110025, India",
+    "lat": 28.5427783,
+    "lng": 77.3005512,
+    "rating": 4.1,
+    "ratingSource": "Google",
+    "reviews": 48,
+    "pincode": "110025",
+    "phone": "+91 87087 47476",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rt0rdzbqo6lc",
+    "type": "vet",
+    "name": "Cups & Pups | Abul Fazal | Pet Clinic",
+    "area": "Okhla",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJexbciCblDDkRT0RDzBqO6lc",
+    "address": "Thokar Number 5, Abul Fazal Enclave, Jamia Nagar, Okhla, New Delhi, Delhi 110025, India",
+    "lat": 28.5533696,
+    "lng": 77.29917689999999,
+    "rating": 4.4,
+    "ratingSource": "Google",
+    "reviews": 124,
+    "pincode": "110025",
+    "phone": "+91 11 4603 2778",
+    "phoneSource": "Google",
+    "website": "https://www.cupsnpups.in/"
+  },
+  {
+    "id": "g-rpkbp8m2-pja",
+    "type": "vet",
+    "name": "Pet shop Pet Lovers",
+    "area": "Sarita Vihar",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJUz47UtbnDDkRpkBp8m2-PjA",
+    "address": "Janta Flats, 59-A, Pocket M, Sarita Vihar, New Delhi, Delhi 110076, India",
+    "lat": 28.539842,
+    "lng": 77.29776,
+    "rating": 4.5,
+    "ratingSource": "Google",
+    "reviews": 104,
+    "pincode": "110076",
+    "phone": "+91 88821 30374",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rny4y5vls9i0",
+    "type": "vet",
+    "name": "Beauty Of Pets",
+    "area": "Okhla",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJa1FNXu5jJSMRnY4Y5VlS9I0",
+    "address": "Upper Ground Floor, J-3, Thokar No. 4, Abul Fazal Enclave Part 1, Part 1 Abul Fazal Enclave, Block J, Jamia Nagar, Okhla, New Delhi, Delhi 110025, India",
+    "lat": 28.554652599999997,
+    "lng": 77.2983643,
+    "rating": 4.9,
+    "ratingSource": "Google",
+    "reviews": 666,
+    "pincode": "110025",
+    "phone": "+91 92208 58967",
+    "phoneSource": "Google",
+    "website": "https://beautyofpets.com/"
+  },
+  {
+    "id": "g-r9ja7zm_rqxa",
+    "type": "vet",
+    "name": "Delhi administration veterinary hospital",
+    "area": "Madanpur Khadar",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Hospital"
+    ],
+    "open24": false,
+    "placeId": "ChIJo5S7903nDDkR9jA7ZM_rqXA",
+    "address": "G7JW+44G, Madanpur Khadar Village, Madanpur Khadar, New Delhi, Delhi 110076, India",
+    "lat": 28.530306300000003,
+    "lng": 77.2953345,
+    "rating": 3.7,
+    "ratingSource": "Google",
+    "reviews": 7,
+    "pincode": "110076"
+  },
+  {
+    "id": "g-ragc9akjb2bq",
+    "type": "vet",
+    "name": "National Medical Store",
+    "area": "Okhla",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJN-wwZBrkDDkRaGc9AKjb2bQ",
+    "address": "A-230/2, Thokar Number 7, Shaheen Bagh, Block A, Jamia Nagar, Okhla, New Delhi, Delhi 110025, India",
+    "lat": 28.5500749,
+    "lng": 77.3013864,
+    "rating": 3.8,
+    "ratingSource": "Google",
+    "reviews": 17,
+    "pincode": "110025",
+    "phone": "+91 73032 92203",
+    "phoneSource": "Google",
+    "website": "https://nationalpharmacy.in/"
+  },
+  {
+    "id": "g-rookhweycfku",
+    "type": "vet",
+    "name": "Royal Furr Babies",
+    "area": "Okhla",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJrQeaRzrlDDkRooKHwEYcfKU",
+    "address": "F-23, Top floor , Abul Fazal enclave part -2, Shaheen Bagh, Jamia Nagar, Okhla, New Delhi, Delhi 110025, India",
+    "lat": 28.5437455,
+    "lng": 77.30045849999999,
+    "rating": 2.8,
+    "ratingSource": "Google",
+    "reviews": 6,
+    "pincode": "110025",
+    "phone": "+91 97184 10385",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rrdu3by2luye",
+    "type": "vet",
+    "name": "INFOBIO",
+    "area": "Jasola Vihar",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJVVVVQZHjDDkRRDu3By2luyE",
+    "address": "124-B, Pocket 12, Jasola Vihar, New Delhi, Delhi 110025, India",
+    "lat": 28.5507529,
+    "lng": 77.2891118,
+    "rating": 4.8,
+    "ratingSource": "Google",
+    "reviews": 26,
+    "pincode": "110025",
+    "website": "http://www.infobio.in/"
+  },
+  {
+    "id": "g-rblvj9p8bbt0",
+    "type": "vet",
+    "name": "Mukhtar health centre",
+    "area": "Okhla",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJ4WlF3KDlDDkRBlvJ9p8BBt0",
+    "address": "5672, Abul Fazal Enclave Part 2, Jamia Nagar, Okhla, New Delhi, Delhi 110025, India",
+    "lat": 28.5538228,
+    "lng": 77.29555760000001,
+    "pincode": "110025"
+  },
+  {
+    "id": "g-rfpmkwh4feom",
+    "type": "vet",
+    "name": "kipozyme",
+    "area": "Okhla Industrial Estate",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJFWXz33bnDDkRfpMkWh4FeOM",
+    "address": "A 141, Tekhand, Okhla Phase I, Okhla Industrial Estate, New Delhi, Delhi 110020, India",
+    "lat": 28.5217152,
+    "lng": 77.28722719999999,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 1,
+    "pincode": "110020",
+    "phone": "+91 70656 46948",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rmphm9ajovy8",
+    "type": "vet",
+    "name": "Bajaj life care",
+    "area": "okhla",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJO76sfjPnDDkRMpHm9aJOvy8",
+    "address": "A 141, Tekhand, Okhla Phase I, okhla, New Delhi, Delhi 110020, India",
+    "lat": 28.5217144,
+    "lng": 77.287227,
+    "pincode": "110020",
+    "phone": "+91 70656 47948",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rz0kns07hgmg",
+    "type": "vet",
+    "name": "Government Veterinary Hospital",
+    "area": "Dhansa",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Hospital"
+    ],
+    "open24": false,
+    "placeId": "ChIJUwBJc-YTDTkRZ0kns07HGMg",
+    "address": "HV58+5JM, Dhansa, New Delhi, Delhi, 110073, India",
+    "lat": 28.557957199999997,
+    "lng": 76.8665618,
+    "rating": 4.4,
+    "ratingSource": "Google",
+    "reviews": 5,
+    "pincode": "110073"
+  },
+  {
+    "id": "g-raedj41c3y-k",
+    "type": "vet",
+    "name": "Cow Semen Wala (Unit Of Cow Genetics And Dairy Solutions)",
+    "area": "Pandwalan Khurd",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJrZ2UT9wRDTkRaEdJ41c3Y-k",
+    "address": "01, Pandwalan Khurd, Delhi, 110043, India",
+    "lat": 28.560118199999998,
+    "lng": 76.9654132,
+    "rating": 3.7,
+    "ratingSource": "Google",
+    "reviews": 3,
+    "pincode": "110043",
+    "phone": "+91 70704 04011",
+    "phoneSource": "Google",
+    "website": "http://www.cowsemenwala.com/"
+  },
+  {
+    "id": "g-re21xjvz0ypc",
+    "type": "vet",
+    "name": "Najafgarh pet clinic now in Chhawla Village",
+    "area": "Chhawla",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJebmUohERDTkRE21XJvz0ypc",
+    "address": "ground floor, shop 3, Kh no 181, main road, near pole no 115, Chhawla, New Delhi, Delhi, 110071, India",
+    "lat": 28.562973000000003,
+    "lng": 77.0011821,
+    "rating": 4.2,
+    "ratingSource": "Google",
+    "reviews": 10,
+    "pincode": "110071"
+  },
+  {
+    "id": "g-r6hulhienrzy",
+    "type": "vet",
+    "name": "Vetic Pet Clinic Dwarka Sec 17",
+    "area": "Dwarka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJi0FlnAMbDTkR6hULhIENRZY",
+    "address": "Block A, Plot - 218, Pocket A2, Pocket 2, Sector 17 Dwarka, Dwarka, Delhi, 110078, India",
+    "lat": 28.586502399999997,
+    "lng": 77.02886869999999,
+    "rating": 4.5,
+    "ratingSource": "Google",
+    "reviews": 1313,
+    "pincode": "110078",
+    "phone": "+91 98114 86520",
+    "phoneSource": "Google",
+    "website": "https://vetic.in/clinics/delhi/sector-17?utm_source=GMB&utm_medium=Organic"
+  },
+  {
+    "id": "g-rnjod2xxff18",
+    "type": "vet",
+    "name": "Billu & Bella",
+    "area": "Dwarka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJZRvQEZIbDTkRNjod2xxFF18",
+    "address": "Billu & Bella, Plot No. 30, near HDFC Bank, Sector 23, Dwarka, New Delhi, Delhi, 110077, India",
+    "lat": 28.5653362,
+    "lng": 77.0519801,
+    "rating": 4.6,
+    "ratingSource": "Google",
+    "reviews": 290,
+    "pincode": "110077",
+    "phone": "+91 93193 12319",
+    "phoneSource": "Google",
+    "website": "https://billuandbella.com/"
+  },
+  {
+    "id": "g-rdnz-5qfxsow",
+    "type": "vet",
+    "name": "24×7 Ayu Pet Clinic-Veterinary clinic|Best Pet clinic in dwarka",
+    "area": "Dwarka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJZdUcCT4bDTkRDNz-5QFxsow",
+    "address": "Flat No-81, Ground Floor, Akshardham Apartment, Sector 19, Pocket 3, Dwarka, New Delhi, Delhi, 110075, India",
+    "lat": 28.5858317,
+    "lng": 77.0441249,
+    "rating": 4.7,
+    "ratingSource": "Google",
+    "reviews": 312,
+    "pincode": "110075",
+    "phone": "+91 95694 06896",
+    "phoneSource": "Google",
+    "website": "https://www.ayupetclinic.com/"
+  },
+  {
+    "id": "g-rqdafg3wskqi",
+    "type": "vet",
+    "name": "Cure and Care Pet Clinic",
+    "area": "Dwarka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJD3RJhs4aDTkRqDafG3wSkqI",
+    "address": "G -1-2-3-4-6, Shokeen Plaza, Plot No-3, Pocket 7, Sector 12 Dwarka, Dwarka, Delhi, 110078, India",
+    "lat": 28.590652799999997,
+    "lng": 77.0436215,
+    "rating": 4.4,
+    "ratingSource": "Google",
+    "reviews": 895,
+    "pincode": "110078",
+    "phone": "+91 93111 99053",
+    "phoneSource": "Google",
+    "website": "https://www.bizcomnetwork.co.in/ad/8262/cure-and-care-pet-clinic"
+  },
+  {
+    "id": "g-rbuoy8ug4pu8",
+    "type": "vet",
+    "name": "Government Veterinary Hospital",
+    "area": "Qutub Vihar",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Hospital"
+    ],
+    "open24": false,
+    "placeId": "ChIJh9mui5caDTkRbUoY8ug4Pu8",
+    "address": "H2JH+9J7, Goyla Dairy, Qutub Vihar, Delhi, 110071, India",
+    "lat": 28.580062500000004,
+    "lng": 77.02206249999999,
+    "rating": 4.4,
+    "ratingSource": "Google",
+    "reviews": 184,
+    "pincode": "110071"
+  },
+  {
+    "id": "g-ruk3v643gmf0",
+    "type": "vet",
+    "name": "Dr Rahul's Lifeline Pet Clinic",
+    "area": "Dwarka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJn3QbI90aDTkRuK3V643gMF0",
+    "address": "Manish Market, G-29, near Mother Dairy, Pocket 2, Sector 11 Dwarka, Dwarka, New Delhi, Delhi, 110075, India",
+    "lat": 28.586670800000004,
+    "lng": 77.0456921,
+    "rating": 4.5,
+    "ratingSource": "Google",
+    "reviews": 287,
+    "pincode": "110075",
+    "phone": "+91 98919 90668",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rwxotjc9psbs",
+    "type": "vet",
+    "name": "Pet Vet Center - Pet Clinic in Dwarka",
+    "area": "Dwarka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJG1a6sE0bDTkRwXOTJC9psBs",
+    "address": "544, Sunview Apartment, Pocket 4, Sector 11 Dwarka, Dwarka, new delhi, Delhi, 110075, India",
+    "lat": 28.5877083,
+    "lng": 77.0438532,
+    "rating": 4.8,
+    "ratingSource": "Google",
+    "reviews": 112,
+    "pincode": "110075",
+    "phone": "+91 11 4151 0863",
+    "phoneSource": "Google",
+    "website": "https://pet-vet-center.localo.site/?utm_source=google&utm_medium=business_profile&utm_campaign=main_link_to_website_localo"
+  },
+  {
+    "id": "g-r0cnrqwvaq7g",
+    "type": "vet",
+    "name": "Ashish pet clinic",
+    "area": "Dwarka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJyWiAvWobDTkR0CnRQWvAq7g",
+    "address": "Plot No-493, behind SBI Bank, Pocket 1, Sector 19, Dwarka, Delhi, 110075, India",
+    "lat": 28.5806608,
+    "lng": 77.0509182,
+    "rating": 4.2,
+    "ratingSource": "Google",
+    "reviews": 550,
+    "pincode": "110075",
+    "phone": "+91 97112 06793",
+    "phoneSource": "Google",
+    "website": "https://ashishpetclinic.com/"
+  },
+  {
+    "id": "g-rvyfjbt7vrx0",
+    "type": "vet",
+    "name": "Tirupati vets",
+    "area": "Dwarka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJZe8d0I4bDTkRvYFjBT7vRx0",
+    "address": "Pocket-10, Sarvanchal Enclave, Plot no.124, Golf Course Rd, near IGL station, Sector 23b, Dwarka, Delhi, 110077, India",
+    "lat": 28.565241399999998,
+    "lng": 77.0437,
+    "rating": 4.8,
+    "ratingSource": "Google",
+    "reviews": 28,
+    "pincode": "110077",
+    "phone": "+91 98107 47823",
+    "phoneSource": "Google",
+    "website": "http://tirupativets.in/"
+  },
+  {
+    "id": "g-rxxgtvdl9hn8",
+    "type": "vet",
+    "name": "Paul’s Pet Clinic",
+    "area": "Qutub Vihar",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJV5fJdqYbDTkRxxgTvdL9hn8",
+    "address": "C38, Shaheed Bhagat Singh Marg, Qutub Vihar I, Block A, Goyla Dairy, Qutub Vihar, New Delhi, Delhi, 110071, India",
+    "lat": 28.5775492,
+    "lng": 77.0262121,
+    "rating": 4.3,
+    "ratingSource": "Google",
+    "reviews": 12,
+    "pincode": "110071",
+    "phone": "+91 98735 58994",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-r7d3yioq99ec",
+    "type": "vet",
+    "name": "The Pets clinic",
+    "area": "Dwarka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJs08vsF8bDTkR7D3YioQ99Ec",
+    "address": "House no, BEST PARADISE CO-OPERATIVE GROUP HOUSING SOCIETY, 102, Amber Hai, Ambrahi Village, Sector 19 Dwarka, Dwarka, New Delhi, Delhi, 110075, India",
+    "lat": 28.5792081,
+    "lng": 77.0505659,
+    "rating": 4.1,
+    "ratingSource": "Google",
+    "reviews": 28,
+    "pincode": "110075",
+    "phone": "+91 97173 46793",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rdg92gxh3zri",
+    "type": "vet",
+    "name": "Vet Doctor Home Visit Delhi",
+    "area": "Dwarka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Home visits"
+    ],
+    "open24": true,
+    "placeId": "ChIJKYm-mdkbDTkRDg92gXh3ZrI",
+    "address": "Shop No. 244, 2nd Floor, Vardhman Plus City Mall, Plot No. 2, Dwarka Phase 1, Sector 23, Dwarka, New Delhi, Delhi, 110075, India",
+    "lat": 28.5647302,
+    "lng": 77.0541123,
+    "rating": 5,
+    "ratingSource": "Google",
+    "reviews": 2,
+    "pincode": "110075",
+    "phone": "+91 75003 67400",
+    "phoneSource": "Google",
+    "website": "https://deepetservices.com/delhi/veterinary-doctor.php"
+  },
+  {
+    "id": "g-r2kjdukef2p8",
+    "type": "vet",
+    "name": "PET WELL CLINIC",
+    "area": "Dwarka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJZ6XtMpQbDTkR2KJdUkef2P8",
+    "address": "Shop no 16, G/F - Plot No, Malhan Falcon Plaza, 4, Pocket 7, Sector 12 Dwarka, Dwarka, New Delhi, Delhi, 110078, India",
+    "lat": 28.590546699999997,
+    "lng": 77.04377099999999,
+    "rating": 4.4,
+    "ratingSource": "Google",
+    "reviews": 11,
+    "pincode": "110078",
+    "phone": "+91 83700 00148",
+    "phoneSource": "Google",
+    "website": "http://www.nootie.in/"
+  },
+  {
+    "id": "g-r0zcs7vjfku0",
+    "type": "vet",
+    "name": "Vsm vets pet clinic",
+    "area": "Dwarka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJL7YWyvQbDTkR0ZcS7VjFkU0",
+    "address": "Plot no 491, behind SBI Bank, Pocket 1, sector 19, Dwarka, Delhi, 110075, India",
+    "lat": 28.580576699999998,
+    "lng": 77.0510372,
+    "rating": 4.8,
+    "ratingSource": "Google",
+    "reviews": 136,
+    "pincode": "110075",
+    "phone": "+91 88514 60611",
+    "phoneSource": "Google",
+    "website": "https://vsm-vets-pet.localo.site/"
+  },
+  {
+    "id": "g-rga7uej2es8a",
+    "type": "vet",
+    "name": "Zigly Pet Care Vet Clinic Pet Grooming Pet Products Dwarka",
+    "area": "Dwarka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Grooming"
+    ],
+    "open24": false,
+    "placeId": "ChIJUdlS2UYbDTkRGa7Uej2eS8A",
+    "address": "Plot No 24, Block No 02, Ground Floor, No 01, opposite Metro Gate, Pocket 3, Sector 11 Dwarka, Dwarka, New Delhi, Delhi, 110075, India",
+    "lat": 28.585667899999997,
+    "lng": 77.0496091,
+    "rating": 4.8,
+    "ratingSource": "Google",
+    "reviews": 85,
+    "pincode": "110075",
+    "phone": "+91 80 6291 3998",
+    "phoneSource": "Google",
+    "website": "https://stores.zigly.com/locations/new-delhi/dwarka/zigly-pet-care-vet-clinic-pet-grooming-pet-products-in-dwarka-new-delhi--2xepXy/home"
+  },
+  {
+    "id": "g-rmisb0ql5bn0",
+    "type": "vet",
+    "name": "Apollo Vets Healthcare",
+    "area": "Dwarka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJzQ7x7akbDTkRMISB0Ql5bN0",
+    "address": "Dda Flat, 477, Carmel Chowk, Pocket 1, Sector 22 Dwarka, Dwarka, Delhi, 110077, India",
+    "lat": 28.56037,
+    "lng": 77.06259899999999,
+    "rating": 4.5,
+    "ratingSource": "Google",
+    "reviews": 884,
+    "pincode": "110077",
+    "phone": "+91 88103 06891",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rlnfzdxpjbxq",
+    "type": "vet",
+    "name": "Pet Care Hospital",
+    "area": "Dwarka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Hospital"
+    ],
+    "open24": false,
+    "placeId": "ChIJYx13yBcbDTkRLnfzdxPjBXQ",
+    "address": "D-451, near Ramphal Chowk Road, Sector 7, Palam Extension, Sector 7 Dwarka, Dwarka, New Delhi, Delhi, 110077, India",
+    "lat": 28.5849694,
+    "lng": 77.0700475,
+    "rating": 4,
+    "ratingSource": "Google",
+    "reviews": 238,
+    "pincode": "110077",
+    "phone": "+91 99104 71393",
+    "phoneSource": "Google",
+    "website": "http://www.petcarehospital.in/"
+  },
+  {
+    "id": "g-rjgjkqhhj00y",
+    "type": "vet",
+    "name": "VET PLUS Dog & Cat Clinic South West Delhi",
+    "area": "Mahavir Enclave",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Cats welcome"
+    ],
+    "open24": true,
+    "placeId": "ChIJH7ARqsIbDTkRJgjKqHHJ00Y",
+    "address": "L5, Basement, Part, opposite Street Number 2, Kali Nagar, Mahavir Enclave I, Mahavir Enclave Part 1, Mahavir Enclave, 1DABRI, New Delhi, Delhi 110045, India",
+    "lat": 28.593581600000004,
+    "lng": 77.08091929999999,
+    "rating": 4.2,
+    "ratingSource": "Google",
+    "reviews": 114,
+    "pincode": "110045",
+    "phone": "+91 93184 07673",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rel13ufrloe8",
+    "type": "vet",
+    "name": "City Pets Care Center",
+    "area": "Dwarka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJVcrEtiYbDTkREl13uFrLOE8",
+    "address": "111A, Pocket 2, Sector 6 Dwarka, Dwarka, New Delhi, Delhi, 110075, India",
+    "lat": 28.5916428,
+    "lng": 77.06105749999999,
+    "rating": 4.2,
+    "ratingSource": "Google",
+    "reviews": 338,
+    "pincode": "110075",
+    "phone": "+91 11 4180 2023",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-r2neb2ooheho",
+    "type": "vet",
+    "name": "Shiva dog Clinic",
+    "area": "Palam",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": true,
+    "placeId": "ChIJTSKHgiIbDTkR2nEb2OOhEHo",
+    "address": "Gali No. 7, Harijan Basti, Palam Extension, Sector 7 Dwarka, Palam, New Delhi, Delhi, 110077, India",
+    "lat": 28.5878889,
+    "lng": 77.07307329999999,
+    "rating": 4.3,
+    "ratingSource": "Google",
+    "reviews": 108,
+    "pincode": "110077",
+    "phone": "+91 93107 15983",
+    "phoneSource": "Google",
+    "website": "https://www.shivadogclinic.com/"
+  },
+  {
+    "id": "g-rckg12nyydls",
+    "type": "vet",
+    "name": "Dr. Gupta's Pet Care Clinic",
+    "area": "Dwarka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJQT77pKAbDTkRCKG12NyYDls",
+    "address": "C-710 Basement, Opposite, Shiksha Bharti School Rd, Sector 7, Palam Extension, Sector 7 Dwarka, Dwarka, New Delhi, Delhi, 110075, India",
+    "lat": 28.585241399999997,
+    "lng": 77.0678725,
+    "rating": 3.9,
+    "ratingSource": "Google",
+    "reviews": 40,
+    "pincode": "110075",
+    "phone": "+91 99530 31685",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-rfjargmethfw",
+    "type": "vet",
+    "name": "The Pet's Clinic",
+    "area": "Palam",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJwxR9jmobDTkRFjaRgMETHFw",
+    "address": "H3PJ+GPV, Old Mehrauli Rd, Palam Village, Palam, Delhi, 110077, India",
+    "lat": 28.5863627,
+    "lng": 77.0817977,
+    "rating": 1,
+    "ratingSource": "Google",
+    "reviews": 1,
+    "pincode": "110077",
+    "phone": "+91 97173 46793",
+    "phoneSource": "Google"
+  },
+  {
+    "id": "g-r4vthtyu8cuu",
+    "type": "vet",
+    "name": "Veterinary doctors @home",
+    "area": "Palam",
+    "city": "Delhi",
+    "tags": [
+      "Clinic",
+      "Home visits"
+    ],
+    "open24": false,
+    "placeId": "ChIJ7TYTzWYbDTkR4VThtYU8cuU",
+    "address": "palam extinction, ramphal chowk, A-46, near ICICI bank, Chandar Vihar, Block B, Palam Extension, Sector 7 Dwarka, Palam, New Delhi, Delhi, 110077, India",
+    "lat": 28.5861093,
+    "lng": 77.07126219999999,
+    "rating": 1,
+    "ratingSource": "Google",
+    "reviews": 2,
+    "pincode": "110077"
+  },
+  {
+    "id": "g-rry-qsgceudw",
+    "type": "vet",
+    "name": "Veterinarian",
+    "area": "Dwarka",
+    "city": "Delhi",
+    "tags": [
+      "Clinic"
+    ],
+    "open24": false,
+    "placeId": "ChIJx2MAXecbDTkRrY-QsGCEuDw",
+    "address": "H3V7+4FJ, Sector 6 Dwarka, Dwarka, Delhi, 110075, India",
+    "lat": 28.5929084,
+    "lng": 77.06369509999999,
+    "pincode": "110075"
+  },
+  {
+    "id": "g-rkjorgq1qoek",
+    "type": "shelter",
+    "name": "Wagging Tales Foundation",
+    "area": "Ghitorni",
+    "city": "Delhi",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJGcmXBAAfDTkRkjORGQ1QOek",
+    "address": "G42M+2G2, Anand Gram, Ghitorni, New Delhi, Delhi 110030, India",
+    "lat": 28.5000204,
+    "lng": 77.1337523,
+    "rating": 1,
+    "ratingSource": "Google",
+    "reviews": 1,
+    "pincode": "110030"
+  },
+  {
+    "id": "g-rww791ljdozq",
+    "type": "shelter",
+    "name": "Wagging Tales Foundation Bandhwari",
+    "area": "Baliawas",
+    "city": "Gurugram",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": false,
+    "placeId": "ChIJl58hXQAhDTkRWW791LjDoZQ",
+    "address": "C4HP+GC, Baliawas, Bandhwari, Haryana 122003, India",
+    "lat": 28.428843999999998,
+    "lng": 77.1361087,
+    "rating": 4.5,
+    "ratingSource": "Google",
+    "reviews": 26,
+    "pincode": "122003"
+  },
+  {
+    "id": "g-r6rrcgdu638u",
+    "type": "shelter",
+    "name": "Perroayuda Welfare Foundation",
+    "area": "Khera Khurd",
+    "city": "Delhi",
+    "tags": [
+      "Shelter"
+    ],
+    "open24": true,
+    "placeId": "ChIJs2_yk9cHDTkR6RRcgdU638U",
+    "address": "Q3FV+FV2, Khera Khurd, Delhi, 110082, India",
+    "lat": 28.7736391,
+    "lng": 77.0946264,
+    "rating": 4.3,
+    "ratingSource": "Google",
+    "reviews": 7,
+    "pincode": "110082"
   }
 ];
