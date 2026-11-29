@@ -9,6 +9,7 @@ A cheerful, no-sign-up directory of **pet boardings, daycares, vets and dog shel
 - A brand-styled map (MapLibre + OpenFreeMap) with clustered pins
 - An emergency sheet of 24×7 vets, nearest first
 - Illustrations made in Canva; a doggy cursor with paw-print trails; motion throughout (all disabled for people who prefer reduced motion)
+- **Bhai Ka Kavach** (`insure.html`): every dog insurance plan sold in India, decoded. Describe your dog in plain English or Hinglish ("6 saal ka indie, surgery cover under 3000") and get ranked picks with reasons, eligibility checks and a side-by-side comparison. Plan data lives in `data/insurance.js`, with sources and "double-check" notes per plan
 - Pure static site plus one tiny serverless function (`api/photo.js`), so there's no build step
 
 ## Run locally

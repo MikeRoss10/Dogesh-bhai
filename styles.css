@@ -352,6 +352,18 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 .adopt p { color: var(--ink-2); font-size: 1.1rem; max-width: 560px; }
 .adopt .kicker { color: var(--ink); font-size: .95rem; }
 
+/* ---------- Kavach (insurance) teaser ---------- */
+.nav-links a.nav-new { background: var(--lime); box-shadow: inset 0 0 0 2px var(--ink); }
+.kavach-teaser {
+  max-width: 1280px; margin: 72px auto 0; width: calc(100% - 2 * clamp(16px, 4vw, 40px));
+  display: grid; grid-template-columns: auto 1fr; gap: clamp(18px, 4vw, 40px); align-items: center;
+  background: var(--lilac-soft); border: var(--line); border-radius: 28px; padding: clamp(22px, 4vw, 44px); box-shadow: 8px 8px 0 var(--lilac);
+}
+.kt-shield { font-size: clamp(4rem, 10vw, 7rem); line-height: 1; animation: bob 4s ease-in-out infinite; filter: drop-shadow(4px 4px 0 var(--ink)); }
+.kavach-teaser p { color: var(--ink-2); font-size: 1.08rem; max-width: 620px; }
+.kavach-teaser .kicker { color: var(--ink); font-size: .95rem; }
+@media (max-width: 560px) { .kavach-teaser { grid-template-columns: 1fr; } .kt-shield { font-size: 3.5rem; } }
+
 /* ---------- checklist ---------- */
 .checklist { max-width: 1280px; margin: 72px auto 0; padding: 0 clamp(16px, 4vw, 40px); }
 .cl-card { background: var(--butter); border: var(--line); border-radius: 28px; padding: clamp(22px, 4vw, 44px); box-shadow: var(--sh-lg); }
@@ -430,7 +442,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 .sos-list .btn { grid-row: 1 / span 2; grid-column: 2; padding: 10px 16px; }
 
 /* ---------- toast ---------- */
-.toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 200%); opacity: 0; visibility: hidden; background: var(--ink); color: #fff; padding: 12px 18px; border-radius: 999px; font-weight: 700; transition: transform .35s var(--spring), opacity .2s, visibility 0s .35s; z-index: 1000; box-shadow: 4px 4px 0 var(--tangerine); }
+.toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 200%); opacity: 0; visibility: hidden; background: var(--ink); color: #fff; padding: 12px 18px; border-radius: 18px; width: max-content; max-width: calc(100% - 32px); text-align: center; font-weight: 700; transition: transform .35s var(--spring), opacity .2s, visibility 0s .35s; z-index: 1000; box-shadow: 4px 4px 0 var(--tangerine); }
 .toast.show { transform: translate(-50%, 0); opacity: 1; visibility: visible; transition: transform .35s var(--spring), opacity .2s; }
 
 /* ---------- responsive ---------- */

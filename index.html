@@ -28,10 +28,10 @@
       <span class="logo-word">dogesh<b>bhai</b></span>
     </a>
     <nav class="nav-links" aria-label="Main">
-      <a href="#explore" data-jump="boarding">Boardings</a>
-      <a href="#explore" data-jump="vet">Vets</a>
-      <a href="#explore" data-jump="shelter">Shelters</a>
-      <a href="#checklist">Checklist</a>
+      <a href="#explore" data-jump="boarding" title="Boardings &amp; daycares">Pawtels</a>
+      <a href="#explore" data-jump="vet" title="Vets &amp; pet hospitals">Vet Bhai</a>
+      <a href="#explore" data-jump="shelter" title="Shelters &amp; rescues">Adopt-a-Bhai</a>
+      <a href="insure.html" class="nav-new" title="Dog insurance, decoded">Kavach 🛡️</a>
     </nav>
     <button class="btn btn-sos" data-sos type="button"><span class="pulse" aria-hidden="true"></span>Emergency</button>
   </header>
@@ -118,9 +118,9 @@
         <div class="tb-row">
           <div class="tabs" role="tablist" aria-label="Category">
             <button class="tab active" data-type="all" role="tab" aria-selected="true">All</button>
-            <button class="tab" data-type="boarding" role="tab" aria-selected="false">🏡 Boardings</button>
-            <button class="tab" data-type="vet" role="tab" aria-selected="false">🩺 Vets</button>
-            <button class="tab" data-type="shelter" role="tab" aria-selected="false">🐾 Shelters</button>
+            <button class="tab" data-type="boarding" role="tab" aria-selected="false" title="Boardings &amp; daycares">🏡 Pawtels</button>
+            <button class="tab" data-type="vet" role="tab" aria-selected="false" title="Vets &amp; pet hospitals">🩺 Vet Bhai</button>
+            <button class="tab" data-type="shelter" role="tab" aria-selected="false" title="Shelters &amp; rescues">🐾 Adopt-a-Bhai</button>
           </div>
           <div class="seg" role="group" aria-label="City">
             <button class="seg-btn active" data-city="all">Both</button>
@@ -187,6 +187,17 @@
         <h2 class="h2">Thousands of indies are waiting for <em>their person.</em></h2>
         <p>Delhi and Gurugram's shelters and rescues need adopters, fosters, volunteers and donations. Find one near you and give them a call.</p>
         <button class="btn btn-ink" data-intent="shelter">🐾 See shelters near me</button>
+      </div>
+    </section>
+
+    <!-- ============ KAVACH TEASER ============ -->
+    <section class="kavach-teaser reveal">
+      <div class="kt-shield" aria-hidden="true">🛡️</div>
+      <div>
+        <p class="kicker"><span class="dot"></span> New · Bhai Ka Kavach</p>
+        <h2 class="h2">Vet bills shouldn't decide <em>how much you love them.</em></h2>
+        <p>Every dog insurance plan in India, decoded in plain words. Tell Bhai about your dog and get the plans that actually fit. No jargon, no sales calls.</p>
+        <a class="btn btn-ink" href="insure.html">🛡️ Find my dog's plan</a>
       </div>
     </section>
 
@@ -277,6 +288,7 @@
 
   <script src="data/listings.js"></script>
   <script src="data/pincodes.js"></script>
+  <script src="fx.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

@@ -571,48 +571,8 @@
     update(base, true);
   }
 
-  // ---------- motion ----------
-  function splitWords(el) {
-    let i = 0;
-    const walk = (node) => {
-      for (const n of [...node.childNodes]) {
-        if (n.nodeType === 3) {
-          const frag = document.createDocumentFragment();
-          n.textContent.split(/(\s+)/).forEach((part) => {
-            if (!part) return;
-            if (/^\s+$/.test(part)) { frag.append(part); return; }
-            const s = Object.assign(document.createElement("span"), { className: "w", textContent: part });
-            s.style.setProperty("--i", i++);
-            s.setAttribute("aria-hidden", "true");
-            frag.append(s);
-          });
-          n.replaceWith(frag);
-        } else walk(n);
-      }
-    };
-    walk(el);
-  }
+  // ---------- motion (shared effects live in fx.js) ----------
   function setupMotion() {
-    $$(".words").forEach(splitWords);
-    // reveal on scroll
-    if ("IntersectionObserver" in window) {
-      const io = new IntersectionObserver((ents) => ents.forEach((en) => {
-        if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
-      }), { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
-      $$(".reveal").forEach((el) => io.observe(el));
-    } else $$(".reveal").forEach((el) => el.classList.add("in"));
-
-    // scroll progress with a running dog
-    const sp = $(".scroll-progress");
-    const onScroll = () => {
-      const h = document.documentElement.scrollHeight - innerHeight;
-      sp.style.setProperty("--p", `${Math.min(100, (scrollY / Math.max(1, h)) * 100)}%`);
-      sp.style.setProperty("--show", scrollY > 120 ? 1 : 0);
-      $("#nav").classList.toggle("scrolled", scrollY > 8);
-    };
-    addEventListener("scroll", onScroll, { passive: true });
-    onScroll();
-
     if (!fancy) return;
     // hero parallax
     const art = $("#heroArt"), hero = $(".hero");
@@ -631,49 +591,8 @@
       });
       c.addEventListener("pointerleave", () => { c.style.setProperty("--rx", "0deg"); c.style.setProperty("--ry", "0deg"); });
     });
-    // paw-print trail behind the cursor
-    let last = null, side = 1, prints = 0;
-    addEventListener("pointermove", (e) => {
-      if (e.pointerType !== "mouse") return;
-      if (!last) { last = { x: e.clientX, y: e.clientY }; return; }
-      const dx = e.clientX - last.x, dy = e.clientY - last.y;
-      if (dx * dx + dy * dy < 46 * 46 || prints > 14) return;
-      const ang = Math.atan2(dy, dx), off = 7 * (side *= -1);
-      const p = document.createElement("span");
-      p.className = "paw-print";
-      p.style.left = `${e.clientX - Math.sin(ang) * off}px`;
-      p.style.top = `${e.clientY + Math.cos(ang) * off + 14}px`;
-      p.style.setProperty("--rot", `${(ang * 180) / Math.PI + 90}deg`);
-      p.style.transform = `translate(-50%, -50%) rotate(${(ang * 180) / Math.PI + 90}deg)`;
-      document.body.append(p);
-      prints++;
-      p.addEventListener("animationend", () => { p.remove(); prints--; });
-      last = { x: e.clientX, y: e.clientY };
-    }, { passive: true });
-    // little hearts on click
-    addEventListener("pointerdown", (e) => {
-      if (e.pointerType !== "mouse") return;
-      for (let i = 0; i < 3; i++) {
-        const h = Object.assign(document.createElement("span"), { className: "heart-pop", textContent: ["🧡", "💜", "💛"][i] });
-        h.style.left = `${e.clientX}px`;
-        h.style.top = `${e.clientY}px`;
-        h.style.setProperty("--dx", `${(i - 1) * 18 + (Math.random() * 10 - 5)}px`);
-        h.style.animationDelay = `${i * 40}ms`;
-        document.body.append(h);
-        h.addEventListener("animationend", () => h.remove());
-      }
-    });
   }
-  function countUp(el, to) {
-    if (!fancy) { el.textContent = to; return; }
-    const t0 = performance.now(), dur = 1200;
-    const step = (t) => {
-      const k = Math.min(1, (t - t0) / dur);
-      el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3)));
-      if (k < 1) requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
-  }
+  const countUp = (el, to) => window.DB_FX.countUp(el, to);
   function fillMarquee() {
     const top = AREAS.slice().sort((a, b) => b.n - a.n).slice(0, 22).map((a) => a.name);
     const html = top.map((n) => `<span>${esc(n)}</span>`).join("");
